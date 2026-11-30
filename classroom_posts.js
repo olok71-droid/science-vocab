@@ -1,5 +1,68 @@
 window.CLASSROOM_POSTS = [
  {
+  "subject": "과학 (Mr Phillips)",
+  "date": "2026-11-30",
+  "type": "과제",
+  "title": "Photosynthesis Review",
+  "ko": "광합성 복습 퀴즈(Wayground) 풀기",
+  "due": "2026-12-06",
+  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy/a/OTAxNDgyMDE4NDY5/details"
+ },
+ {
+  "subject": "과학 (Mr Phillips)",
+  "date": "2026-11-30",
+  "type": "과제",
+  "title": "Limiting factors - Graph time - remember to upload your graph",
+  "ko": "광합성 제한요인 그래프 그려 올리기",
+  "due": "2026-12-06",
+  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
+ },
+ {
+  "subject": "과학 (Mr Phillips)",
+  "date": "2026-11-30",
+  "type": "과제",
+  "title": "Photosynthesis recap - Poster time",
+  "ko": "광합성 정리 포스터 만들기",
+  "due": "2026-12-06",
+  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
+ },
+ {
+  "subject": "과학 (Mr Phillips)",
+  "date": "2026-11-30",
+  "type": "자료",
+  "title": "Limiting Factors of Photosynthesis",
+  "ko": "광합성 제한요인 수업자료",
+  "due": "",
+  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
+ },
+ {
+  "subject": "휴머니티 (Mr Lawrence)",
+  "date": "2026-11-30",
+  "type": "공지",
+  "title": "I am reminding you that your homework was due.",
+  "ko": "숙제 마감 지남, 미제출자 제출 독촉",
+  "due": "",
+  "url": "https://classroom.google.com/c/ODY5MTMxODczMjMz"
+ },
+ {
+  "subject": "컴퓨터 과학 (Ms Meha)",
+  "date": "2026-11-30",
+  "type": "과제",
+  "title": "Google Sheet Exercise 2",
+  "ko": "구글 시트 연습 과제 2",
+  "due": "2026-12-07",
+  "url": "https://classroom.google.com/c/ODY5MTMyODc2ODQ4"
+ },
+ {
+  "subject": "라살 교육",
+  "date": "2026-11-30",
+  "type": "과제",
+  "title": "LEDU Cover Task w/c 30 November",
+  "ko": "11월 30일 주간 라살 교육 대체 과제",
+  "due": "2026-12-01",
+  "url": "https://classroom.google.com/c/ODcyMDg0NDQyODUz/a/ODkzODU3NzA1Mzg0/details"
+ },
+ {
   "subject": "수학 (Mr Anan)",
   "date": "2026-11-27",
   "type": "공지",
@@ -22,7 +85,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "과제",
   "title": "Leaf Structure and Function Photosynthesis",
-  "ko": "Wayground로 잎 구조와 기능 퀴즈 풀기",
+  "ko": "잎 구조와 기능 퀴즈(Wayground) 풀기",
   "due": "2026-12-02",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy/a/OTAxMjM3MzY0OTg4/details"
  },
@@ -31,7 +94,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "과제",
   "title": "Adaptation of leaf - worksheet fill in gaps",
-  "ko": "잎의 적응 빈칸 채우기 학습지 하기",
+  "ko": "잎의 적응 학습지 빈칸 채우기",
   "due": "2026-12-02",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy/a/ODgzNjcxNTE2MTI3/details"
  },
@@ -40,7 +103,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "자료",
   "title": "1.2 More about Photosynthesis - the leaf structure",
-  "ko": "광합성과 잎 구조 수업 자료",
+  "ko": "광합성 심화: 잎 구조 수업자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -94,7 +157,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-25",
   "type": "과제",
   "title": "testing for starch worksheet",
-  "ko": "녹말 검사 학습지 하기",
+  "ko": "녹말 검출 실험 학습지 풀기",
   "due": "2026-12-01",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -103,7 +166,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-25",
   "type": "자료",
   "title": "Photosynthesis - Testing for Starch",
-  "ko": "광합성 녹말 검사 수업 자료",
+  "ko": "광합성 녹말 검출 수업자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -175,8 +238,8 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-23",
   "type": "과제",
   "title": "Factors affecting photosynthesis",
-  "ko": "Wayground로 광합성 영향 요인 퀴즈 풀기",
-  "due": "2026-11-29",
+  "ko": "광합성 영향 요인 퀴즈(Wayground) 풀기",
+  "due": "2026-11-30",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
  {
@@ -184,8 +247,8 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-23",
   "type": "과제",
   "title": "Photosynthesis - video worksheet",
-  "ko": "광합성 영상 보고 학습지 하기",
-  "due": "2026-11-29",
+  "ko": "광합성 영상 보고 학습지 풀기",
+  "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
  {
@@ -194,7 +257,7 @@ window.CLASSROOM_POSTS = [
   "type": "과제",
   "title": "Photosynthesis - workbook questions",
   "ko": "광합성 워크북 문제 풀기",
-  "due": "2026-11-29",
+  "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
  {
@@ -202,7 +265,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-23",
   "type": "자료",
   "title": "Photosynthesis",
-  "ko": "광합성 수업 자료",
+  "ko": "광합성 수업자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -211,7 +274,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-23",
   "type": "과제",
   "title": "Google Spreadsheet Exercise 1",
-  "ko": "구글 스프레드시트 연습문제 1 제출",
+  "ko": "구글 스프레드시트 연습 과제 1",
   "due": "2026-11-30",
   "url": "https://classroom.google.com/c/ODY5MTMyODc2ODQ4/a/ODkxNTM0ODQyNTI0/details"
  },
@@ -229,7 +292,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-22",
   "type": "과제",
   "title": "Cover Task w/c Nov 23 - Saint Benilde",
-  "ko": "성 베닐드에 관한 대체 수업 과제",
+  "ko": "11월 23일 주간 대체 과제(성 베닐드)",
   "due": "",
   "url": "https://classroom.google.com/c/ODcyMDg0NDQyODUz"
  },
@@ -247,7 +310,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-19",
   "type": "자료",
   "title": "CA2 Assessment - Paper and Markscheme",
-  "ko": "CA2 시험지와 채점표 자료",
+  "ko": "CA2 시험지와 채점기준표",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -265,7 +328,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-18",
   "type": "공지",
   "title": "As Advent draws near, I’d love for you to join us for Mass.",
-  "ko": "대림절 미사 참석 신청 안내, 비무슬림 학생 대상",
+  "ko": "대림절 미사 참석 희망자는 신청서 제출",
   "due": "",
   "url": "https://classroom.google.com/c/ODcyMDg0NDQyODUz"
  },
@@ -310,7 +373,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-16",
   "type": "과제",
   "title": "GCSE Electricity V = IR Characteristics",
-  "ko": "Wayground로 전기 V=IR 퀴즈 풀기",
+  "ko": "전기 V=IR 특성 퀴즈(Wayground) 풀기",
   "due": "2026-11-22",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -319,7 +382,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-16",
   "type": "과제",
   "title": "upload your completed IV graph for the filament lamp here",
-  "ko": "필라멘트 전구 IV 그래프 완성해 올리기",
+  "ko": "필라멘트 전구 IV 그래프 올리기",
   "due": "2026-11-22",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -328,7 +391,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-16",
   "type": "자료",
   "title": "Resistance of a filament bulb",
-  "ko": "필라멘트 전구 저항 수업 자료",
+  "ko": "필라멘트 전구 저항 수업자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -337,7 +400,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-16",
   "type": "과제",
   "title": "Python Arrays",
-  "ko": "파이썬 배열 과제 제출",
+  "ko": "파이썬 배열 과제",
   "due": "2026-11-23",
   "url": "https://classroom.google.com/c/ODY5MTMyODc2ODQ4"
  },
@@ -409,7 +472,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-12",
   "type": "과제",
   "title": "Circuits",
-  "ko": "Wayground로 회로 퀴즈 풀기",
+  "ko": "회로 퀴즈(Wayground) 풀기",
   "due": "2026-11-19",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -418,7 +481,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-12",
   "type": "과제",
   "title": "Y9 Electricity Revision - Circuits",
-  "ko": "9학년 전기 회로 복습 과제 하기",
+  "ko": "9학년 전기 복습: 회로 과제",
   "due": "2026-11-18",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -450,24 +513,6 @@ window.CLASSROOM_POSTS = [
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  },
  {
-  "subject": "과학 (Mr Phillips)",
-  "date": "2026-11-11",
-  "type": "과제",
-  "title": "Ionic and Covalent Bonds",
-  "ko": "Wayground로 이온·공유 결합 퀴즈 풀기",
-  "due": "2026-11-18",
-  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
- },
- {
-  "subject": "과학 (Mr Phillips)",
-  "date": "2026-11-11",
-  "type": "과제",
-  "title": "ionic and covalent bonding",
-  "ko": "이온·공유 결합 과제 하기",
-  "due": "2026-11-17",
-  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
- },
- {
   "subject": "튜터 (Mr Cassels)",
   "date": "2026-11-11",
   "type": "공지",
@@ -477,4 +522,4 @@ window.CLASSROOM_POSTS = [
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  }
 ];
-window.CLASSROOM_POSTS_AT = "2026-11-29 18:08";
+window.CLASSROOM_POSTS_AT = "2026-11-30 18:15";

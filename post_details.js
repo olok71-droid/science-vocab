@@ -6,38 +6,6 @@ window.POST_DETAILS = {
   "files": [],
   "at": "2026-10-06"
  },
- "과학 (Mr Phillips)|Ionic and Covalent Bonds": {
-  "en": "Ionic and Covalent Bonds\nClick on the link below to start the game",
-  "ko": "이온 결합(ionic bonds)과 공유 결합(covalent bonds)\n아래 링크를 눌러 게임을 시작하세요",
-  "files": [
-   {
-    "name": "Quizizz is now Wayground | Teacher AI and Resources",
-    "kind": "web",
-    "url": "https://wayground.com/join?c=KSxVA9JA7hmAmlEcZc7shIowBf30O5XcGyNFjlVFE_PUClKLoNwU5QH2yaJUOVsNn723NXsRKHVvUVxVByPqUUVgGWGfPQx0T-JTQT_wWO8o1KFWLaJmFkE4ewMybShX2KxhYs3XoOCj9IJsfN9u7XHj6b1M4Rrl6BwGXFq_1SowIxTVWTPeLmJKy6x7VqDjJMwiXUN8PVLKuVjQWg0OpSnZiA.Op1EWKkZvEEBRMF7LxMRTQ.m6PJFEAFU_r6MqNg&linktype=web",
-    "local": null
-   }
-  ],
-  "at": "2026-11-12"
- },
- "과학 (Mr Phillips)|ionic and covalent bonding": {
-  "en": "ionic and covalent bonding",
-  "ko": "이온 결합(ionic bonding)과 공유 결합(covalent bonding)",
-  "files": [
-   {
-    "name": "Chemical Bonds: Ionic and Covalent",
-    "kind": "youtube",
-    "url": "https://www.youtube.com/watch?v=lP_EsVY4CVg",
-    "local": null
-   },
-   {
-    "name": "What Are Dot and Cross Diagrams - Part 1| Properties of Matter | Chemistry | FuseSchool",
-    "kind": "youtube",
-    "url": "https://www.youtube.com/watch?v=7tHM-40iK7E",
-    "local": null
-   }
-  ],
-  "at": "2026-11-12"
- },
  "튜터 (Mr Cassels)|BRING IN YOUR MATERIALS FOR DIWALI FASHION PREPARATION TOMORROW!": {
   "en": "BRING IN YOUR MATERIALS FOR DIWALI FASHION PREPARATION TOMORROW! \n\n1. Register in your PSHCE Classes \n2. Go to your House Room\n3. Let's start making!!!\n\nFriday we walk the runway! So be ready. Who is gonna win?",
   "ko": "내일 디왈리 패션(Diwali fashion) 준비를 위한 재료를 가져오세요!\n\n1. PSHCE 수업에서 출석 등록하기\n2. 하우스 교실(House Room)로 가기\n3. 만들기 시작해요!!!\n\n금요일에는 런웨이(runway)를 걸어요! 그러니 준비하세요. 누가 이길까요?",
@@ -1495,5 +1463,273 @@ window.POST_DETAILS = {
   "ko": "LYM은 미첼 노인 요양원(Mitchell Care Home for the Elderly)과 함께 프로젝트를 진행하고 있습니다. 이 프로젝트의 하나로, 요양원이 요청한 물품을 모으기 위해 식품 기부 운동(food drive)을 마련했습니다. 저희 팀이 각 튜터 교실(tutor classroom)마다 상자를 하나씩 놓아두었고, 상자 안에는 채워 넣을 물품 목록이 들어 있습니다.\n\n튜터 선생님(tutor)들께서는 학생(tutee)들이 학급 기부에 각자 무엇을 낼지 정하도록 도와주시기 바랍니다. 상자는 2026년 12월 4일(다음 주 금요일)까지 채워 주시기 바랍니다. 그래야 물품을 거두어 12월 5일 토요일 요양원 방문 때 준비해 둘 수 있습니다.",
   "files": [],
   "at": "2026-11-27"
+ },
+ "과학 (Mr Phillips)|Photosynthesis Review": {
+  "en": "Photosynthesis Review\nClick on the link below to start the game",
+  "ko": "광합성(photosynthesis) 복습\n아래 링크를 클릭해 게임을 시작하세요",
+  "files": [
+   {
+    "name": "Quizizz is now Wayground | Teacher AI and Resources",
+    "kind": "web",
+    "url": "https://wayground.com/join?c=1MzQrT8ftlF7o9UDPGHaKxfnL1rxmzJ5Xs4TWwrKmBUeRP0jolBzeTcAekoMcoGQ9L_D3eEmxsRlkS6Kqfkdh3ZCR2WI0Pv6msYh6x56v65cneT9nA3nuD4QCaYXDrcaUDW_QwH-Nss5woQABMT4B12Zddg_wFi6DkhqGd4e_cgepy1Um0soidIjKGJEiLsMowFi3m8Vc4rXbukk_TPEBucA6w.9IdGsoyMh8E6Jf-6I2Hztg.KtPmpJ7zd168O5KG&linktype=web",
+    "local": null
+   }
+  ],
+  "at": "2026-11-30"
+ },
+ "과학 (Mr Phillips)|Limiting factors - Graph time - remember to upload your graph": {
+  "en": "Limiting factors - Graph time - remember to upload your graph",
+  "ko": "제한 요인(limiting factors) - 그래프(graph) 시간 - 그래프(graph)를 꼭 업로드하세요",
+  "files": [],
+  "at": "2026-11-30"
+ },
+ "과학 (Mr Phillips)|Photosynthesis recap - Poster time": {
+  "en": "Photosynthesis recap - Poster time\nSort out the pictures and put them in order on your poster",
+  "ko": "광합성(photosynthesis) 정리 - 포스터(poster) 시간\n그림들을 분류해서 포스터(poster)에 순서대로 붙이세요",
+  "files": [],
+  "at": "2026-11-30"
+ },
+ "과학 (Mr Phillips)|Limiting Factors of Photosynthesis": {
+  "en": "Limiting Factors of Photosynthesis",
+  "ko": "광합성의 제한 요인(Limiting Factors of Photosynthesis)",
+  "files": [
+   {
+    "name": "1.2 More about Photosynthesis",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6/view?usp=classroom_web",
+    "local": "post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p9.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "The simple story of photosynthesis and food - Amanda Ooten",
+    "kind": "youtube",
+    "url": "https://www.youtube.com/watch?v=eo5XndJaz-Y",
+    "local": null
+   },
+   {
+    "name": "Limiting Factors of Photosynthesis",
+    "kind": "gslides",
+    "url": "https://docs.google.com/presentation/d/1ZVwpNBsVd1eTNIi2SerfNIDTROpaBy91YteRhl-c8jc/edit?usp=classroom_web",
+    "local": "pdfs/photosynthesis/Limiting Factors of Photosynthesis.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p9.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p10.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p11.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p12.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p13.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p14.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p15.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p16.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p17.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p18.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p19.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p20.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p21.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p22.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p23.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p24.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p25.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p26.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p27.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p28.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Limiting_Factors_of_Photosynthesis_p29.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "GCSE Biology - Factors Affecting the Rate of Photosynthesis | Limiting Factor Graphs (2027/28 exams)",
+    "kind": "youtube",
+    "url": "https://www.youtube.com/watch?v=6sLrh-SDv_Y",
+    "local": null
+   }
+  ],
+  "at": "2026-11-30"
+ },
+ "휴머니티 (Mr Lawrence)|I am reminding you that your homework was due.": {
+  "en": "Dear Year 9,\n\nI am reminding you that your homework was due.\n\nThere are still a couple of people yet to submit it.\n\nThank you,\n\nMr. Lawrence",
+  "ko": "9학년 여러분께,\n\n숙제 마감일이 지났다는 것을 다시 알려 드립니다.\n\n아직 제출하지 않은 사람이 몇 명 있습니다.\n\n감사합니다,\n\nLawrence 선생님",
+  "files": [],
+  "at": "2026-11-30"
+ },
+ "컴퓨터 과학 (Ms Meha)|Google Sheet Exercise 2": {
+  "en": "Google Sheet Exercise 2\nEstigfend\nCount,Countif",
+  "ko": "구글 시트 연습 문제 2(Google Sheet Exercise 2)\nEstigfend\n개수 세기 함수(Count), 조건부 개수 세기 함수(Countif)",
+  "files": [],
+  "at": "2026-11-30"
+ },
+ "라살 교육|LEDU Cover Task w/c 30 November": {
+  "en": "LEDU Cover Task w/c 30 November\nDear Students,\n\nAs we approach the end of the year, this independent learning activity invites you to reflect on the experiences, people and moments that have shaped your year through four Advent values: Hope, Peace, Joy and Love.\n\nPlease complete the following tasks:\nTASK #1 — Watch and Discover: Watch the short animated film Soar and answer two reflection questions.\nTASK #2 — My Year in Four Moments: Reflect on four meaningful experiences from your year by writing four paragraphs using the PEEL structure.\nTASK #3 — Dear You, Thank You: Create a personalised letter or card of gratitude using Canva.\nSubmission Requirements\nYou must submit TWO pieces of work through Google Classroom:\nYour completed Google Doc worksheet, which has been assigned to you individually.\nYour Canva gratitude letter or card, exported and attached as a PDF, PNG or JPG.\nImportant Reminders\n\nComplete all three tasks independently.\nFollow the instructions and success criteria in the worksheet.\nThe Mastery/Challenge Tasks are optional.\nMake sure both pieces of work are attached before clicking Turn in.",
+  "ko": "LEDU 대체 과제 11월 30일 주간(w/c 30 November)\n학생 여러분께,\n\n한 해의 끝이 다가오는 지금, 이 자기주도 학습 활동(independent learning activity)은 네 가지 대림절 가치(Advent values)인 희망(Hope), 평화(Peace), 기쁨(Joy), 사랑(Love)을 통해 여러분의 한 해를 만들어 온 경험, 사람, 순간을 되돌아보도록 합니다.\n\n다음 과제를 완성하세요:\n과제 1(TASK #1) — 보고 발견하기(Watch and Discover): 짧은 애니메이션 영화 Soar를 보고 성찰 질문(reflection questions) 두 개에 답하세요.\n과제 2(TASK #2) — 네 순간으로 본 나의 한 해(My Year in Four Moments): PEEL 구조(PEEL structure)를 사용해 네 개의 문단을 써서 올해의 의미 있는 경험 네 가지를 되돌아보세요.\n과제 3(TASK #3) — 당신에게, 고마워요(Dear You, Thank You): Canva를 사용해 나만의 감사 편지나 카드(letter or card of gratitude)를 만드세요.\n제출 요건(Submission Requirements)\n구글 클래스룸(Google Classroom)으로 결과물 두 개(TWO pieces of work)를 제출해야 합니다:\n개인별로 배정된, 완성한 구글 문서 활동지(Google Doc worksheet).\nPDF, PNG 또는 JPG로 내보내기(exported) 해서 첨부한 Canva 감사 편지나 카드.\n중요 알림(Important Reminders)\n\n세 과제 모두 혼자 힘으로(independently) 완성하세요.\n활동지의 안내와 성공 기준(success criteria)을 따르세요.\n숙달/도전 과제(Mastery/Challenge Tasks)는 선택 사항입니다.\n제출(Turn in)을 누르기 전에 두 결과물이 모두 첨부되었는지 꼭 확인하세요.",
+  "files": [],
+  "at": "2026-11-30"
  }
 };
