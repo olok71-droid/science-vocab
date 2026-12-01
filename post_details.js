@@ -6,26 +6,6 @@ window.POST_DETAILS = {
   "files": [],
   "at": "2026-10-06"
  },
- "튜터 (Mr Cassels)|BRING IN YOUR MATERIALS FOR DIWALI FASHION PREPARATION TOMORROW!": {
-  "en": "BRING IN YOUR MATERIALS FOR DIWALI FASHION PREPARATION TOMORROW! \n\n1. Register in your PSHCE Classes \n2. Go to your House Room\n3. Let's start making!!!\n\nFriday we walk the runway! So be ready. Who is gonna win?",
-  "ko": "내일 디왈리 패션(Diwali fashion) 준비를 위한 재료를 가져오세요!\n\n1. PSHCE 수업에서 출석 등록하기\n2. 하우스 교실(House Room)로 가기\n3. 만들기 시작해요!!!\n\n금요일에는 런웨이(runway)를 걸어요! 그러니 준비하세요. 누가 이길까요?",
-  "files": [
-   {
-    "name": "PSHCE Plan.png",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1hiRshSiJ_EUkM9IpsE_vwC4QK-1Uc9-c/view&usp=classroom_web",
-    "local": "post_files/1hiRshSiJ_EUkM9IpsE_vwC4QK-1Uc9-c.png",
-    "pages": [
-     {
-      "src": "assets/pages/post_files/1hiRshSiJ_EUkM9IpsE_vwC4QK_1Uc9_c.png",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
-  "at": "2026-11-12"
- },
  "과학 (Mr Phillips)|Circuits": {
   "en": "electrical circuits and symbols\nClick on the link below to start the game",
   "ko": "전기 회로(electrical circuits)와 기호(symbols)\n아래 링크를 눌러 게임을 시작하세요",
@@ -79,12 +59,6 @@ window.POST_DETAILS = {
  "드라마|Hi everyone, The deadline for the FOBISIA Monologue Competition is nearing.": {
   "en": "Hi everyone, \n\nThe deadline for the FOBISIA Monologue Competition is nearing. \n\nIf you are interested in entering the competition, then please drop me an email and let me know a day and a time on the week commencing 23rd November (2 weeks away) when you would be free to do the recording. \n\nWe will need around 20 minutes for you to perform to me once, get some final feedback and then film it a couple of times to get the best take. Please note you need to have your lines memorised. It can be before school, after school or during a tutor time if your tutor gives you permission first\n\nHope to hear from some of you soon. There's a lot of talent in Year 9, so I hope we have a few entries. Looks great on your CV too, entering an Asia-wide speech and drama competition. \n\nAll the best\nMs Heather",
   "ko": "여러분 안녕하세요, \n\nFOBISIA 독백 대회(Monologue Competition) 마감이 다가오고 있습니다. \n\n대회 참가에 관심이 있다면 저에게 이메일을 보내서, 11월 23일이 시작되는 주(2주 뒤) 중 녹화할 수 있는 날짜와 시간을 알려 주세요. \n\n여러분이 제 앞에서 한 번 공연(perform)하고, 마지막 피드백(feedback)을 받은 뒤, 가장 좋은 테이크(take)를 얻기 위해 두어 번 촬영하는 데 약 20분이 필요합니다. 대사(lines)는 반드시 외워 와야 한다는 점에 유의하세요. 등교 전, 방과 후, 또는 담임(tutor) 선생님께 먼저 허락을 받으면 튜터 시간(tutor time) 중에도 할 수 있습니다\n\n곧 몇몇 학생들에게서 연락이 오기를 바랍니다. 9학년(Year 9)에는 재능 있는 학생이 많으니 몇 명은 참가하기를 바랍니다. 아시아 전역의 스피치·드라마 대회(speech and drama competition)에 참가하는 것은 이력서(CV)에도 아주 좋아 보입니다. \n\n잘 지내세요\nHeather 선생님",
-  "files": [],
-  "at": "2026-11-12"
- },
- "튜터 (Mr Cassels)|PSHCE - 12/11/26": {
-  "en": "PSHCE - 12/11/26\nEstigfend\nTaking Control of your Career",
-  "ko": "PSHCE(인성·사회·보건·경제 교육) - 12/11/26\nEstigfend\n나의 진로 주도하기(Taking Control of your Career)",
   "files": [],
   "at": "2026-11-12"
  },
@@ -1731,5 +1705,115 @@ window.POST_DETAILS = {
   "ko": "LEDU 대체 과제 11월 30일 주간(w/c 30 November)\n학생 여러분께,\n\n한 해의 끝이 다가오는 지금, 이 자기주도 학습 활동(independent learning activity)은 네 가지 대림절 가치(Advent values)인 희망(Hope), 평화(Peace), 기쁨(Joy), 사랑(Love)을 통해 여러분의 한 해를 만들어 온 경험, 사람, 순간을 되돌아보도록 합니다.\n\n다음 과제를 완성하세요:\n과제 1(TASK #1) — 보고 발견하기(Watch and Discover): 짧은 애니메이션 영화 Soar를 보고 성찰 질문(reflection questions) 두 개에 답하세요.\n과제 2(TASK #2) — 네 순간으로 본 나의 한 해(My Year in Four Moments): PEEL 구조(PEEL structure)를 사용해 네 개의 문단을 써서 올해의 의미 있는 경험 네 가지를 되돌아보세요.\n과제 3(TASK #3) — 당신에게, 고마워요(Dear You, Thank You): Canva를 사용해 나만의 감사 편지나 카드(letter or card of gratitude)를 만드세요.\n제출 요건(Submission Requirements)\n구글 클래스룸(Google Classroom)으로 결과물 두 개(TWO pieces of work)를 제출해야 합니다:\n개인별로 배정된, 완성한 구글 문서 활동지(Google Doc worksheet).\nPDF, PNG 또는 JPG로 내보내기(exported) 해서 첨부한 Canva 감사 편지나 카드.\n중요 알림(Important Reminders)\n\n세 과제 모두 혼자 힘으로(independently) 완성하세요.\n활동지의 안내와 성공 기준(success criteria)을 따르세요.\n숙달/도전 과제(Mastery/Challenge Tasks)는 선택 사항입니다.\n제출(Turn in)을 누르기 전에 두 결과물이 모두 첨부되었는지 꼭 확인하세요.",
   "files": [],
   "at": "2026-11-30"
+ },
+ "음악 (Mr Everett)|Jingle Bells": {
+  "en": "Jingle Bells",
+  "ko": "징글벨(Jingle Bells)",
+  "files": [
+   {
+    "name": "jingle-bells-flute.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1qsjY82OzFQuaM2tiHzkqX_CmIdumRjgJ/view?usp=classroom_web",
+    "local": "pdfs/music/jingle-bells-flute.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/music/jingle_bells_flute_p1.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "jingle-bells-viola.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/11tmEhB-B_dVJ8oaNw0k0LUq2kxOIUH_L/view?usp=classroom_web",
+    "local": "pdfs/music/jingle-bells-viola.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/music/jingle_bells_viola_p1.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "jingle-bells-cello.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/17Gg7gHZ1bELW5ptCD05UPjAOn5C1P6hn/view?usp=classroom_web",
+    "local": "pdfs/music/jingle-bells-cello.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/music/jingle_bells_cello_p1.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "jingle-bells-clarinet.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1CO9pU9BimYVk6l5zvJfLYEnrraRRfV4X/view?usp=classroom_web",
+    "local": "pdfs/music/jingle-bells-clarinet.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/music/jingle_bells_clarinet_p1.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "jingle-bells-trumpet.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1GJ84AcmiSRd_Uh0t-pT5VUS7ZvGhTrdL/view?usp=classroom_web",
+    "local": "pdfs/music/jingle-bells-trumpet.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/music/jingle_bells_trumpet_p1.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "jingle-bells-violin.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1MZ_8QkwvMd91-EagEInvoqBJyGtbY9-u/view?usp=classroom_web",
+    "local": "pdfs/music/jingle-bells-violin.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/music/jingle_bells_violin_p1.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "jingle-bells-alto-saxophone.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1q-7Ur0qWbBhQtZvTZgihEoNHvP8V086n/view?usp=classroom_web",
+    "local": "pdfs/music/jingle-bells-alto-saxophone.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/music/jingle_bells_alto_saxophone_p1.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "at": "2026-12-01"
+ },
+ "음악 (Mr Everett)|Common Assessment 1 Reflection": {
+  "en": "Common Assessment 1 Reflection",
+  "ko": "공통 평가 1 성찰(Common Assessment 1 Reflection)",
+  "files": [],
+  "at": "2026-12-01"
+ },
+ "튜터 (Mr Cassels)|LYM Food and Supplies Collection": {
+  "en": "LYM Food and Supplies Collection\nHello everyone,\n\nIt would be great if we could fill a box for the donation which was mentioned in our assembly today. I know we don't have much time left, but please have a look at home or see if you can grab any bits from the supermarket before Friday.\n\nSuggested donations include:\nRice\nPasta\nBehoon\nSohoon\nMee suah\nCooking oil\nOats\nSugar\nCoffee\nMilo\nTea Bags\nToilet paper\nTooth paste\nBody wash\nShampoo\nLotion\nIf you know that you can bring something, then please add a comment to this assignment so that everyone else knows, and can try to bring something else.\n\nLet''s try and fill the box!",
+  "ko": "LYM 음식 및 생필품 모으기(LYM Food and Supplies Collection)\n안녕하세요 여러분,\n\n오늘 조회(assembly)에서 말씀드린 기부(donation)를 위해 상자 하나를 채울 수 있으면 좋겠습니다. 시간이 얼마 남지 않은 것은 알지만, 금요일 전까지 집에서 한번 찾아보거나 슈퍼마켓에서 조금이라도 살 수 있는지 봐 주세요.\n\n추천 기부 물품:\n쌀(Rice)\n파스타(Pasta)\n쌀국수(Behoon)\n당면(Sohoon)\n미수아 국수(Mee suah)\n식용유(Cooking oil)\n귀리(Oats)\n설탕(Sugar)\n커피(Coffee)\n마일로(Milo)\n티백(Tea Bags)\n화장지(Toilet paper)\n치약(Tooth paste)\n바디워시(Body wash)\n샴푸(Shampoo)\n로션(Lotion)\n무언가를 가져올 수 있다면, 이 과제(assignment)에 댓글을 달아 다른 사람들이 알고 다른 물품을 가져올 수 있도록 해 주세요.\n\n함께 상자를 채워 봅시다!",
+  "files": [],
+  "at": "2026-12-01"
  }
 };

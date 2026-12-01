@@ -1,5 +1,41 @@
 window.CLASSROOM_POSTS = [
  {
+  "subject": "음악 (Mr Everett)",
+  "date": "2026-12-01",
+  "type": "자료",
+  "title": "Jingle Bells",
+  "ko": "징글벨 수업 자료 게시",
+  "due": "",
+  "url": "https://classroom.google.com/c/ODc0NDIwMjU1MzU1"
+ },
+ {
+  "subject": "음악 (Mr Everett)",
+  "date": "2026-12-01",
+  "type": "과제",
+  "title": "Common Assessment 1 Reflection",
+  "ko": "1차 공통평가 돌아보기 과제",
+  "due": "",
+  "url": "https://classroom.google.com/c/ODc0NDIwMjU1MzU1"
+ },
+ {
+  "subject": "튜터 (Mr Cassels)",
+  "date": "2026-12-01",
+  "type": "과제",
+  "title": "LYM Food and Supplies Collection",
+  "ko": "양로원 기부용 음식·물품 모으기",
+  "due": "2026-12-04",
+  "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5/a/ODkzOTA2MzkxNzk5/details"
+ },
+ {
+  "subject": "튜터 (Mr Cassels)",
+  "date": "2026-12-01",
+  "type": "과제",
+  "title": "Bring your Reading Books!",
+  "ko": "준비물: 읽을 책 가져오기",
+  "due": "2026-12-02",
+  "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5/a/ODkxNjE0NTMzNTA5/details"
+ },
+ {
   "subject": "과학 (Mr Phillips)",
   "date": "2026-11-30",
   "type": "과제",
@@ -13,7 +49,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-30",
   "type": "과제",
   "title": "Limiting factors - Graph time - remember to upload your graph",
-  "ko": "광합성 제한요인 그래프 그려 올리기",
+  "ko": "제한 요인 그래프 그려서 업로드하기",
   "due": "2026-12-06",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -31,7 +67,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-30",
   "type": "자료",
   "title": "Limiting Factors of Photosynthesis",
-  "ko": "광합성 제한요인 수업자료",
+  "ko": "광합성 제한 요인 수업 자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -40,7 +76,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-30",
   "type": "공지",
   "title": "I am reminding you that your homework was due.",
-  "ko": "숙제 마감 지남, 미제출자 제출 독촉",
+  "ko": "숙제 미제출자 제출 독촉",
   "due": "",
   "url": "https://classroom.google.com/c/ODY5MTMxODczMjMz"
  },
@@ -49,16 +85,16 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-30",
   "type": "과제",
   "title": "Google Sheet Exercise 2",
-  "ko": "구글 시트 연습 과제 2",
+  "ko": "구글 시트 연습 2 과제",
   "due": "2026-12-07",
-  "url": "https://classroom.google.com/c/ODY5MTMyODc2ODQ4"
+  "url": "https://classroom.google.com/c/ODY5MTMyODc2ODQ4/a/OTAxNDA2OTA4ODU4/details"
  },
  {
   "subject": "라살 교육",
   "date": "2026-11-30",
   "type": "과제",
   "title": "LEDU Cover Task w/c 30 November",
-  "ko": "11월 30일 주간 라살 교육 대체 과제",
+  "ko": "11월 30일 주 LEDU 대체 과제",
   "due": "2026-12-01",
   "url": "https://classroom.google.com/c/ODcyMDg0NDQyODUz/a/ODkzODU3NzA1Mzg0/details"
  },
@@ -76,7 +112,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-27",
   "type": "공지",
   "title": "The LYM is running a project with Mitchell Care Home for the Elderly.",
-  "ko": "요양원 기부용 상자를 반별로 목록 물품으로 채우기",
+  "ko": "준비물: 양로원 기부 음식, 반 상자에 넣기",
   "due": "",
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  },
@@ -94,7 +130,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "과제",
   "title": "Adaptation of leaf - worksheet fill in gaps",
-  "ko": "잎의 적응 학습지 빈칸 채우기",
+  "ko": "잎의 적응 빈칸 채우기 학습지",
   "due": "2026-12-02",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy/a/ODgzNjcxNTE2MTI3/details"
  },
@@ -103,7 +139,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "자료",
   "title": "1.2 More about Photosynthesis - the leaf structure",
-  "ko": "광합성 심화: 잎 구조 수업자료",
+  "ko": "광합성 심화 - 잎 구조 수업 자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -139,7 +175,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "공지",
   "title": "Rewards between 9th November and today!",
-  "ko": "인성 칭찬 명단 PDF, 다음 보상은 방학 후 배부",
+  "ko": "인성 표창 명단 공개, 보상쪽지는 방학 후",
   "due": "",
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  },
@@ -148,7 +184,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "공지",
   "title": "Please be informed that, starting this week and for the next six weeks, the MPH will be unavailable for student use duri",
-  "ko": "6주간 점심시간 MPH 학생 사용 불가",
+  "ko": "6주간 점심시간 MPH 사용 불가",
   "due": "",
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  },
@@ -157,7 +193,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-25",
   "type": "과제",
   "title": "testing for starch worksheet",
-  "ko": "녹말 검출 실험 학습지 풀기",
+  "ko": "녹말 검출 학습지 풀기",
   "due": "2026-12-01",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -166,7 +202,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-25",
   "type": "자료",
   "title": "Photosynthesis - Testing for Starch",
-  "ko": "광합성 녹말 검출 수업자료",
+  "ko": "광합성 녹말 검출 수업 자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -193,7 +229,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-25",
   "type": "공지",
   "title": "What are you thinking of choosing for your IGCSE?",
-  "ko": "튜터 시간에 IGCSE 선택과목 희망 설문 작성",
+  "ko": "IGCSE 선택과목 관심 설문 작성",
   "due": "",
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  },
@@ -229,7 +265,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-24",
   "type": "과제",
   "title": "Bring your Reading Books!",
-  "ko": "독서용 책 지참",
+  "ko": "준비물: 읽을 책 가져오기",
   "due": "2026-11-25",
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  },
@@ -265,7 +301,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-23",
   "type": "자료",
   "title": "Photosynthesis",
-  "ko": "광합성 수업자료",
+  "ko": "광합성 수업 자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -274,16 +310,16 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-23",
   "type": "과제",
   "title": "Google Spreadsheet Exercise 1",
-  "ko": "구글 스프레드시트 연습 과제 1",
+  "ko": "구글 스프레드시트 연습 1 과제",
   "due": "2026-11-30",
-  "url": "https://classroom.google.com/c/ODY5MTMyODc2ODQ4/a/ODkxNTM0ODQyNTI0/details"
+  "url": "https://classroom.google.com/c/ODY5MTMyODc2ODQ4"
  },
  {
   "subject": "튜터 (Mr Cassels)",
   "date": "2026-11-23",
   "type": "과제",
   "title": "Christmas Party Drinks",
-  "ko": "크리스마스 파티 음료 준비 과제",
+  "ko": "크리스마스 파티 음료 준비",
   "due": "2026-12-10",
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  },
@@ -292,7 +328,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-22",
   "type": "과제",
   "title": "Cover Task w/c Nov 23 - Saint Benilde",
-  "ko": "11월 23일 주간 대체 과제(성 베닐드)",
+  "ko": "성 베닐드 관련 대체 과제",
   "due": "",
   "url": "https://classroom.google.com/c/ODcyMDg0NDQyODUz"
  },
@@ -310,7 +346,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-19",
   "type": "자료",
   "title": "CA2 Assessment - Paper and Markscheme",
-  "ko": "CA2 시험지와 채점기준표",
+  "ko": "CA2 평가 시험지와 채점 기준",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -319,7 +355,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-19",
   "type": "과제",
   "title": "Common Assessment Term 1",
-  "ko": "1학기 공통평가 과제 게시",
+  "ko": "1학기 공통평가 과제",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0NDIwMjU1MzU1"
  },
@@ -328,7 +364,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-18",
   "type": "공지",
   "title": "As Advent draws near, I’d love for you to join us for Mass.",
-  "ko": "대림절 미사 참석 희망자는 신청서 제출",
+  "ko": "대림절 미사 참석 신청 안내, 미사 후 간식 제공",
   "due": "",
   "url": "https://classroom.google.com/c/ODcyMDg0NDQyODUz"
  },
@@ -355,7 +391,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-17",
   "type": "공지",
   "title": "Cover Work 17/11/26",
-  "ko": "크롬 뮤직랩으로 Last Christmas나 Golden 만들기",
+  "ko": "Chrome Music Lab으로 노래 만들어 댓글로 제출",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0NDIwMjU1MzU1"
  },
@@ -364,7 +400,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-17",
   "type": "공지",
   "title": "House Meetings - Register in your Tutor Group First!",
-  "ko": "튜터반 출석 후 하우스별 장소에서 모임",
+  "ko": "하우스 모임 전 튜터반 출석 먼저",
   "due": "",
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  },
@@ -382,7 +418,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-16",
   "type": "과제",
   "title": "upload your completed IV graph for the filament lamp here",
-  "ko": "필라멘트 전구 IV 그래프 올리기",
+  "ko": "필라멘트 전구 IV 그래프 업로드",
   "due": "2026-11-22",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -391,7 +427,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-16",
   "type": "자료",
   "title": "Resistance of a filament bulb",
-  "ko": "필라멘트 전구 저항 수업자료",
+  "ko": "필라멘트 전구 저항 수업 자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -463,7 +499,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-13",
   "type": "공지",
   "title": "Promote unity, build relationships, and empower people!",
-  "ko": "참여 감사 및 우승자 발표",
+  "ko": "참여 감사, 우승자 발표",
   "due": "",
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  },
@@ -481,7 +517,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-12",
   "type": "과제",
   "title": "Y9 Electricity Revision - Circuits",
-  "ko": "9학년 전기 복습: 회로 과제",
+  "ko": "9학년 전기 복습 - 회로 과제",
   "due": "2026-11-18",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -502,24 +538,6 @@ window.CLASSROOM_POSTS = [
   "ko": "독백대회 참가 시 녹화 일정 메일, 대사 암기 필수",
   "due": "",
   "url": "https://classroom.google.com/c/ODU2MDcxNDkxMzQ3"
- },
- {
-  "subject": "튜터 (Mr Cassels)",
-  "date": "2026-11-12",
-  "type": "과제",
-  "title": "PSHCE - 12/11/26",
-  "ko": "PSHCE 수업 과제",
-  "due": "",
-  "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
- },
- {
-  "subject": "튜터 (Mr Cassels)",
-  "date": "2026-11-11",
-  "type": "공지",
-  "title": "BRING IN YOUR MATERIALS FOR DIWALI FASHION PREPARATION TOMORROW!",
-  "ko": "준비물: 디왈리 패션쇼 만들기 재료 지참",
-  "due": "",
-  "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  }
 ];
-window.CLASSROOM_POSTS_AT = "2026-11-30 18:15";
+window.CLASSROOM_POSTS_AT = "2026-12-01 18:15";
