@@ -19,43 +19,6 @@ window.POST_DETAILS = {
   ],
   "at": "2026-11-12"
  },
- "과학 (Mr Phillips)|Y9 Electricity Revision - Circuits": {
-  "en": "Y9 Electricity Revision - Circuits",
-  "ko": "9학년 전기(electricity) 복습 - 회로(circuits)",
-  "files": [],
-  "at": "2026-11-12"
- },
- "과학 (Mr Phillips)|Electrical revision": {
-  "en": "Electrical revision",
-  "ko": "전기(electrical) 복습",
-  "files": [
-   {
-    "name": "How to Build Real Circuits that Work - GCSE Physics PRACTICAL",
-    "kind": "youtube",
-    "url": "https://www.youtube.com/watch?v=kz9-oMMWI6Q",
-    "local": null
-   },
-   {
-    "name": "‪Circuit Construction Kit: DC‬",
-    "kind": "web",
-    "url": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html",
-    "local": null
-   },
-   {
-    "name": "Current vs Voltage | What's The Difference?",
-    "kind": "youtube",
-    "url": "https://www.youtube.com/watch?v=gOk3pl4hmeQ",
-    "local": null
-   },
-   {
-    "name": "Resistors | Electricity | Physics | FuseSchool",
-    "kind": "youtube",
-    "url": "https://www.youtube.com/watch?v=ue6w5aXhxjU",
-    "local": null
-   }
-  ],
-  "at": "2026-11-12"
- },
  "드라마|Hi everyone, The deadline for the FOBISIA Monologue Competition is nearing.": {
   "en": "Hi everyone, \n\nThe deadline for the FOBISIA Monologue Competition is nearing. \n\nIf you are interested in entering the competition, then please drop me an email and let me know a day and a time on the week commencing 23rd November (2 weeks away) when you would be free to do the recording. \n\nWe will need around 20 minutes for you to perform to me once, get some final feedback and then film it a couple of times to get the best take. Please note you need to have your lines memorised. It can be before school, after school or during a tutor time if your tutor gives you permission first\n\nHope to hear from some of you soon. There's a lot of talent in Year 9, so I hope we have a few entries. Looks great on your CV too, entering an Asia-wide speech and drama competition. \n\nAll the best\nMs Heather",
   "ko": "여러분 안녕하세요, \n\nFOBISIA 독백 대회(Monologue Competition) 마감이 다가오고 있습니다. \n\n대회 참가에 관심이 있다면 저에게 이메일을 보내서, 11월 23일이 시작되는 주(2주 뒤) 중 녹화할 수 있는 날짜와 시간을 알려 주세요. \n\n여러분이 제 앞에서 한 번 공연(perform)하고, 마지막 피드백(feedback)을 받은 뒤, 가장 좋은 테이크(take)를 얻기 위해 두어 번 촬영하는 데 약 20분이 필요합니다. 대사(lines)는 반드시 외워 와야 한다는 점에 유의하세요. 등교 전, 방과 후, 또는 담임(tutor) 선생님께 먼저 허락을 받으면 튜터 시간(tutor time) 중에도 할 수 있습니다\n\n곧 몇몇 학생들에게서 연락이 오기를 바랍니다. 9학년(Year 9)에는 재능 있는 학생이 많으니 몇 명은 참가하기를 바랍니다. 아시아 전역의 스피치·드라마 대회(speech and drama competition)에 참가하는 것은 이력서(CV)에도 아주 좋아 보입니다. \n\n잘 지내세요\nHeather 선생님",
@@ -285,19 +248,6 @@ window.POST_DETAILS = {
   "ko": "하우스 모임(House Meetings) - 먼저 튜터 그룹(Tutor Group)에서 출석 등록(Register)하세요!\n11월 20일 금요일 & 11월 27일 금요일\n베닐드(Benilde)- 다목적홀(MPH)\n뮤티엔(Mutien)- 미술실(Art Room) \n미겔(Miguel)- 음악실(Music Room) E4-01\n하이메(Jaime)- 화이트 박스(White Box)",
   "files": [],
   "at": "2026-11-17"
- },
- "라살 교육|As Advent draws near, I’d love for you to join us for Mass.": {
-  "en": "Dear students,\n\nAs Advent draws near, I’d love for you to join us for Mass. In the middle of a busy school week, let’s take a little time to pause, pray together, and make room in our hearts for Christ.\n\nMass will be tomorrow, Thursday, 19 November, from 10:00 am to 10:55 am. All non-Muslim students are welcome. Snacks will be shared afterwards.\n\nIf you’d like to come, please register by 3:00 pm today using the attached link so we can add your name to the attendance list.\n\nGod bless,\nBrother Mico and Brother Miggy",
-  "ko": "학생 여러분께,\n\n대림절(Advent)이 다가오면서, 여러분이 미사(Mass)에 함께해 주면 좋겠습니다. 바쁜 학교 생활의 한 주 가운데, 잠시 멈추어 함께 기도하고 우리 마음에 그리스도(Christ)를 위한 자리를 마련하는 시간을 가져 봅시다.\n\n미사(Mass)는 내일, 11월 19일 목요일, 오전 10시부터 오전 10시 55분까지 있습니다. 무슬림이 아닌 학생은 누구나 환영합니다. 미사 후에는 간식을 함께 나눕니다.\n\n참석하고 싶다면, 출석 명단(attendance list)에 이름을 올릴 수 있도록 첨부된 링크로 오늘 오후 3시까지 신청(register)해 주세요.\n\n하느님의 축복을 빕니다(God bless),\n미코 수사(Brother Mico)와 미기 수사(Brother Miggy)",
-  "files": [
-   {
-    "name": "Mass Registration Form",
-    "kind": "form",
-    "url": "https://forms.gle/z6dmrr6VCxeZNb8P6",
-    "local": null
-   }
-  ],
-  "at": "2026-11-19"
  },
  "음악 (Mr Everett)|Common Assessment Term 1": {
   "en": "Common Assessment Term 1",
@@ -1815,5 +1765,197 @@ window.POST_DETAILS = {
   "ko": "LYM 음식 및 생필품 모으기(LYM Food and Supplies Collection)\n안녕하세요 여러분,\n\n오늘 조회(assembly)에서 말씀드린 기부(donation)를 위해 상자 하나를 채울 수 있으면 좋겠습니다. 시간이 얼마 남지 않은 것은 알지만, 금요일 전까지 집에서 한번 찾아보거나 슈퍼마켓에서 조금이라도 살 수 있는지 봐 주세요.\n\n추천 기부 물품:\n쌀(Rice)\n파스타(Pasta)\n쌀국수(Behoon)\n당면(Sohoon)\n미수아 국수(Mee suah)\n식용유(Cooking oil)\n귀리(Oats)\n설탕(Sugar)\n커피(Coffee)\n마일로(Milo)\n티백(Tea Bags)\n화장지(Toilet paper)\n치약(Tooth paste)\n바디워시(Body wash)\n샴푸(Shampoo)\n로션(Lotion)\n무언가를 가져올 수 있다면, 이 과제(assignment)에 댓글을 달아 다른 사람들이 알고 다른 물품을 가져올 수 있도록 해 주세요.\n\n함께 상자를 채워 봅시다!",
   "files": [],
   "at": "2026-12-01"
+ },
+ "과학 (Mr Phillips)|Transport systems in plants - worksheet": {
+  "en": "Transport systems in plants - worksheet",
+  "ko": "식물의 수송계(transport systems in plants) - 학습지(worksheet)",
+  "files": [],
+  "at": "2026-12-02"
+ },
+ "과학 (Mr Phillips)|Water uptake": {
+  "en": "Water uptake",
+  "ko": "물 흡수(water uptake)",
+  "files": [
+   {
+    "name": "Xylem and Phloem: Main Differences, Similarities, & Diagram",
+    "kind": "web",
+    "url": "https://www.sciencefacts.net/xylem-and-phloem.html",
+    "local": null
+   },
+   {
+    "name": "GCSE Biology - Active Transport (2026/27 exams)",
+    "kind": "youtube",
+    "url": "https://www.youtube.com/watch?v=tM0bGaaQ2jY",
+    "local": null
+   },
+   {
+    "name": "B2.4 Water uptake - roots",
+    "kind": "gslides",
+    "url": "https://docs.google.com/presentation/d/1CGihkOj3_0Sc5sQXapkAA38zSz2eGjrnsJpmXthog1Y/edit?usp=classroom_web",
+    "local": "pdfs/photosynthesis/B2.4 Water uptake - roots.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p9.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p10.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p11.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p12.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p13.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p14.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p15.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p16.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p17.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p18.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p19.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p20.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p21.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p22.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p23.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p24.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p25.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p26.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p27.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/B2_4_Water_uptake_roots_p28.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "The Color-Changing Celery Experiment!",
+    "kind": "youtube",
+    "url": "https://www.youtube.com/watch?v=KIug9Foou3s",
+    "local": null
+   }
+  ],
+  "at": "2026-12-02"
+ },
+ "라살 교육|Dear students, As Advent draws near, I’d love for you to join us for Mass.": {
+  "en": "Dear students,\n\nAs Advent draws near, I’d love for you to join us for Mass. In the middle of a busy school week, let’s take a little time to pause, pray together, and make room in our hearts for Christ.\n\nMass will be tomorrow, Thursday, 19 November, from 10:00 am to 10:55 am. All non-Muslim students are welcome. Snacks will be shared afterwards.\n\nIf you’d like to come, please register by 3:00 pm today using the attached link so we can add your name to the attendance list.\n\nGod bless,\nBrother Mico and Brother Miggy\nhttps://forms.gle/z6dmrr6VCxeZNb8P6",
+  "ko": "학생 여러분께,\n\n대림절(Advent)이 다가오면서, 여러분이 저희와 함께 미사(Mass)에 참여해 주면 좋겠습니다. 바쁜 학교 주간 한가운데에서, 잠시 멈추어 함께 기도하고, 우리 마음속에 그리스도(Christ)를 위한 자리를 마련하는 시간을 가져 봅시다.\n\n미사(Mass)는 내일, 11월 19일 목요일, 오전 10시부터 오전 10시 55분까지 있습니다. 무슬림(Muslim)이 아닌 모든 학생을 환영합니다. 미사 후에는 간식을 함께 나눕니다.\n\n참석하고 싶다면, 출석 명단에 이름을 올릴 수 있도록 오늘 오후 3시까지 첨부된 링크로 신청해 주세요.\n\n하느님의 축복이 있기를,\n미코 수사(Brother Mico)와 미기 수사(Brother Miggy)\nhttps://forms.gle/z6dmrr6VCxeZNb8P6",
+  "files": [
+   {
+    "name": "Mass Registration Form",
+    "kind": "form",
+    "url": "https://forms.gle/z6dmrr6VCxeZNb8P6",
+    "local": null
+   }
+  ],
+  "at": "2026-12-02"
  }
 };
