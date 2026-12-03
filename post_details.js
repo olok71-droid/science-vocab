@@ -6,19 +6,6 @@ window.POST_DETAILS = {
   "files": [],
   "at": "2026-10-06"
  },
- "과학 (Mr Phillips)|Circuits": {
-  "en": "electrical circuits and symbols\nClick on the link below to start the game",
-  "ko": "전기 회로(electrical circuits)와 기호(symbols)\n아래 링크를 눌러 게임을 시작하세요",
-  "files": [
-   {
-    "name": "Quizizz is now Wayground | Teacher AI and Resources",
-    "kind": "web",
-    "url": "https://wayground.com/join?c=h8iiwbAcHOtA-6o6LmNMqV5ZEgdaCHaxiuWv8nnlx4mtf0isPNKoiVAkXnnxNUda1WWa7NuVTWInUjpmX-ZBphj7y3j42BuqeCCGfjpMrQ-azvOvSvTcl8Tomp2qpgBlBtYLGTaBvNHWGKmh3lYM4_ZtaaHS8HZYUmxsWkuLQeEHrzKT5NtUWXXRb_cWp-rakD_UYnHVov6RM02-p_cLw6JiHQ.EqKwRws7_9_n5NDHd57osA.UAiW-PVUKHOA5ijF&linktype=web",
-    "local": null
-   }
-  ],
-  "at": "2026-11-12"
- },
  "드라마|Hi everyone, The deadline for the FOBISIA Monologue Competition is nearing.": {
   "en": "Hi everyone, \n\nThe deadline for the FOBISIA Monologue Competition is nearing. \n\nIf you are interested in entering the competition, then please drop me an email and let me know a day and a time on the week commencing 23rd November (2 weeks away) when you would be free to do the recording. \n\nWe will need around 20 minutes for you to perform to me once, get some final feedback and then film it a couple of times to get the best take. Please note you need to have your lines memorised. It can be before school, after school or during a tutor time if your tutor gives you permission first\n\nHope to hear from some of you soon. There's a lot of talent in Year 9, so I hope we have a few entries. Looks great on your CV too, entering an Asia-wide speech and drama competition. \n\nAll the best\nMs Heather",
   "ko": "여러분 안녕하세요, \n\nFOBISIA 독백 대회(Monologue Competition) 마감이 다가오고 있습니다. \n\n대회 참가에 관심이 있다면 저에게 이메일을 보내서, 11월 23일이 시작되는 주(2주 뒤) 중 녹화할 수 있는 날짜와 시간을 알려 주세요. \n\n여러분이 제 앞에서 한 번 공연(perform)하고, 마지막 피드백(feedback)을 받은 뒤, 가장 좋은 테이크(take)를 얻기 위해 두어 번 촬영하는 데 약 20분이 필요합니다. 대사(lines)는 반드시 외워 와야 한다는 점에 유의하세요. 등교 전, 방과 후, 또는 담임(tutor) 선생님께 먼저 허락을 받으면 튜터 시간(tutor time) 중에도 할 수 있습니다\n\n곧 몇몇 학생들에게서 연락이 오기를 바랍니다. 9학년(Year 9)에는 재능 있는 학생이 많으니 몇 명은 참가하기를 바랍니다. 아시아 전역의 스피치·드라마 대회(speech and drama competition)에 참가하는 것은 이력서(CV)에도 아주 좋아 보입니다. \n\n잘 지내세요\nHeather 선생님",
@@ -248,6 +235,19 @@ window.POST_DETAILS = {
   "ko": "하우스 모임(House Meetings) - 먼저 튜터 그룹(Tutor Group)에서 출석 등록(Register)하세요!\n11월 20일 금요일 & 11월 27일 금요일\n베닐드(Benilde)- 다목적홀(MPH)\n뮤티엔(Mutien)- 미술실(Art Room) \n미겔(Miguel)- 음악실(Music Room) E4-01\n하이메(Jaime)- 화이트 박스(White Box)",
   "files": [],
   "at": "2026-11-17"
+ },
+ "라살 교육|As Advent draws near, I’d love for you to join us for Mass.": {
+  "en": "Dear students,\n\nAs Advent draws near, I’d love for you to join us for Mass. In the middle of a busy school week, let’s take a little time to pause, pray together, and make room in our hearts for Christ.\n\nMass will be tomorrow, Thursday, 19 November, from 10:00 am to 10:55 am. All non-Muslim students are welcome. Snacks will be shared afterwards.\n\nIf you’d like to come, please register by 3:00 pm today using the attached link so we can add your name to the attendance list.\n\nGod bless,\nBrother Mico and Brother Miggy",
+  "ko": "학생 여러분께,\n\n대림절(Advent)이 다가오면서, 여러분이 미사(Mass)에 함께해 주면 좋겠습니다. 바쁜 학교 생활의 한 주 가운데, 잠시 멈추어 함께 기도하고 우리 마음에 그리스도(Christ)를 위한 자리를 마련하는 시간을 가져 봅시다.\n\n미사(Mass)는 내일, 11월 19일 목요일, 오전 10시부터 오전 10시 55분까지 있습니다. 무슬림이 아닌 학생은 누구나 환영합니다. 미사 후에는 간식을 함께 나눕니다.\n\n참석하고 싶다면, 출석 명단(attendance list)에 이름을 올릴 수 있도록 첨부된 링크로 오늘 오후 3시까지 신청(register)해 주세요.\n\n하느님의 축복을 빕니다(God bless),\n미코 수사(Brother Mico)와 미기 수사(Brother Miggy)",
+  "files": [
+   {
+    "name": "Mass Registration Form",
+    "kind": "form",
+    "url": "https://forms.gle/z6dmrr6VCxeZNb8P6",
+    "local": null
+   }
+  ],
+  "at": "2026-11-19"
  },
  "음악 (Mr Everett)|Common Assessment Term 1": {
   "en": "Common Assessment Term 1",
@@ -1945,17 +1945,277 @@ window.POST_DETAILS = {
   ],
   "at": "2026-12-02"
  },
- "라살 교육|Dear students, As Advent draws near, I’d love for you to join us for Mass.": {
-  "en": "Dear students,\n\nAs Advent draws near, I’d love for you to join us for Mass. In the middle of a busy school week, let’s take a little time to pause, pray together, and make room in our hearts for Christ.\n\nMass will be tomorrow, Thursday, 19 November, from 10:00 am to 10:55 am. All non-Muslim students are welcome. Snacks will be shared afterwards.\n\nIf you’d like to come, please register by 3:00 pm today using the attached link so we can add your name to the attendance list.\n\nGod bless,\nBrother Mico and Brother Miggy\nhttps://forms.gle/z6dmrr6VCxeZNb8P6",
-  "ko": "학생 여러분께,\n\n대림절(Advent)이 다가오면서, 여러분이 저희와 함께 미사(Mass)에 참여해 주면 좋겠습니다. 바쁜 학교 주간 한가운데에서, 잠시 멈추어 함께 기도하고, 우리 마음속에 그리스도(Christ)를 위한 자리를 마련하는 시간을 가져 봅시다.\n\n미사(Mass)는 내일, 11월 19일 목요일, 오전 10시부터 오전 10시 55분까지 있습니다. 무슬림(Muslim)이 아닌 모든 학생을 환영합니다. 미사 후에는 간식을 함께 나눕니다.\n\n참석하고 싶다면, 출석 명단에 이름을 올릴 수 있도록 오늘 오후 3시까지 첨부된 링크로 신청해 주세요.\n\n하느님의 축복이 있기를,\n미코 수사(Brother Mico)와 미기 수사(Brother Miggy)\nhttps://forms.gle/z6dmrr6VCxeZNb8P6",
+ "과학 (Mr Phillips)|拍照@Lily@furina@jingyi": {
+  "en": "拍照@Lily@furina@jingyi",
+  "ko": "사진 촬영@Lily@furina@jingyi",
   "files": [
    {
-    "name": "Mass Registration Form",
-    "kind": "form",
-    "url": "https://forms.gle/z6dmrr6VCxeZNb8P6",
-    "local": null
+    "name": "2026年12月3日11:48.jpg",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1jdxFaobDfzsqrNrThpkwWFtvXREtTinn/view&usp=classroom_web",
+    "local": "pdfs/genes/2026年12月3日11_48.jpg",
+    "pages": [
+     {
+      "src": "assets/pages/genes/2026_12_3_11_48.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "2026年12月3日11:48(1).jpg",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1es1cxbjqDsmRm4yByv4adQ_3TtZOf4C5/view?usp=classroom_web",
+    "local": "pdfs/genes/2026年12月3日11_48(1).jpg",
+    "pages": [
+     {
+      "src": "assets/pages/genes/2026_12_3_11_48_1_.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "2026年12月3日11:48(2).jpg",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1X-yoY_o9HV8UHTGoYcxIjg8VkcuSMuIP/view?usp=classroom_web",
+    "local": "pdfs/genes/2026年12月3日11_48(2).jpg",
+    "pages": [
+     {
+      "src": "assets/pages/genes/2026_12_3_11_48_2_.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
    }
   ],
-  "at": "2026-12-02"
+  "at": "2026-12-03"
+ },
+ "영어 (Mr Glanz)|Sources for speech task": {
+  "en": "Sources for speech task",
+  "ko": "연설 과제(speech task)를 위한 출처(sources)",
+  "files": [],
+  "at": "2026-12-03"
+ },
+ "영어 (Mr Glanz)|Second exemplar speech": {
+  "en": "Second exemplar speech",
+  "ko": "두 번째 모범 연설(exemplar speech)",
+  "files": [],
+  "at": "2026-12-03"
+ },
+ "영어 (Mr Glanz)|Slide deck for the Make your Voice Heard unit": {
+  "en": "Slide deck for the Make your Voice Heard unit",
+  "ko": "Make your Voice Heard(목소리를 내라) 단원(unit)용 슬라이드 자료(slide deck)",
+  "files": [
+   {
+    "name": "GGL - Make Your Voice Heard",
+    "kind": "gslides",
+    "url": "https://docs.google.com/presentation/d/1TTWVl-eZ_Z7DZwrYcDbLH76mFE3yKlpWJ49aEEwXucI/edit?usp=classroom_web",
+    "local": "pdfs/english/GGL - Make Your Voice Heard.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p9.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p10.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p11.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p12.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p13.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p14.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p15.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p16.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p17.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p18.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p19.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p20.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p21.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p22.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p23.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p24.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p25.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p26.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p27.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p28.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p29.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p30.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p31.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p32.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p33.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p34.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p35.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p36.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p37.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p38.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p39.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/english/GGL_Make_Your_Voice_Heard_p40.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "at": "2026-12-03"
  }
 };
