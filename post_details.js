@@ -6,12 +6,6 @@ window.POST_DETAILS = {
   "files": [],
   "at": "2026-10-06"
  },
- "드라마|Hi everyone, The deadline for the FOBISIA Monologue Competition is nearing.": {
-  "en": "Hi everyone, \n\nThe deadline for the FOBISIA Monologue Competition is nearing. \n\nIf you are interested in entering the competition, then please drop me an email and let me know a day and a time on the week commencing 23rd November (2 weeks away) when you would be free to do the recording. \n\nWe will need around 20 minutes for you to perform to me once, get some final feedback and then film it a couple of times to get the best take. Please note you need to have your lines memorised. It can be before school, after school or during a tutor time if your tutor gives you permission first\n\nHope to hear from some of you soon. There's a lot of talent in Year 9, so I hope we have a few entries. Looks great on your CV too, entering an Asia-wide speech and drama competition. \n\nAll the best\nMs Heather",
-  "ko": "여러분 안녕하세요, \n\nFOBISIA 독백 대회(Monologue Competition) 마감이 다가오고 있습니다. \n\n대회 참가에 관심이 있다면 저에게 이메일을 보내서, 11월 23일이 시작되는 주(2주 뒤) 중 녹화할 수 있는 날짜와 시간을 알려 주세요. \n\n여러분이 제 앞에서 한 번 공연(perform)하고, 마지막 피드백(feedback)을 받은 뒤, 가장 좋은 테이크(take)를 얻기 위해 두어 번 촬영하는 데 약 20분이 필요합니다. 대사(lines)는 반드시 외워 와야 한다는 점에 유의하세요. 등교 전, 방과 후, 또는 담임(tutor) 선생님께 먼저 허락을 받으면 튜터 시간(tutor time) 중에도 할 수 있습니다\n\n곧 몇몇 학생들에게서 연락이 오기를 바랍니다. 9학년(Year 9)에는 재능 있는 학생이 많으니 몇 명은 참가하기를 바랍니다. 아시아 전역의 스피치·드라마 대회(speech and drama competition)에 참가하는 것은 이력서(CV)에도 아주 좋아 보입니다. \n\n잘 지내세요\nHeather 선생님",
-  "files": [],
-  "at": "2026-11-12"
- },
  "수학 (Mr Anan)|Answers for Exercise 9.3": {
   "en": "Answers for Exercise 9.3",
   "ko": "연습문제(Exercise) 9.3 정답(Answers)",
