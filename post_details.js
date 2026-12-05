@@ -941,6 +941,36 @@ window.POST_DETAILS = {
   ],
   "at": "2026-11-25"
  },
+ "수학 (Mr Anan)|Answers for the Junior Kangaroo competition questions. Please self mark": {
+  "en": "Answers for the Junior Kangaroo competition questions. Please self mark",
+  "ko": "주니어 캥거루 대회(Junior Kangaroo competition) 문제의 답입니다. 스스로 채점(self mark)하세요",
+  "files": [
+   {
+    "name": "jk-2015-s.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/14vTxlQ6uY0izMFUxjn8UwPlnlhEp2z0q/view?usp=classroom_web",
+    "local": "post_files/14vTxlQ6uY0izMFUxjn8UwPlnlhEp2z0q.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/post_files/14vTxlQ6uY0izMFUxjn8UwPlnlhEp2z0q_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/14vTxlQ6uY0izMFUxjn8UwPlnlhEp2z0q_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/14vTxlQ6uY0izMFUxjn8UwPlnlhEp2z0q_p3.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "at": "2026-11-25"
+ },
  "수학 (Mr Anan)|Junior Kangaroo Competition Question": {
   "en": "Junior Kangaroo Competition Question\nDear Students,\n\nLO: You should be able to complete at least half of the Junior Kangaroo Competition Questions which is a slightly more challenging competition than JMC (the last competition question you completed)\n\nWe will practice the Junior Kangaroo Competition Questions during lesson today. \n\nYou are allowed to work in pairs. Discussion with your table partner is allowed. Answers will be shared shortly for you to self mark.\n\nPlease do the work in your Maths exercise book",
   "ko": "주니어 캥거루 대회 문제(Junior Kangaroo Competition Question)\n학생 여러분,\n\n학습 목표(LO): 주니어 캥거루 대회 문제(Junior Kangaroo Competition Questions)의 최소 절반은 풀 수 있어야 합니다. 이 대회는 JMC(여러분이 지난번에 푼 대회 문제)보다 조금 더 어렵습니다\n\n오늘 수업 시간에 주니어 캥거루 대회 문제(Junior Kangaroo Competition Questions)를 연습할 것입니다.\n\n짝과 함께 풀어도 됩니다. 같은 책상 짝과 의논해도 됩니다. 스스로 채점(self mark)할 수 있도록 답을 곧 공유하겠습니다.\n\n수학 연습장(Maths exercise book)에 풀어 오세요",
@@ -2094,40 +2124,5 @@ window.POST_DETAILS = {
    }
   ],
   "at": "2026-12-03"
- },
- "수학 (Mr Anan)|Answers for the Junior Kangaroo competition questions": {
-  "en": "Answers for the Junior Kangaroo competition questions\nAnswers for the Junior Kangaroo competition questions. Please self mark",
-  "ko": "주니어 캥거루 대회(Junior Kangaroo competition) 문제 정답\n주니어 캥거루 대회(Junior Kangaroo competition) 문제의 정답입니다. 스스로 채점하세요(self mark).",
-  "files": [
-   {
-    "name": "jk-2016-s.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1ah9hxGXe8WiTqM0ilCTQmCvx1ddRND6X/view?usp=classroom_web",
-    "local": "post_files/1ah9hxGXe8WiTqM0ilCTQmCvx1ddRND6X.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/post_files/1ah9hxGXe8WiTqM0ilCTQmCvx1ddRND6X_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1ah9hxGXe8WiTqM0ilCTQmCvx1ddRND6X_p2.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1ah9hxGXe8WiTqM0ilCTQmCvx1ddRND6X_p3.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1ah9hxGXe8WiTqM0ilCTQmCvx1ddRND6X_p4.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
-  "at": "2026-12-05"
  }
 };
