@@ -6,93 +6,6 @@ window.POST_DETAILS = {
   "files": [],
   "at": "2026-10-06"
  },
- "수학 (Mr Anan)|Answers for Exercise 9.3": {
-  "en": "Answers for Exercise 9.3",
-  "ko": "연습문제(Exercise) 9.3 정답(Answers)",
-  "files": [
-   {
-    "name": "answers9_3.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1dsJM9aIPqLM_PBZwNtFNFRZBMAuxWS-9/view?usp=classroom_web",
-    "local": "post_files/1dsJM9aIPqLM_PBZwNtFNFRZBMAuxWS-9.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/post_files/1dsJM9aIPqLM_PBZwNtFNFRZBMAuxWS_9_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1dsJM9aIPqLM_PBZwNtFNFRZBMAuxWS_9_p2.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1dsJM9aIPqLM_PBZwNtFNFRZBMAuxWS_9_p3.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
-  "at": "2026-11-13"
- },
- "수학 (Mr Anan)|Dear Students, a reminder to complete your homework on Dr Frost": {
-  "en": "Dear Students, a reminder to complete your homework on Dr Frost",
-  "ko": "학생 여러분, Dr Frost에서 숙제(homework)를 끝내라는 안내(reminder)입니다",
-  "files": [],
-  "at": "2026-11-13"
- },
- "디자인 기술 (Mr Mathyk)|For your exam on Friday November 20 study the slide presentation.": {
-  "en": "For your exam on Friday November 20 study the slide presentation. Study everything from Situation, Design Brief, 5 R's of sustainability, materials, annotations, 2-pt perspective, rendering, package design, product design, to the target user (customer). You have the entire class for the exam. Be prepared!",
-  "ko": "11월 20일 금요일 시험을 위해 슬라이드 발표 자료(slide presentation)를 공부하세요. 상황(Situation), 디자인 개요(Design Brief), 지속가능성의 5R(5 R's of sustainability), 재료(materials), 주석(annotations), 2점 투시(2-pt perspective), 렌더링(rendering), 포장 디자인(package design), 제품 디자인(product design)부터 대상 사용자(고객)(target user (customer))까지 모두 공부하세요. 시험 시간은 수업 시간 전체입니다. 준비하세요!",
-  "files": [],
-  "at": "2026-11-13"
- },
- "튜터 (Mr Cassels)|Promote unity, build relationships, and empower people!": {
-  "en": "Promote unity, build relationships, and empower people!\n\nCongratulations on your participation. Here are the winners.",
-  "ko": "화합을 증진하고, 관계를 쌓고, 사람들에게 힘을 실어 주세요!\n\n참가해 주셔서 축하합니다. 수상자는 다음과 같습니다.",
-  "files": [
-   {
-    "name": "Winners.png",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1c6VxyXk9on_D3pYnXmid9vxwAGb9q_64/view&usp=classroom_web",
-    "local": "post_files/1c6VxyXk9on_D3pYnXmid9vxwAGb9q_64.png",
-    "pages": [
-     {
-      "src": "assets/pages/post_files/1c6VxyXk9on_D3pYnXmid9vxwAGb9q_64.png",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
-  "at": "2026-11-13"
- },
- "드라마|The FOBISIA Drama Festival is happening in Malaysia in March 2027!": {
-  "en": "The FOBISIA Drama Festival is happening in Malaysia in March 2027!\n\nFor those of you who love Drama, this is a chance to take part in a 4-day theatre festival where you take part in workshops, create theatre and perform in front of live audiences. There are also a range of fun evening activities, and you will make new friends with students from other FOBISIA schools across Asia.\n\nIf you're interested, please see the letter attached and ask your parents to sign you up in the next 10 days.\n\nFor those of you considering iGCSE Drama, this festival will really help you to develop the skills required for your Year 10 coursework.",
-  "ko": "FOBISIA 연극 페스티벌(Drama Festival)이 2027년 3월 말레이시아에서 열립니다!\n\n연극(Drama)을 좋아하는 학생들에게는 4일간 열리는 연극 페스티벌(theatre festival)에 참가할 기회입니다. 워크숍(workshops)에 참여하고, 연극을 만들고(create theatre), 실제 관객 앞에서 공연(perform in front of live audiences)하게 됩니다. 재미있는 저녁 활동도 다양하게 있고, 아시아 곳곳의 다른 FOBISIA 학교 학생들과 새 친구를 사귀게 될 것입니다.\n\n관심이 있으면 첨부된 안내문을 보고 10일 안에 부모님께 신청해 달라고 부탁하세요.\n\niGCSE 연극(iGCSE Drama)을 선택하려고 생각 중인 학생들에게 이 페스티벌은 10학년 과제(Year 10 coursework)에 필요한 기술(skills)을 키우는 데 정말 도움이 될 것입니다.",
-  "files": [
-   {
-    "name": "expression of Interest letter FOBISIA Senior Drama Festival 2026.docx",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1ZI9nYnkhnAUPK40QiGjBNu0RaLqUZNdl/view?usp=classroom_web",
-    "local": "pdfs/drama/expression of Interest letter FOBISIA Senior Drama Festival 2026.docx",
-    "pages": [
-     {
-      "src": "assets/pages/drama/expression_of_Interest_letter_FOBISIA_Senior_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/drama/expression_of_Interest_letter_FOBISIA_Senior_p2.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
-  "at": "2026-11-14"
- },
  "과학 (Mr Phillips)|GCSE Electricity V = IR Characteristics": {
   "en": "GCSE Electricity V = IR Characteristics\nClick on the link below to start the game",
   "ko": "GCSE 전기 V = IR 특성(Characteristics)\n아래 링크를 눌러 게임을 시작하세요",
@@ -1024,36 +937,6 @@ window.POST_DETAILS = {
     "kind": "youtube",
     "url": "https://www.youtube.com/watch?v=8yvN6MZAL54",
     "local": null
-   }
-  ],
-  "at": "2026-11-25"
- },
- "수학 (Mr Anan)|Answers for the Junior Kangaroo competition questions. Please self mark": {
-  "en": "Answers for the Junior Kangaroo competition questions. Please self mark",
-  "ko": "주니어 캥거루 대회(Junior Kangaroo competition) 문제의 답입니다. 스스로 채점(self mark)하세요",
-  "files": [
-   {
-    "name": "jk-2015-s.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/14vTxlQ6uY0izMFUxjn8UwPlnlhEp2z0q/view?usp=classroom_web",
-    "local": "post_files/14vTxlQ6uY0izMFUxjn8UwPlnlhEp2z0q.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/post_files/14vTxlQ6uY0izMFUxjn8UwPlnlhEp2z0q_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/14vTxlQ6uY0izMFUxjn8UwPlnlhEp2z0q_p2.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/14vTxlQ6uY0izMFUxjn8UwPlnlhEp2z0q_p3.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
    }
   ],
   "at": "2026-11-25"
@@ -2211,5 +2094,40 @@ window.POST_DETAILS = {
    }
   ],
   "at": "2026-12-03"
+ },
+ "수학 (Mr Anan)|Answers for the Junior Kangaroo competition questions": {
+  "en": "Answers for the Junior Kangaroo competition questions\nAnswers for the Junior Kangaroo competition questions. Please self mark",
+  "ko": "주니어 캥거루 대회(Junior Kangaroo competition) 문제 정답\n주니어 캥거루 대회(Junior Kangaroo competition) 문제의 정답입니다. 스스로 채점하세요(self mark).",
+  "files": [
+   {
+    "name": "jk-2016-s.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1ah9hxGXe8WiTqM0ilCTQmCvx1ddRND6X/view?usp=classroom_web",
+    "local": "post_files/1ah9hxGXe8WiTqM0ilCTQmCvx1ddRND6X.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/post_files/1ah9hxGXe8WiTqM0ilCTQmCvx1ddRND6X_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1ah9hxGXe8WiTqM0ilCTQmCvx1ddRND6X_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1ah9hxGXe8WiTqM0ilCTQmCvx1ddRND6X_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1ah9hxGXe8WiTqM0ilCTQmCvx1ddRND6X_p4.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "at": "2026-12-05"
  }
 };
