@@ -4,7 +4,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-03",
   "type": "공지",
   "title": "拍照@Lily@furina@jingyi",
-  "ko": "Yanxi Li가 사진 3장을 올림",
+  "ko": "학생이 친구들을 태그해 사진 3장을 올림",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -58,7 +58,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-02",
   "type": "과제",
   "title": "Transport systems in plants - worksheet",
-  "ko": "식물의 물질 운반 학습지 풀어 제출",
+  "ko": "식물 수송 체계 학습지 풀기",
   "due": "2026-12-08",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy/a/OTAxODUyNzQxODcw/details"
  },
@@ -112,7 +112,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-30",
   "type": "과제",
   "title": "Photosynthesis Review",
-  "ko": "Wayground(퀴즈) 광합성 복습 풀기",
+  "ko": "Wayground 광합성 복습 퀴즈",
   "due": "2026-12-06",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -121,16 +121,16 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-30",
   "type": "과제",
   "title": "Limiting factors - Graph time - remember to upload your graph",
-  "ko": "제한 요인 그래프 그려 올리기",
+  "ko": "제한 요인 그래프 그려서 업로드",
   "due": "2026-12-06",
-  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy/a/ODkzODU4NDA5NDQ1/details"
+  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
  {
   "subject": "과학 (Mr Phillips)",
   "date": "2026-11-30",
   "type": "과제",
   "title": "Photosynthesis recap - Poster time",
-  "ko": "광합성 정리 포스터 만들어 제출",
+  "ko": "광합성 복습 포스터 만들기",
   "due": "2026-12-06",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -157,7 +157,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-30",
   "type": "과제",
   "title": "Google Sheet Exercise 2",
-  "ko": "구글 시트 연습 2 과제",
+  "ko": "구글 시트 연습문제 2 풀기",
   "due": "2026-12-07",
   "url": "https://classroom.google.com/c/ODY5MTMyODc2ODQ4/a/OTAxNDA2OTA4ODU4/details"
  },
@@ -193,7 +193,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "과제",
   "title": "Leaf Structure and Function Photosynthesis",
-  "ko": "Wayground(퀴즈) 잎 구조와 기능 풀기",
+  "ko": "Wayground 잎 구조·기능 퀴즈",
   "due": "2026-12-02",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -265,7 +265,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-25",
   "type": "과제",
   "title": "testing for starch worksheet",
-  "ko": "녹말 검출 실험 학습지 제출",
+  "ko": "녹말 검출 실험 학습지 풀기",
   "due": "2026-12-01",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -346,7 +346,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-23",
   "type": "과제",
   "title": "Factors affecting photosynthesis",
-  "ko": "Wayground(퀴즈) 광합성 영향 요인 풀기",
+  "ko": "Wayground 광합성 영향 요인 퀴즈",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -382,7 +382,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-23",
   "type": "과제",
   "title": "Google Spreadsheet Exercise 1",
-  "ko": "구글 스프레드시트 연습 1 과제",
+  "ko": "구글 스프레드시트 연습문제 1 풀기",
   "due": "2026-11-30",
   "url": "https://classroom.google.com/c/ODY5MTMyODc2ODQ4"
  },
@@ -481,7 +481,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-16",
   "type": "과제",
   "title": "GCSE Electricity V = IR Characteristics",
-  "ko": "Wayground(퀴즈) V=IR 전기 특성 풀기",
+  "ko": "Wayground 전기 V=IR 특성 퀴즈",
   "due": "2026-11-22",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -490,7 +490,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-16",
   "type": "과제",
   "title": "upload your completed IV graph for the filament lamp here",
-  "ko": "필라멘트 전구 IV 그래프 올리기",
+  "ko": "필라멘트 전구 IV 그래프 업로드",
   "due": "2026-11-22",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -499,7 +499,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-16",
   "type": "자료",
   "title": "Resistance of a filament bulb",
-  "ko": "필라멘트 전구의 저항 수업 자료",
+  "ko": "필라멘트 전구 저항 수업 자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -531,4 +531,4 @@ window.CLASSROOM_POSTS = [
   "url": "https://classroom.google.com/c/ODY5MTMzNTAzMTU1"
  }
 ];
-window.CLASSROOM_POSTS_AT = "2026-12-06 04:27";
+window.CLASSROOM_POSTS_AT = "2026-12-06 18:08";
