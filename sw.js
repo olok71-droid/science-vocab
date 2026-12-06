@@ -2,7 +2,7 @@
 // 빌드 버전: v20260604-065736
 // 새 버전이 push되면 자동으로 클라이언트 새로고침.
 
-const CACHE_VERSION = 'v20261110-noy8';
+const CACHE_VERSION = 'v20261206-square';
 const CACHE_NAME = 'amy-study-' + CACHE_VERSION;
 const CORE_FILES = ["./", "checkpoint.html", "index.html"];
 

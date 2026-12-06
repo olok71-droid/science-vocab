@@ -1,0 +1,2 @@
+/* 2026-12-06 대표님 지시: 앱 안 테두리를 전부 직각으로 */
+*, *::before, *::after { border-radius: 0 !important; }
