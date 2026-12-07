@@ -6,50 +6,6 @@ window.POST_DETAILS = {
   "files": [],
   "at": "2026-10-06"
  },
- "과학 (Mr Phillips)|GCSE Electricity V = IR Characteristics": {
-  "en": "GCSE Electricity V = IR Characteristics\nClick on the link below to start the game",
-  "ko": "GCSE 전기 V = IR 특성(Characteristics)\n아래 링크를 눌러 게임을 시작하세요",
-  "files": [
-   {
-    "name": "Quizizz is now Wayground | Teacher AI and Resources",
-    "kind": "web",
-    "url": "https://wayground.com/join?c=FMA7EuHs2qwJtmKb1aSUUbozO-qkEjLf3_eowMA7jaPGB-APDhMxzQaBYbp5hWMpxTYCmr7l3u_p2cBcjw1ybDBoZarLx8-sR-COR6ODrdbrYrGepI_2MQJpp8PCoOgq3q880PELVRFkfgyvcfVyIQAkRTc0KMYuocxQbjRrdZgJdn5w8Afwck8vhAEjJ0qN6kbq4a_DTpF8NiuBtuOW0UVxDg.c3k53v6KPo7UofQXSdhwnQ.8YrhjmYuHEBWlB1l&linktype=web",
-    "local": null
-   }
-  ],
-  "at": "2026-11-16"
- },
- "과학 (Mr Phillips)|upload your completed IV graph for the filament lamp here": {
-  "en": "upload your completed IV graph for the filament lamp here",
-  "ko": "필라멘트 전구(filament lamp)의 완성된 IV 그래프(IV graph)를 여기에 올리세요",
-  "files": [],
-  "at": "2026-11-16"
- },
- "과학 (Mr Phillips)|Resistance of a filament bulb": {
-  "en": "Resistance of a filament bulb",
-  "ko": "필라멘트 전구(filament bulb)의 저항(resistance)",
-  "files": [
-   {
-    "name": "Light bulb filament",
-    "kind": "youtube",
-    "url": "https://www.youtube.com/watch?v=DIGqBb3iZPo",
-    "local": null
-   },
-   {
-    "name": "IV Characteristics of a Bulb Experiment - GCSE Physics Required Practical",
-    "kind": "youtube",
-    "url": "https://www.youtube.com/watch?v=z5pQ4hitt14",
-    "local": null
-   },
-   {
-    "name": "IV Characteristics of a Bulb Experiment RESULTS - GCSE Physics Required Practical",
-    "kind": "youtube",
-    "url": "https://www.youtube.com/watch?v=Oau4WrY4wNk",
-    "local": null
-   }
-  ],
-  "at": "2026-11-16"
- },
  "컴퓨터 과학 (Ms Meha)|Python Arrays": {
   "en": "Python Arrays\nEstigfend",
   "ko": "파이썬 배열(Python Arrays)\nEstigfend",
@@ -74,12 +30,6 @@ window.POST_DETAILS = {
     ]
    }
   ],
-  "at": "2026-11-16"
- },
- "미술|Please do not forget about the 2 primary research artworks deadline.": {
-  "en": "Hi Y9,\n\nPlease do not forget about the 2 primary research artworks deadline. Our goal is to complete this whole coursework by the end of T1, and we will not be able to do that if work is submitted late. Incomplete and missing work will have an effect on your T1 grade.\n\nThank you!,\nMs. Aileen",
-  "ko": "9학년(Y9) 여러분 안녕하세요,\n\n1차 조사 작품(primary research artworks) 2점의 마감일을 잊지 마세요. 우리의 목표는 1학기(T1)가 끝날 때까지 이 과제(coursework) 전체를 완성하는 것이며, 과제가 늦게 제출되면 그렇게 할 수 없습니다. 완성되지 않은 과제와 제출하지 않은 과제는 1학기(T1) 성적에 영향을 줍니다.\n\n감사합니다!,\nAileen 선생님",
-  "files": [],
   "at": "2026-11-16"
  },
  "영어 (Mr Glanz)|Make your voice heard - Vocab HW 2": {
@@ -142,19 +92,6 @@ window.POST_DETAILS = {
   "ko": "하우스 모임(House Meetings) - 먼저 튜터 그룹(Tutor Group)에서 출석 등록(Register)하세요!\n11월 20일 금요일 & 11월 27일 금요일\n베닐드(Benilde)- 다목적홀(MPH)\n뮤티엔(Mutien)- 미술실(Art Room) \n미겔(Miguel)- 음악실(Music Room) E4-01\n하이메(Jaime)- 화이트 박스(White Box)",
   "files": [],
   "at": "2026-11-17"
- },
- "라살 교육|As Advent draws near, I’d love for you to join us for Mass.": {
-  "en": "Dear students,\n\nAs Advent draws near, I’d love for you to join us for Mass. In the middle of a busy school week, let’s take a little time to pause, pray together, and make room in our hearts for Christ.\n\nMass will be tomorrow, Thursday, 19 November, from 10:00 am to 10:55 am. All non-Muslim students are welcome. Snacks will be shared afterwards.\n\nIf you’d like to come, please register by 3:00 pm today using the attached link so we can add your name to the attendance list.\n\nGod bless,\nBrother Mico and Brother Miggy",
-  "ko": "학생 여러분께,\n\n대림절(Advent)이 다가오면서, 여러분이 미사(Mass)에 함께해 주면 좋겠습니다. 바쁜 학교 생활의 한 주 가운데, 잠시 멈추어 함께 기도하고 우리 마음에 그리스도(Christ)를 위한 자리를 마련하는 시간을 가져 봅시다.\n\n미사(Mass)는 내일, 11월 19일 목요일, 오전 10시부터 오전 10시 55분까지 있습니다. 무슬림이 아닌 학생은 누구나 환영합니다. 미사 후에는 간식을 함께 나눕니다.\n\n참석하고 싶다면, 출석 명단(attendance list)에 이름을 올릴 수 있도록 첨부된 링크로 오늘 오후 3시까지 신청(register)해 주세요.\n\n하느님의 축복을 빕니다(God bless),\n미코 수사(Brother Mico)와 미기 수사(Brother Miggy)",
-  "files": [
-   {
-    "name": "Mass Registration Form",
-    "kind": "form",
-    "url": "https://forms.gle/z6dmrr6VCxeZNb8P6",
-    "local": null
-   }
-  ],
-  "at": "2026-11-19"
  },
  "음악 (Mr Everett)|Common Assessment Term 1": {
   "en": "Common Assessment Term 1",
@@ -386,99 +323,6 @@ window.POST_DETAILS = {
      },
      {
       "src": "assets/pages/genes/9B2_Photosynthesis_keywords_p2.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
-  "at": "2026-11-23"
- },
- "과학 (Mr Phillips)|CA2 Assessment - Paper and Markscheme": {
-  "en": "CA2 Assessment - Paper and Markscheme",
-  "ko": "CA2 평가(assessment) - 시험지(paper)와 채점 기준표(markscheme)",
-  "files": [
-   {
-    "name": "Y9 CA2 - 26/27 MS - KPH",
-    "kind": "gdoc",
-    "url": "https://docs.google.com/document/d/1XCRHocjfwUiQcCy6s7UtjlK4jAZX8ekiQ3zaxWtBdrQ/edit?usp=classroom_web",
-    "local": "pdfs/genes/Y9 CA2 - 26_27 MS - KPH.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/genes/Y9_CA2_26_27_MS_KPH_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/Y9_CA2_26_27_MS_KPH_p2.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   },
-   {
-    "name": "Y9 CA2 - 26_27.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1pjCaDmPbrN8p4-MruWSR1d4KKoHhH-FU/view?usp=classroom_web",
-    "local": "pdfs/genes/Y9 CA2 - 26_27.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/genes/Y9_CA2_26_27_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/Y9_CA2_26_27_p2.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/Y9_CA2_26_27_p3.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/Y9_CA2_26_27_p4.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/Y9_CA2_26_27_p5.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/Y9_CA2_26_27_p6.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/Y9_CA2_26_27_p7.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/Y9_CA2_26_27_p8.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/Y9_CA2_26_27_p9.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/Y9_CA2_26_27_p10.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/Y9_CA2_26_27_p11.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/Y9_CA2_26_27_p12.jpg",
       "tr": "",
       "note": ""
      }
@@ -1852,6 +1696,19 @@ window.POST_DETAILS = {
   ],
   "at": "2026-12-02"
  },
+ "라살 교육|Dear students, As Advent draws near, I’d love for you to join us for Mass.": {
+  "en": "Dear students,\n\nAs Advent draws near, I’d love for you to join us for Mass. In the middle of a busy school week, let’s take a little time to pause, pray together, and make room in our hearts for Christ.\n\nMass will be tomorrow, Thursday, 19 November, from 10:00 am to 10:55 am. All non-Muslim students are welcome. Snacks will be shared afterwards.\n\nIf you’d like to come, please register by 3:00 pm today using the attached link so we can add your name to the attendance list.\n\nGod bless,\nBrother Mico and Brother Miggy\nhttps://forms.gle/z6dmrr6VCxeZNb8P6",
+  "ko": "학생 여러분께,\n\n대림절(Advent)이 다가오면서, 여러분이 저희와 함께 미사(Mass)에 참여해 주면 좋겠습니다. 바쁜 학교 주간 한가운데에서, 잠시 멈추어 함께 기도하고, 우리 마음속에 그리스도(Christ)를 위한 자리를 마련하는 시간을 가져 봅시다.\n\n미사(Mass)는 내일, 11월 19일 목요일, 오전 10시부터 오전 10시 55분까지 있습니다. 무슬림(Muslim)이 아닌 모든 학생을 환영합니다. 미사 후에는 간식을 함께 나눕니다.\n\n참석하고 싶다면, 출석 명단에 이름을 올릴 수 있도록 오늘 오후 3시까지 첨부된 링크로 신청해 주세요.\n\n하느님의 축복이 있기를,\n미코 수사(Brother Mico)와 미기 수사(Brother Miggy)\nhttps://forms.gle/z6dmrr6VCxeZNb8P6",
+  "files": [
+   {
+    "name": "Mass Registration Form",
+    "kind": "form",
+    "url": "https://forms.gle/z6dmrr6VCxeZNb8P6",
+    "local": null
+   }
+  ],
+  "at": "2026-12-02"
+ },
  "과학 (Mr Phillips)|拍照@Lily@furina@jingyi": {
   "en": "拍照@Lily@furina@jingyi",
   "ko": "사진 촬영@Lily@furina@jingyi",
@@ -2124,5 +1981,223 @@ window.POST_DETAILS = {
    }
   ],
   "at": "2026-12-03"
+ },
+ "과학 (Mr Phillips)|Plant minerals": {
+  "en": "Plant minerals\nClick on the link below to start the game",
+  "ko": "식물 무기질(plant minerals)\n아래 링크를 클릭해 게임을 시작하세요",
+  "files": [
+   {
+    "name": "Quizizz is now Wayground | Teacher AI and Resources",
+    "kind": "web",
+    "url": "https://wayground.com/join?c=_LI4682GMxNnwvrFPriKaDw9Rj7gEQpJPf1mLtX857gGzbajzlG3RW3zPprITPQ_ViCKPINPwb2SzIJFKsClfsY3uq1F1UedPhojH2a9xS3sH1kwhOhPYMtqxm47kYQRMyCyDgeaD_xpMCdDLz-8iKElF2gqUmdiKzKX8tfEYR-GOZfMoj01-heKKYJ25CBJ9rv4Y6iXi69Ik-qF7X0mJuShMw.73WQD2BNmlsb7q7OPQdpkA.bvyfoKs-iHKLOFV1&linktype=web",
+    "local": null
+   }
+  ],
+  "at": "2026-12-07"
+ },
+ "과학 (Mr Phillips)|Plant mineral crossword": {
+  "en": "Plant mineral crossword",
+  "ko": "식물 무기질(plant mineral) 십자말풀이(crossword)",
+  "files": [],
+  "at": "2026-12-07"
+ },
+ "과학 (Mr Phillips)|Minerals and Plant growth - worksheet": {
+  "en": "Minerals and Plant growth - worksheet",
+  "ko": "무기질(minerals)과 식물 생장(plant growth) - 학습지(worksheet)",
+  "files": [],
+  "at": "2026-12-07"
+ },
+ "과학 (Mr Phillips)|Minerals and Plant Growth": {
+  "en": "Minerals and Plant Growth",
+  "ko": "무기질(minerals)과 식물 생장(plant growth)",
+  "files": [
+   {
+    "name": "Year 9 Science: Plant Growth and Minerals — Information Sheet.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1y6-3Du_0Z51jgCMxDzYM6KASTGAg3sLg/view?usp=classroom_web",
+    "local": "pdfs/photosynthesis/Year 9 Science_ Plant Growth and Minerals — Information Sheet.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/photosynthesis/Year_9_Science__Plant_Growth_and_Minerals_In_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/Year_9_Science__Plant_Growth_and_Minerals_In_p2.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "1.2 More about Photosynthesis",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6/view?usp=classroom_web",
+    "local": "post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/16s4XlKEF5eGEBfMzL83kuRSNttBtZMY6_p9.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Plant Nutrition | Plants | Biology | FuseSchool",
+    "kind": "youtube",
+    "url": "https://www.youtube.com/watch?v=w_x-WDdQdxI",
+    "local": null
+   },
+   {
+    "name": "TC Plant minerals",
+    "kind": "gslides",
+    "url": "https://docs.google.com/presentation/d/1pkBgWIbj5m4clLlo6joADY5MhYb3m_5PVMQT_zXhfd4/edit?usp=classroom_web",
+    "local": "pdfs/photosynthesis/TC Plant minerals.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/photosynthesis/TC_Plant_minerals_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/TC_Plant_minerals_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/TC_Plant_minerals_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/TC_Plant_minerals_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/TC_Plant_minerals_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/TC_Plant_minerals_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/TC_Plant_minerals_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/TC_Plant_minerals_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/TC_Plant_minerals_p9.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/TC_Plant_minerals_p10.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/TC_Plant_minerals_p11.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/TC_Plant_minerals_p12.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/photosynthesis/TC_Plant_minerals_p13.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Can we create the \"perfect\" farm? - Brent Loken",
+    "kind": "youtube",
+    "url": "https://www.youtube.com/watch?v=xFqecEtdGZ0",
+    "local": null
+   }
+  ],
+  "at": "2026-12-07"
+ },
+ "컴퓨터 과학 (Ms Meha)|Spreadsheet Formula Presentation": {
+  "en": "Spreadsheet Formula Presentation\nWork in Group",
+  "ko": "스프레드시트(spreadsheet) 수식(formula) 발표(presentation)\n모둠으로 하기",
+  "files": [
+   {
+    "name": "Spreadsheet_Formulas_Presentation_Activity.docx",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1B8y6VpaK_IB0uihVTVnAYe2dgQmj4Wq9/view?usp=classroom_web",
+    "local": "pdfs/cs/Spreadsheet_Formulas_Presentation_Activity.docx",
+    "pages": [
+     {
+      "src": "assets/pages/cs/Spreadsheet_Formulas_Presentation_Activity_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/cs/Spreadsheet_Formulas_Presentation_Activity_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/cs/Spreadsheet_Formulas_Presentation_Activity_p3.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "at": "2026-12-07"
  }
 };
