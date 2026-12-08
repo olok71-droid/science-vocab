@@ -6,32 +6,6 @@ window.POST_DETAILS = {
   "files": [],
   "at": "2026-10-06"
  },
- "컴퓨터 과학 (Ms Meha)|Python Arrays": {
-  "en": "Python Arrays\nEstigfend",
-  "ko": "파이썬 배열(Python Arrays)\nEstigfend",
-  "files": [],
-  "at": "2026-11-16"
- },
- "중국어 (Ying Ying老师)|T1 CA2 Model Essay": {
-  "en": "T1 CA2 Model Essay",
-  "ko": "1학기(T1) CA2 모범 작문(model essay)",
-  "files": [
-   {
-    "name": "Y9 T1 CA2 model essay.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1yp6sgr4As7k9kEkGou0CkJlQGxVohoLr/view?usp=classroom_web",
-    "local": "pdfs/chinese_y9/Y9 T1 CA2 model essay.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/chinese_y9/Y9_T1_CA2_model_essay_p1.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
-  "at": "2026-11-16"
- },
  "영어 (Mr Glanz)|Make your voice heard - Vocab HW 2": {
   "en": "Make your voice heard - Vocab HW 2",
   "ko": "너의 목소리를 내라(Make your voice heard) - 어휘 숙제(Vocab HW) 2",
@@ -92,6 +66,19 @@ window.POST_DETAILS = {
   "ko": "하우스 모임(House Meetings) - 먼저 튜터 그룹(Tutor Group)에서 출석 등록(Register)하세요!\n11월 20일 금요일 & 11월 27일 금요일\n베닐드(Benilde)- 다목적홀(MPH)\n뮤티엔(Mutien)- 미술실(Art Room) \n미겔(Miguel)- 음악실(Music Room) E4-01\n하이메(Jaime)- 화이트 박스(White Box)",
   "files": [],
   "at": "2026-11-17"
+ },
+ "라살 교육|As Advent draws near, I’d love for you to join us for Mass.": {
+  "en": "Dear students,\n\nAs Advent draws near, I’d love for you to join us for Mass. In the middle of a busy school week, let’s take a little time to pause, pray together, and make room in our hearts for Christ.\n\nMass will be tomorrow, Thursday, 19 November, from 10:00 am to 10:55 am. All non-Muslim students are welcome. Snacks will be shared afterwards.\n\nIf you’d like to come, please register by 3:00 pm today using the attached link so we can add your name to the attendance list.\n\nGod bless,\nBrother Mico and Brother Miggy",
+  "ko": "학생 여러분께,\n\n대림절(Advent)이 다가오면서, 여러분이 미사(Mass)에 함께해 주면 좋겠습니다. 바쁜 학교 생활의 한 주 가운데, 잠시 멈추어 함께 기도하고 우리 마음에 그리스도(Christ)를 위한 자리를 마련하는 시간을 가져 봅시다.\n\n미사(Mass)는 내일, 11월 19일 목요일, 오전 10시부터 오전 10시 55분까지 있습니다. 무슬림이 아닌 학생은 누구나 환영합니다. 미사 후에는 간식을 함께 나눕니다.\n\n참석하고 싶다면, 출석 명단(attendance list)에 이름을 올릴 수 있도록 첨부된 링크로 오늘 오후 3시까지 신청(register)해 주세요.\n\n하느님의 축복을 빕니다(God bless),\n미코 수사(Brother Mico)와 미기 수사(Brother Miggy)",
+  "files": [
+   {
+    "name": "Mass Registration Form",
+    "kind": "form",
+    "url": "https://forms.gle/z6dmrr6VCxeZNb8P6",
+    "local": null
+   }
+  ],
+  "at": "2026-11-19"
  },
  "음악 (Mr Everett)|Common Assessment Term 1": {
   "en": "Common Assessment Term 1",
@@ -1064,75 +1051,6 @@ window.POST_DETAILS = {
   "files": [],
   "at": "2026-11-26"
  },
- "수학 (Mr Anan)|Maths Escape Room": {
-  "en": "LO: Recall and apply key objectives and skills learnt in Term 1 to successfully escape the room\n\nMaths Escape Room\n\nPlease click on the link below to join. Choose proceed without signing in. You do not need to key in the code if you've clicked the link below but just in case the code is VEN3UH.\n\nTo successfully escape all the rooms, you will need to be able to use index laws and to write small and large numbers using standard form. You will also need to solve equations, substitute into expressions and expand brackets successfully.\n\nYou are encouraged to use previous class notes and classwork to go through the tasks and to use your books for working out.\n\nIf you are done with the escape room, please practice the attached JMC competition question. Answers are also attached for you to check your progress.",
-  "ko": "학습 목표(LO): 1학기(Term 1)에 배운 핵심 목표와 기술을 떠올리고 적용해서 방을 탈출한다\n\n수학 방탈출(Maths Escape Room)\n\n아래 링크를 눌러 참여하세요. 로그인 없이 진행(proceed without signing in)을 고르세요. 아래 링크를 눌렀다면 코드를 입력하지 않아도 되지만, 혹시 몰라 알려 주면 코드는 VEN3UH입니다.\n\n모든 방을 탈출하려면 지수 법칙(index laws)을 쓸 수 있어야 하고, 아주 작은 수와 아주 큰 수를 표준형(standard form)으로 쓸 수 있어야 합니다. 또 방정식 풀기(solve equations), 식에 값 대입하기(substitute into expressions), 괄호 전개하기(expand brackets)도 잘 해내야 합니다.\n\n문제를 풀 때 이전 수업 노트와 수업 과제(classwork)를 활용하고, 풀이 과정(working out)은 공책에 쓰기를 권합니다.\n\n방탈출을 다 끝냈으면 첨부된 JMC 경시대회(competition) 문제를 연습하세요. 자기 진도를 확인할 수 있도록 답안도 첨부되어 있습니다.",
-  "files": [
-   {
-    "name": "Year 9 Term 1 Intervention Escape Room",
-    "kind": "web",
-    "url": "https://student.amplify.com/join/VEN3UH",
-    "local": null
-   },
-   {
-    "name": "jmc-2016-s.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV/view?usp=classroom_web",
-    "local": "post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p2.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p3.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p4.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   },
-   {
-    "name": "jmc-2016-q.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1-Cpsiv7HJ0ctVD24m-NJy2_GEADJ4r7e/view?usp=classroom_web",
-    "local": "post_files/1-Cpsiv7HJ0ctVD24m-NJy2_GEADJ4r7e.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p2.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p3.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p4.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
-  "at": "2026-11-27"
- },
  "튜터 (Mr Cassels)|The LYM is running a project with Mitchell Care Home for the Elderly.": {
   "en": "The LYM is running a project with Mitchell Care Home for the Elderly. As part of this, we have organised a food drive to get items that the home requested. Our team has placed a cardboard box with a list of items to fill it with inside each of the tutor classrooms.\n\nWe kindly request that tutors help their tutees decide what they will each be contributing to the class donation. We request that the boxes be filled by 4th December 2026 (next Friday). This ensures that we are able to collect the items and have them ready for our visit to the home on Saturday 5th December.",
   "ko": "LYM은 미첼 노인 요양원(Mitchell Care Home for the Elderly)과 함께 프로젝트를 진행하고 있습니다. 이 프로젝트의 하나로, 요양원이 요청한 물품을 모으기 위해 식품 기부 운동(food drive)을 마련했습니다. 저희 팀이 각 튜터 교실(tutor classroom)마다 상자를 하나씩 놓아두었고, 상자 안에는 채워 넣을 물품 목록이 들어 있습니다.\n\n튜터 선생님(tutor)들께서는 학생(tutee)들이 학급 기부에 각자 무엇을 낼지 정하도록 도와주시기 바랍니다. 상자는 2026년 12월 4일(다음 주 금요일)까지 채워 주시기 바랍니다. 그래야 물품을 거두어 12월 5일 토요일 요양원 방문 때 준비해 둘 수 있습니다.",
@@ -1696,19 +1614,6 @@ window.POST_DETAILS = {
   ],
   "at": "2026-12-02"
  },
- "라살 교육|Dear students, As Advent draws near, I’d love for you to join us for Mass.": {
-  "en": "Dear students,\n\nAs Advent draws near, I’d love for you to join us for Mass. In the middle of a busy school week, let’s take a little time to pause, pray together, and make room in our hearts for Christ.\n\nMass will be tomorrow, Thursday, 19 November, from 10:00 am to 10:55 am. All non-Muslim students are welcome. Snacks will be shared afterwards.\n\nIf you’d like to come, please register by 3:00 pm today using the attached link so we can add your name to the attendance list.\n\nGod bless,\nBrother Mico and Brother Miggy\nhttps://forms.gle/z6dmrr6VCxeZNb8P6",
-  "ko": "학생 여러분께,\n\n대림절(Advent)이 다가오면서, 여러분이 저희와 함께 미사(Mass)에 참여해 주면 좋겠습니다. 바쁜 학교 주간 한가운데에서, 잠시 멈추어 함께 기도하고, 우리 마음속에 그리스도(Christ)를 위한 자리를 마련하는 시간을 가져 봅시다.\n\n미사(Mass)는 내일, 11월 19일 목요일, 오전 10시부터 오전 10시 55분까지 있습니다. 무슬림(Muslim)이 아닌 모든 학생을 환영합니다. 미사 후에는 간식을 함께 나눕니다.\n\n참석하고 싶다면, 출석 명단에 이름을 올릴 수 있도록 오늘 오후 3시까지 첨부된 링크로 신청해 주세요.\n\n하느님의 축복이 있기를,\n미코 수사(Brother Mico)와 미기 수사(Brother Miggy)\nhttps://forms.gle/z6dmrr6VCxeZNb8P6",
-  "files": [
-   {
-    "name": "Mass Registration Form",
-    "kind": "form",
-    "url": "https://forms.gle/z6dmrr6VCxeZNb8P6",
-    "local": null
-   }
-  ],
-  "at": "2026-12-02"
- },
  "과학 (Mr Phillips)|拍照@Lily@furina@jingyi": {
   "en": "拍照@Lily@furina@jingyi",
   "ko": "사진 촬영@Lily@furina@jingyi",
@@ -2199,5 +2104,216 @@ window.POST_DETAILS = {
    }
   ],
   "at": "2026-12-07"
+ },
+ "수학 (Mr Anan)|Year 9 Mathematics – Cover Work": {
+  "en": "Year 9 Mathematics – Cover Work\n\nGood morning students.\n\nAs I am away today, you will be completing the Mathematical Detective Challenge, which revisits the mathematical concepts we have covered in Chapters 1–10.\n\nPlease follow these instructions:\nComplete the entry task independently.\nComplete Mission 1 by identifying, correcting and explaining each mathematical mistake.\nComplete Mission 2 independently, showing all your mathematical workings.\nFor Mission 3, you may work with a partner after attempting the questions independently.\nRecord all your answers and workings in your Mathematics exercise book.\nComplete the extension challenge if you finish early.\nComplete the exit ticket before the end of the lesson.\nYou may refer to your Mathematics notes and textbook if you need support. However, please attempt each question independently before referring to your notes.\nRemember that this activity is an opportunity to identify gaps in your understanding before we begin learning new topics.\n\nAnswers are also attached here but only check and mark once completed a mission.",
+  "ko": "9학년 수학 – 대체 수업 과제(Cover Work)\n\n학생 여러분, 좋은 아침입니다.\n\n제가 오늘 자리에 없어서, 여러분은 1~10단원(Chapters 1–10)에서 배운 수학 개념을 다시 다루는 수학 탐정 챌린지(Mathematical Detective Challenge)를 하게 됩니다.\n\n다음 지시를 따라 주세요:\n시작 과제(entry task)를 혼자서 하세요.\n미션 1(Mission 1)은 각 수학적 실수(mathematical mistake)를 찾아내고, 고치고, 설명해서 완성하세요.\n미션 2(Mission 2)는 혼자서 하고, 풀이 과정(workings)을 모두 보여 주세요.\n미션 3(Mission 3)은 먼저 혼자 문제를 풀어 본 뒤 짝(partner)과 함께 해도 됩니다.\n모든 답과 풀이 과정을 수학 연습 공책(Mathematics exercise book)에 적으세요.\n일찍 끝나면 심화 챌린지(extension challenge)를 하세요.\n수업이 끝나기 전에 수업 마무리 확인 문제(exit ticket)를 하세요.\n도움이 필요하면 수학 노트와 교과서(textbook)를 참고해도 됩니다. 하지만 노트를 보기 전에 각 문제를 먼저 혼자 풀어 보세요.\n이 활동은 새 단원을 배우기 전에 여러분이 이해하지 못한 부분(gaps in your understanding)을 찾아내는 기회라는 것을 기억하세요.\n\n정답도 여기에 첨부되어 있지만, 미션 하나를 다 끝낸 뒤에만 확인하고 채점하세요.",
+  "files": [
+   {
+    "name": "Year_9_Cover_Answers.docx",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1pRFpB_E-7doGSHMVM9S3f45mLwTrKXsk/view?usp=classroom_web",
+    "local": "post_files/1pRFpB_E-7doGSHMVM9S3f45mLwTrKXsk.docx",
+    "pages": [
+     {
+      "src": "assets/pages/post_files/1pRFpB_E_7doGSHMVM9S3f45mLwTrKXsk_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1pRFpB_E_7doGSHMVM9S3f45mLwTrKXsk_p2.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "at": "2026-12-08"
+ },
+ "수학 (Mr Anan)|LO: Recall and apply key objectives and skills learnt in Term 1 to successfully escape the room": {
+  "en": "LO: Recall and apply key objectives and skills learnt in Term 1 to successfully escape the room\n\nMaths Escape Room\n\nPlease click on the link below to join. Choose proceed without signing in. You do not need to key in the code if you've clicked the link below but just in case the code is VEN3UH.\n\nTo successfully escape all the rooms, you will need to be able to use index laws and to write small and large numbers using standard form. You will also need to solve equations, substitute into expressions and expand brackets successfully. \n\nYou are encouraged to use previous class notes and classwork to go through the tasks and to use your books for working out. \n\nIf you are done with the escape room, please practice the attached JMC competition question. Answers are also attached for you to check your progress.",
+  "ko": "학습 목표(LO): 1학기(Term 1)에 배운 핵심 목표와 기술을 떠올리고 적용해서 방을 성공적으로 탈출하기\n\n수학 방탈출(Maths Escape Room)\n\n아래 링크를 눌러 참여하세요. '로그인하지 않고 계속하기(proceed without signing in)'를 고르세요. 아래 링크를 눌렀다면 코드를 입력하지 않아도 되지만, 혹시 몰라 알려 주면 코드는 VEN3UH입니다.\n\n모든 방을 성공적으로 탈출하려면 지수 법칙(index laws)을 쓸 줄 알아야 하고, 아주 작은 수와 아주 큰 수를 과학적 표기법(standard form)으로 쓸 줄 알아야 합니다. 또 방정식을 풀고(solve equations), 식에 값을 대입하고(substitute into expressions), 괄호를 전개하는 것(expand brackets)도 잘 해야 합니다.\n\n지난 수업 노트와 수업 과제(classwork)를 보면서 과제를 풀고, 풀이(working out)는 공책에 하기를 권합니다.\n\n방탈출을 다 끝냈다면 첨부된 JMC 경시대회(JMC competition) 문제를 연습하세요. 진도를 확인할 수 있도록 정답도 첨부되어 있습니다.",
+  "files": [
+   {
+    "name": "Join",
+    "kind": "web",
+    "url": "https://student.amplify.com/join/VEN3UH",
+    "local": null
+   },
+   {
+    "name": "jmc-2016-s.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV/view?usp=classroom_web",
+    "local": "post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p4.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "jmc-2016-q.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1-Cpsiv7HJ0ctVD24m-NJy2_GEADJ4r7e/view?usp=classroom_web",
+    "local": "post_files/1-Cpsiv7HJ0ctVD24m-NJy2_GEADJ4r7e.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p4.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "at": "2026-12-08"
+ },
+ "미술|Artist Interpretation A5": {
+  "en": "Artist Interpretation A5\nAt the due date, the following must be completed: \n\n-2 artist samples\n-2 primary research artworks\n-3/4 photos\n-1 artist development",
+  "ko": "작가 해석(Artist Interpretation) A5\n마감일까지 다음을 완성해야 합니다: \n\n-작가 샘플(artist samples) 2개\n-1차 조사 작품(primary research artworks) 2개\n-사진(photos) 3/4장\n-작가 발전(artist development) 1개",
+  "files": [],
+  "at": "2026-12-08"
+ },
+ "음악 (Mr Everett)|Jingle Bells extension work": {
+  "en": "Jingle Bells extension work",
+  "ko": "징글벨(Jingle Bells) 심화 과제(extension work)",
+  "files": [
+   {
+    "name": "Free Christmas Song Sheet Music PDFs for All Instruments",
+    "kind": "web",
+    "url": "https://www.christmasmusicsongs.com/",
+    "local": null
+   },
+   {
+    "name": "jingle-bells-variations-clarinet-kyle-coughlin.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1KrtnRdGZYyTxhP6QP_dlaEqV78uc8ewr/view?usp=classroom_web",
+    "local": "pdfs/music/jingle-bells-variations-clarinet-kyle-coughlin.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/music/jingle_bells_variations_clarinet_kyle_coughl_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/music/jingle_bells_variations_clarinet_kyle_coughl_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/music/jingle_bells_variations_clarinet_kyle_coughl_p3.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "at": "2026-12-08"
+ },
+ "중국어 (Ying Ying老师)|You will have a cover teacher in tomorrow, Mandarin lesson, because I am running mock speaking exams for the IGCSE stude": {
+  "en": "Hi Year 9, \n\nYou will have a cover teacher in tomorrow, Mandarin lesson, because I am running mock speaking exams for the IGCSE students. \n\nToday you will write a short guide to our school, 欢迎来SJI！. You can find all the instructions in the slides attached to this post. \n\n1. Write: answer the 3 questions on your sheet in full sentences, in your own way.\n- 我们的学校有什么设施？在哪儿？\n- 你今年学习什么科目？你最喜欢哪门课？为什么？\n- 你觉得学汉语怎么样？为什么？ \n2. Support: you may use the support slides, your notes and your folder. \n3. Draw: in the box at the bottom, draw a simple map or 2-3 buildings in our school, and label them in Chinese. Keep it simple. \n4. Hand in: tick the checklist, write your name and give your sheet to the cover teacher.\n5. Finished early? Check your work again first. If you have really finished, revise the Term 1 vocabulary on Quizlet.\n\nTry to use the sentence structures we have learned, for example 虽然……但是……, 只要……就…… and 既……又…….\n\nPlease work quietly and try your best. I look forward to reading your guides! \n\nYing Ying老师",
+  "ko": "9학년 여러분, 안녕하세요.\n\n제가 IGCSE 학생들의 모의 말하기 시험(mock speaking exam)을 진행하기 때문에, 내일 중국어(Mandarin) 수업에는 대리 선생님(cover teacher)이 들어오십니다.\n\n오늘은 우리 학교를 소개하는 짧은 안내문(guide) '欢迎来SJI！(SJI에 오신 것을 환영합니다!)'를 씁니다. 모든 안내는 이 글에 첨부된 슬라이드에 있습니다.\n\n1. 쓰기(Write): 활동지(sheet)에 있는 질문 3개에 완전한 문장(full sentences)으로, 자기 방식대로 답하세요.\n- 我们的学校有什么设施？在哪儿？(우리 학교에는 어떤 시설(设施, facilities)이 있나요? 어디에 있나요?)\n- 你今年学习什么科目？你最喜欢哪门课？为什么？(올해 어떤 과목(科目, subjects)을 배우나요? 어떤 수업을 가장 좋아하나요? 왜요?)\n- 你觉得学汉语怎么样？为什么？(중국어(汉语) 배우기가 어떻다고 생각하나요? 왜요?)\n2. 도움 자료(Support): 도움 슬라이드(support slides), 필기 노트(notes), 폴더(folder)를 사용해도 됩니다.\n3. 그리기(Draw): 맨 아래 칸에 우리 학교의 간단한 지도나 건물 2~3개를 그리고, 중국어로 이름표(label)를 붙이세요. 간단하게 그리세요.\n4. 제출(Hand in): 체크리스트(checklist)에 표시하고, 이름을 쓴 뒤 활동지를 대리 선생님께 내세요.\n5. 일찍 끝났나요? 먼저 자기 활동지를 다시 점검하세요. 정말 다 끝났으면 Quizlet에서 1학기(Term 1) 어휘(vocabulary)를 복습하세요.\n\n우리가 배운 문장 구조(sentence structures)를 써 보세요. 예를 들어 虽然……但是……(비록 ~이지만 ~하다), 只要……就……(~하기만 하면 ~하다), 既……又……(~하면서 또 ~하다).\n\n조용히 활동하고 최선을 다하세요. 여러분의 안내문을 읽는 것이 기대됩니다!\n\nYing Ying 선생님(老师)",
+  "files": [
+   {
+    "name": "Y9_U1_Wk17_cover_欢迎来SJI_write-up.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1r1p9tdoeWQPT4-MKtEt94k2c7dRrUxrO/view?usp=classroom_web",
+    "local": "pdfs/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write-up.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p9.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p10.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p11.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p12.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "at": "2026-12-08"
  }
 };
