@@ -6,67 +6,6 @@ window.POST_DETAILS = {
   "files": [],
   "at": "2026-10-06"
  },
- "영어 (Mr Glanz)|Make your voice heard - Vocab HW 2": {
-  "en": "Make your voice heard - Vocab HW 2",
-  "ko": "너의 목소리를 내라(Make your voice heard) - 어휘 숙제(Vocab HW) 2",
-  "files": [],
-  "at": "2026-11-17"
- },
- "수학 (Mr Anan)|CA2 Reflection": {
-  "en": "CA2 Reflection\nEstigfend\nLO: To reflect on my assessment performance, identify gaps in my understanding, and determine how I can improve.\n\nSteps:\n1. You will receive your marked paper. Please go through. Discussion is allowed for 3 minutes.\n2. Open GC to fill in your RAG analysis (5 mins)\n3. Open Metacognition reflection sheet at the back of your workbook to fill in actual score and reflection (2 mins)\n4. We will discuss selected questions\n5. Keep your paper, don't loose it.",
-  "ko": "CA2 되돌아보기(Reflection)\nEstigfend\n학습 목표(LO): 내 평가(assessment) 결과를 되돌아보고, 내가 이해하지 못한 부분(gaps in my understanding)을 찾고, 어떻게 나아질 수 있을지 정한다.\n\n순서:\n1. 채점된 시험지(marked paper)를 받는다. 꼼꼼히 살펴본다. 3분 동안 서로 이야기해도 된다.\n2. GC(구글 클래스룸)를 열어 RAG 분석(RAG analysis)을 채운다 (5분)\n3. 워크북(workbook) 맨 뒤에 있는 메타인지 되돌아보기 종이(Metacognition reflection sheet)를 펴서 실제 점수(actual score)와 되돌아보기(reflection)를 채운다 (2분)\n4. 고른 문제들을 같이 풀이·토론한다\n5. 시험지를 잘 보관하고, 잃어버리지 마라.",
-  "files": [],
-  "at": "2026-11-17"
- },
- "음악 (Mr Everett)|Cover Work 17/11/26": {
-  "en": "Cover Work 17/11/26\nApologies, I will not be in your lesson today. Please use the videos below to create either Last Christmas or Golden in Chrome Music Lab (link below). You can post a link to your finished song in the comments here. If you finish, try the other song, and if you complete both, use this playlist to pick another song:",
-  "ko": "대체 수업 과제(Cover Work) 17/11/26\n죄송하지만 오늘은 제가 수업에 들어가지 못합니다. 아래 영상을 보고 크롬 뮤직 랩(Chrome Music Lab)(아래 링크)에서 Last Christmas 또는 Golden 중 한 곡을 만드세요. 완성한 곡의 링크는 여기 댓글로 올리면 됩니다. 다 만들었으면 나머지 곡도 해 보고, 두 곡을 모두 끝냈으면 이 재생목록(playlist)에서 다른 곡을 골라 만드세요:",
-  "files": [
-   {
-    "name": "Chrome Music Lab - Song Maker",
-    "kind": "web",
-    "url": "https://musiclab.chromeexperiments.com/Song-Maker",
-    "local": null
-   },
-   {
-    "name": "Recreate Last Christmas (Intro) by Wham in Chrome Music Lab Song Maker",
-    "kind": "youtube",
-    "url": "https://www.youtube.com/watch?v=LXvYqBQurZQ",
-    "local": null
-   },
-   {
-    "name": "Recreate Last Christmas (Chorus) in Chrome Music Lab Song Maker",
-    "kind": "youtube",
-    "url": "https://www.youtube.com/watch?v=ImZCd07yYm8",
-    "local": null
-   },
-   {
-    "name": "Recreate 'Golden' by KPop Demon Hunters on Chrome Music Lab Song Maker",
-    "kind": "youtube",
-    "url": "https://www.youtube.com/watch?v=AU6SEdlSJmc",
-    "local": null
-   },
-   {
-    "name": "Chrome Music Lab 'Song Maker' Recreates - YouTube",
-    "kind": "web",
-    "url": "https://youtube.com/playlist?list=PLkF4DRqaz__aEcXwnJVjHmTdJDHVb7yYN&si=f8CBSG3sELNeJBEs",
-    "local": null
-   },
-   {
-    "name": "https://musiclab.chromeexperiments.com/Song-Maker/song/5777591478386688",
-    "kind": "web",
-    "url": "https://musiclab.chromeexperiments.com/Song-Maker/song/5777591478386688",
-    "local": null
-   }
-  ],
-  "at": "2026-11-17"
- },
- "튜터 (Mr Cassels)|House Meetings - Register in your Tutor Group First!": {
-  "en": "House Meetings - Register in your Tutor Group First!\nFriday 20th November & Friday 27th November\nBenilde- MPH\nMutien- Art Room \nMiguel- Music Room E4-01\nJaime- White Box",
-  "ko": "하우스 모임(House Meetings) - 먼저 튜터 그룹(Tutor Group)에서 출석 등록(Register)하세요!\n11월 20일 금요일 & 11월 27일 금요일\n베닐드(Benilde)- 다목적홀(MPH)\n뮤티엔(Mutien)- 미술실(Art Room) \n미겔(Miguel)- 음악실(Music Room) E4-01\n하이메(Jaime)- 화이트 박스(White Box)",
-  "files": [],
-  "at": "2026-11-17"
- },
  "라살 교육|As Advent draws near, I’d love for you to join us for Mass.": {
   "en": "Dear students,\n\nAs Advent draws near, I’d love for you to join us for Mass. In the middle of a busy school week, let’s take a little time to pause, pray together, and make room in our hearts for Christ.\n\nMass will be tomorrow, Thursday, 19 November, from 10:00 am to 10:55 am. All non-Muslim students are welcome. Snacks will be shared afterwards.\n\nIf you’d like to come, please register by 3:00 pm today using the attached link so we can add your name to the attendance list.\n\nGod bless,\nBrother Mico and Brother Miggy",
   "ko": "학생 여러분께,\n\n대림절(Advent)이 다가오면서, 여러분이 미사(Mass)에 함께해 주면 좋겠습니다. 바쁜 학교 생활의 한 주 가운데, 잠시 멈추어 함께 기도하고 우리 마음에 그리스도(Christ)를 위한 자리를 마련하는 시간을 가져 봅시다.\n\n미사(Mass)는 내일, 11월 19일 목요일, 오전 10시부터 오전 10시 55분까지 있습니다. 무슬림이 아닌 학생은 누구나 환영합니다. 미사 후에는 간식을 함께 나눕니다.\n\n참석하고 싶다면, 출석 명단(attendance list)에 이름을 올릴 수 있도록 첨부된 링크로 오늘 오후 3시까지 신청(register)해 주세요.\n\n하느님의 축복을 빕니다(God bless),\n미코 수사(Brother Mico)와 미기 수사(Brother Miggy)",
@@ -127,193 +66,6 @@ window.POST_DETAILS = {
     "kind": "youtube",
     "url": "https://www.youtube.com/watch?v=1j7DFjr0IdA",
     "local": null
-   }
-  ],
-  "at": "2026-11-23"
- },
- "과학 (Mr Phillips)|Photosynthesis - workbook questions": {
-  "en": "Photosynthesis - workbook questions",
-  "ko": "광합성(photosynthesis) - 워크북 문제(workbook questions)",
-  "files": [
-   {
-    "name": "1.1 Photosynthesis - workbook answers",
-    "kind": "gdoc",
-    "url": "https://docs.google.com/document/d/1BrPTj29dLP4tnvmqsayS_CK-ifLNYkJeR78lzsUf1mM/edit?usp=classroom_web",
-    "local": "pdfs/genes/1.1 Photosynthesis - workbook answers.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/genes/1_1_Photosynthesis_workbook_answers_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/1_1_Photosynthesis_workbook_answers_p2.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
-  "at": "2026-11-23"
- },
- "과학 (Mr Phillips)|Photosynthesis": {
-  "en": "Photosynthesis",
-  "ko": "광합성(photosynthesis)",
-  "files": [
-   {
-    "name": "Photosynthesis Bubble Simulation (Jar Left • Lamp Centre • Bubble Count Right)",
-    "kind": "web",
-    "url": "https://iwant2study.org/lookangejss/biology/ai/riazSulaimi/photosynthesis_bubble_sim_moving_lamp_glow.html",
-    "local": null
-   },
-   {
-    "name": "B2.1 Photosynthesis DCA",
-    "kind": "gslides",
-    "url": "https://docs.google.com/presentation/d/1SkVpWX_dGHoGxMQBtIIu7a6EpiqglxlRmCd21RW6BkA/edit?usp=classroom_web",
-    "local": "pdfs/genes/B2.1 Photosynthesis DCA.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p2.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p3.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p4.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p5.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p6.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p7.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p8.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p9.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p10.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p11.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p12.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p13.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p14.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p15.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/B2_1_Photosynthesis_DCA_p16.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   },
-   {
-    "name": "1.1 Photosynthesis and the carbon cycle",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1XSccCGZl0Rv6FpPHHXR76p3_TMQ-CDdK/view?usp=classroom_web",
-    "local": "post_files/1XSccCGZl0Rv6FpPHHXR76p3_TMQ-CDdK.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/post_files/1XSccCGZl0Rv6FpPHHXR76p3_TMQ_CDdK_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1XSccCGZl0Rv6FpPHHXR76p3_TMQ_CDdK_p2.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1XSccCGZl0Rv6FpPHHXR76p3_TMQ_CDdK_p3.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1XSccCGZl0Rv6FpPHHXR76p3_TMQ_CDdK_p4.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1XSccCGZl0Rv6FpPHHXR76p3_TMQ_CDdK_p5.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1XSccCGZl0Rv6FpPHHXR76p3_TMQ_CDdK_p6.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1XSccCGZl0Rv6FpPHHXR76p3_TMQ_CDdK_p7.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   },
-   {
-    "name": "9B2 Photosynthesis keywords.docx",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1byGLnQ87TjUaRD-73JGg6ephnxw4KsYD/view?usp=classroom_web",
-    "local": "pdfs/genes/9B2 Photosynthesis keywords.docx",
-    "pages": [
-     {
-      "src": "assets/pages/genes/9B2_Photosynthesis_keywords_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/genes/9B2_Photosynthesis_keywords_p2.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
    }
   ],
   "at": "2026-11-23"
@@ -1051,6 +803,75 @@ window.POST_DETAILS = {
   "files": [],
   "at": "2026-11-26"
  },
+ "수학 (Mr Anan)|Maths Escape Room": {
+  "en": "LO: Recall and apply key objectives and skills learnt in Term 1 to successfully escape the room\n\nMaths Escape Room\n\nPlease click on the link below to join. Choose proceed without signing in. You do not need to key in the code if you've clicked the link below but just in case the code is VEN3UH.\n\nTo successfully escape all the rooms, you will need to be able to use index laws and to write small and large numbers using standard form. You will also need to solve equations, substitute into expressions and expand brackets successfully.\n\nYou are encouraged to use previous class notes and classwork to go through the tasks and to use your books for working out.\n\nIf you are done with the escape room, please practice the attached JMC competition question. Answers are also attached for you to check your progress.",
+  "ko": "학습 목표(LO): 1학기(Term 1)에 배운 핵심 목표와 기술을 떠올리고 적용해서 방을 탈출한다\n\n수학 방탈출(Maths Escape Room)\n\n아래 링크를 눌러 참여하세요. 로그인 없이 진행(proceed without signing in)을 고르세요. 아래 링크를 눌렀다면 코드를 입력하지 않아도 되지만, 혹시 몰라 알려 주면 코드는 VEN3UH입니다.\n\n모든 방을 탈출하려면 지수 법칙(index laws)을 쓸 수 있어야 하고, 아주 작은 수와 아주 큰 수를 표준형(standard form)으로 쓸 수 있어야 합니다. 또 방정식 풀기(solve equations), 식에 값 대입하기(substitute into expressions), 괄호 전개하기(expand brackets)도 잘 해내야 합니다.\n\n문제를 풀 때 이전 수업 노트와 수업 과제(classwork)를 활용하고, 풀이 과정(working out)은 공책에 쓰기를 권합니다.\n\n방탈출을 다 끝냈으면 첨부된 JMC 경시대회(competition) 문제를 연습하세요. 자기 진도를 확인할 수 있도록 답안도 첨부되어 있습니다.",
+  "files": [
+   {
+    "name": "Year 9 Term 1 Intervention Escape Room",
+    "kind": "web",
+    "url": "https://student.amplify.com/join/VEN3UH",
+    "local": null
+   },
+   {
+    "name": "jmc-2016-s.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV/view?usp=classroom_web",
+    "local": "post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p4.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "jmc-2016-q.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1-Cpsiv7HJ0ctVD24m-NJy2_GEADJ4r7e/view?usp=classroom_web",
+    "local": "post_files/1-Cpsiv7HJ0ctVD24m-NJy2_GEADJ4r7e.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p4.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "at": "2026-11-27"
+ },
  "튜터 (Mr Cassels)|The LYM is running a project with Mitchell Care Home for the Elderly.": {
   "en": "The LYM is running a project with Mitchell Care Home for the Elderly. As part of this, we have organised a food drive to get items that the home requested. Our team has placed a cardboard box with a list of items to fill it with inside each of the tutor classrooms.\n\nWe kindly request that tutors help their tutees decide what they will each be contributing to the class donation. We request that the boxes be filled by 4th December 2026 (next Friday). This ensures that we are able to collect the items and have them ready for our visit to the home on Saturday 5th December.",
   "ko": "LYM은 미첼 노인 요양원(Mitchell Care Home for the Elderly)과 함께 프로젝트를 진행하고 있습니다. 이 프로젝트의 하나로, 요양원이 요청한 물품을 모으기 위해 식품 기부 운동(food drive)을 마련했습니다. 저희 팀이 각 튜터 교실(tutor classroom)마다 상자를 하나씩 놓아두었고, 상자 안에는 채워 넣을 물품 목록이 들어 있습니다.\n\n튜터 선생님(tutor)들께서는 학생(tutee)들이 학급 기부에 각자 무엇을 낼지 정하도록 도와주시기 바랍니다. 상자는 2026년 12월 4일(다음 주 금요일)까지 채워 주시기 바랍니다. 그래야 물품을 거두어 12월 5일 토요일 요양원 방문 때 준비해 둘 수 있습니다.",
@@ -1305,12 +1126,6 @@ window.POST_DETAILS = {
     "local": null
    }
   ],
-  "at": "2026-11-30"
- },
- "휴머니티 (Mr Lawrence)|I am reminding you that your homework was due.": {
-  "en": "Dear Year 9,\n\nI am reminding you that your homework was due.\n\nThere are still a couple of people yet to submit it.\n\nThank you,\n\nMr. Lawrence",
-  "ko": "9학년 여러분께,\n\n숙제 마감일이 지났다는 것을 다시 알려 드립니다.\n\n아직 제출하지 않은 사람이 몇 명 있습니다.\n\n감사합니다,\n\nLawrence 선생님",
-  "files": [],
   "at": "2026-11-30"
  },
  "컴퓨터 과학 (Ms Meha)|Google Sheet Exercise 2": {
@@ -2130,75 +1945,6 @@ window.POST_DETAILS = {
   ],
   "at": "2026-12-08"
  },
- "수학 (Mr Anan)|LO: Recall and apply key objectives and skills learnt in Term 1 to successfully escape the room": {
-  "en": "LO: Recall and apply key objectives and skills learnt in Term 1 to successfully escape the room\n\nMaths Escape Room\n\nPlease click on the link below to join. Choose proceed without signing in. You do not need to key in the code if you've clicked the link below but just in case the code is VEN3UH.\n\nTo successfully escape all the rooms, you will need to be able to use index laws and to write small and large numbers using standard form. You will also need to solve equations, substitute into expressions and expand brackets successfully. \n\nYou are encouraged to use previous class notes and classwork to go through the tasks and to use your books for working out. \n\nIf you are done with the escape room, please practice the attached JMC competition question. Answers are also attached for you to check your progress.",
-  "ko": "학습 목표(LO): 1학기(Term 1)에 배운 핵심 목표와 기술을 떠올리고 적용해서 방을 성공적으로 탈출하기\n\n수학 방탈출(Maths Escape Room)\n\n아래 링크를 눌러 참여하세요. '로그인하지 않고 계속하기(proceed without signing in)'를 고르세요. 아래 링크를 눌렀다면 코드를 입력하지 않아도 되지만, 혹시 몰라 알려 주면 코드는 VEN3UH입니다.\n\n모든 방을 성공적으로 탈출하려면 지수 법칙(index laws)을 쓸 줄 알아야 하고, 아주 작은 수와 아주 큰 수를 과학적 표기법(standard form)으로 쓸 줄 알아야 합니다. 또 방정식을 풀고(solve equations), 식에 값을 대입하고(substitute into expressions), 괄호를 전개하는 것(expand brackets)도 잘 해야 합니다.\n\n지난 수업 노트와 수업 과제(classwork)를 보면서 과제를 풀고, 풀이(working out)는 공책에 하기를 권합니다.\n\n방탈출을 다 끝냈다면 첨부된 JMC 경시대회(JMC competition) 문제를 연습하세요. 진도를 확인할 수 있도록 정답도 첨부되어 있습니다.",
-  "files": [
-   {
-    "name": "Join",
-    "kind": "web",
-    "url": "https://student.amplify.com/join/VEN3UH",
-    "local": null
-   },
-   {
-    "name": "jmc-2016-s.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV/view?usp=classroom_web",
-    "local": "post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p2.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p3.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p4.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   },
-   {
-    "name": "jmc-2016-q.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1-Cpsiv7HJ0ctVD24m-NJy2_GEADJ4r7e/view?usp=classroom_web",
-    "local": "post_files/1-Cpsiv7HJ0ctVD24m-NJy2_GEADJ4r7e.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p2.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p3.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p4.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
-  "at": "2026-12-08"
- },
  "미술|Artist Interpretation A5": {
   "en": "Artist Interpretation A5\nAt the due date, the following must be completed: \n\n-2 artist samples\n-2 primary research artworks\n-3/4 photos\n-1 artist development",
   "ko": "작가 해석(Artist Interpretation) A5\n마감일까지 다음을 완성해야 합니다: \n\n-작가 샘플(artist samples) 2개\n-1차 조사 작품(primary research artworks) 2개\n-사진(photos) 3/4장\n-작가 발전(artist development) 1개",
@@ -2315,5 +2061,1019 @@ window.POST_DETAILS = {
    }
   ],
   "at": "2026-12-08"
+ },
+ "과학 (Mr Phillips)|Metals and Acid worksheet": {
+  "en": "Metals and Acid worksheet\nEstigfend",
+  "ko": "금속과 산(Metals and Acid) 학습지\nEstigfend",
+  "files": [
+   {
+    "name": "Grade 9 Chemistry Answer Key - Reactions of Metals with Acids.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1fLHa393PZihtW7SH-yWIJag0zi4t8odI/view?usp=classroom_web",
+    "local": "pdfs/genes/Grade 9 Chemistry Answer Key - Reactions of Metals with Acids.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/genes/Grade_9_Chemistry_Answer_Key_Reactions_of_Me_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/Grade_9_Chemistry_Answer_Key_Reactions_of_Me_p2.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "at": "2026-12-09"
+ },
+ "과학 (Mr Phillips)|Metals and Acids": {
+  "en": "Metals and Acids",
+  "ko": "금속과 산(Metals and Acids)",
+  "files": [
+   {
+    "name": "KS3 Chemistry - The Reactivity Series & Metal Reactions",
+    "kind": "youtube",
+    "url": "https://www.youtube.com/watch?v=uQJW6dDOUIc",
+    "local": null
+   },
+   {
+    "name": "9C2.1 Metals and acids.pptx",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1m6XgUr1OL_mYirfd0_010qk7Ziw7F_Og/view?usp=classroom_web",
+    "local": "pdfs/genes/9C2.1 Metals and acids.pptx",
+    "pages": [
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p9.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p10.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p11.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p12.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p13.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p14.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p15.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p16.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p17.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p18.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p19.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p20.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p21.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p22.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p23.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p24.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p25.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p26.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p27.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p28.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p29.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/genes/9C2_1_Metals_and_acids_p30.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "at": "2026-12-09"
+ },
+ "휴머니티 (Mr Lawrence)|Lesson 6 - 10": {
+  "en": "Lesson 6 - 10\nLesson 6 - 10 of WW1",
+  "ko": "6 - 10과\n제1차 세계대전(WW1) 6 - 10과",
+  "files": [
+   {
+    "name": "Lesson 6 The Schlieffen Plan Worksheet.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/13g3vgoNi7SzIb1i_SAtBwfX4IHaw5RTV/view?usp=classroom_web",
+    "local": "pdfs/humanities/Lesson 6 The Schlieffen Plan Worksheet.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_Schlieffen_Plan_Worksheet_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_Schlieffen_Plan_Worksheet_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_Schlieffen_Plan_Worksheet_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_Schlieffen_Plan_Worksheet_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_Schlieffen_Plan_Worksheet_p5.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Lesson 8. Recruitment.pptx",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1wRsULyyB2kcoonXZyR3r4zKXPccQVY_k/view?usp=classroom_web",
+    "local": "pdfs/humanities/Lesson 8. Recruitment.pptx",
+    "pages": [
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p9.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p10.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p11.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p12.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p13.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p14.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p15.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p16.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p17.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Recruitment_p18.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Lesson 7 Propaganda aims to manipulate public opinion and behavior by presenting biased information designed to trigger a strong emotional response.do",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1_pMXKBvjp5AHN3LRp6iUMFzoXuYOSCAd/view?usp=classroom_web",
+    "local": "pdfs/humanities/Lesson 7 Propaganda aims to manipulate public opinion and behavior by presenting biased information designed to trigger a strong emotional response.docx",
+    "pages": [
+     {
+      "src": "assets/pages/humanities/Lesson_7_Propaganda_aims_to_manipulate_publi_p1.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Lesson 11 - The End of the Great War.pptx",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1X2ycJr0UEoQFqyv3WJ3QqAuVb9lHoPgp/view?usp=classroom_web",
+    "local": "pdfs/humanities/Lesson 11 - The End of the Great War.pptx",
+    "pages": [
+     {
+      "src": "assets/pages/humanities/Lesson_11_The_End_of_the_Great_War_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_11_The_End_of_the_Great_War_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_11_The_End_of_the_Great_War_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_11_The_End_of_the_Great_War_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_11_The_End_of_the_Great_War_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_11_The_End_of_the_Great_War_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_11_The_End_of_the_Great_War_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_11_The_End_of_the_Great_War_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_11_The_End_of_the_Great_War_p9.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_11_The_End_of_the_Great_War_p10.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Lesson 6The July Crisis printing.docx",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1rNxmrunxlEz75o3J-FuuiDgeu8wwheNe/view?usp=classroom_web",
+    "local": "pdfs/humanities/Lesson 6The July Crisis printing.docx",
+    "pages": [
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_printing_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_printing_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_printing_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_printing_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_printing_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_printing_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_printing_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_printing_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_printing_p9.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_printing_p10.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_printing_p11.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_printing_p12.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_printing_p13.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_printing_p14.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_printing_p15.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Lesson 10 - Printing.pptx",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/12q0fAVnWkeMsJTSHxR-SjvYEYs2EgYyF/view?usp=classroom_web",
+    "local": "pdfs/humanities/Lesson 10 - Printing.pptx",
+    "pages": [
+     {
+      "src": "assets/pages/humanities/Lesson_10_Printing_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_Printing_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_Printing_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_Printing_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_Printing_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_Printing_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_Printing_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_Printing_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_Printing_p9.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_Printing_p10.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_Printing_p11.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Lesson 8 printing.docx",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/12EcjttswkaMtgWmwhQC96TrMX1fYOqmL/view?usp=classroom_web",
+    "local": "pdfs/humanities/Lesson 8 printing.docx",
+    "pages": [
+     {
+      "src": "assets/pages/humanities/Lesson_8_printing_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_printing_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_printing_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_printing_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_printing_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_printing_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_printing_p7.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Lesson 8 Worksheets.pptx",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1X6qeF91PXsbdkad-KxRjUSQ3ZJ3_T-lm/view?usp=classroom_web",
+    "local": "pdfs/humanities/Lesson 8 Worksheets.pptx",
+    "pages": [
+     {
+      "src": "assets/pages/humanities/Lesson_8_Worksheets_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_8_Worksheets_p2.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Lesson 6The July Crisis Worksheets (EAL & Advanced).docx",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1t2roqzWY8VevPSuC-p7AcdrDIBTXXWio/view?usp=classroom_web",
+    "local": "pdfs/humanities/Lesson 6The July Crisis Worksheets (EAL & Advanced).docx",
+    "pages": [
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_Worksheets_EAL_Advan_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_Worksheets_EAL_Advan_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_Worksheets_EAL_Advan_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6The_July_Crisis_Worksheets_EAL_Advan_p4.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Lesson 10 – The War Begins to Turn.pptx",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1Vv1Gk-logBaZGEKqZyTp6NyUs6piJXLH/view?usp=classroom_web",
+    "local": "pdfs/humanities/Lesson 10 – The War Begins to Turn.pptx",
+    "pages": [
+     {
+      "src": "assets/pages/humanities/Lesson_10_The_War_Begins_to_Turn_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_The_War_Begins_to_Turn_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_The_War_Begins_to_Turn_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_The_War_Begins_to_Turn_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_The_War_Begins_to_Turn_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_The_War_Begins_to_Turn_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_The_War_Begins_to_Turn_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_The_War_Begins_to_Turn_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_The_War_Begins_to_Turn_p9.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_The_War_Begins_to_Turn_p10.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_The_War_Begins_to_Turn_p11.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_10_The_War_Begins_to_Turn_p12.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Lesson 6. The July Crisis.pptx",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1tb1ToIYnowcVmd9A2pUt6oj05bA9yE2N/view?usp=classroom_web",
+    "local": "pdfs/humanities/Lesson 6. The July Crisis.pptx",
+    "pages": [
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p9.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p10.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p11.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p12.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p13.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p14.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p15.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p16.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p17.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p18.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p19.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p20.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p21.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p22.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p23.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_6_The_July_Crisis_p24.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Lesson 9 Trench warfare.pptx",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/102hNE5gykyNcap10v9_N7_MmRTn3oiit/view?usp=classroom_web",
+    "local": "pdfs/humanities/Lesson 9 Trench warfare.pptx",
+    "pages": [
+     {
+      "src": "assets/pages/humanities/Lesson_9_Trench_warfare_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_9_Trench_warfare_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_9_Trench_warfare_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_9_Trench_warfare_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_9_Trench_warfare_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_9_Trench_warfare_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_9_Trench_warfare_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_9_Trench_warfare_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_9_Trench_warfare_p9.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_9_Trench_warfare_p10.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_9_Trench_warfare_p11.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_9_Trench_warfare_p12.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_9_Trench_warfare_p13.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "Lesson 7. Propaganda!.pptx",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1BkPlKwG-hSPkaqWORq5yqpmwelijMaQR/view?usp=classroom_web",
+    "local": "pdfs/humanities/Lesson 7. Propaganda!.pptx",
+    "pages": [
+     {
+      "src": "assets/pages/humanities/Lesson_7_Propaganda_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_7_Propaganda_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_7_Propaganda_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_7_Propaganda_p4.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_7_Propaganda_p5.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_7_Propaganda_p6.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_7_Propaganda_p7.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_7_Propaganda_p8.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_7_Propaganda_p9.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_7_Propaganda_p10.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/humanities/Lesson_7_Propaganda_p11.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "at": "2026-12-09"
+ },
+ "휴머니티 (Mr Lawrence)|Dear Year 9, I am reminding you that your homework was due.": {
+  "en": "Dear Year 9,\n\nI am reminding you that your homework was due.\n\nThere are still a couple of people yet to submit it.\n\nThank you,\n\nMr. Lawrence",
+  "ko": "9학년(Year 9) 여러분께,\n\n숙제 마감이 지났다는 것을 다시 알려 드립니다.\n\n아직 제출하지 않은 사람이 몇 명 있습니다.\n\n고맙습니다,\n\nLawrence 선생님",
+  "files": [],
+  "at": "2026-12-09"
+ },
+ "수학 (Mr Anan)|Answers for todays work": {
+  "en": "Answers for today's work",
+  "ko": "오늘 과제의 답",
+  "files": [
+   {
+    "name": "Year_9_Cover_Answers_Version_B.docx",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1_5z4uVjiw3X5uovGuuRjNy5N_ITv41S_/view?usp=classroom_web",
+    "local": "post_files/1_5z4uVjiw3X5uovGuuRjNy5N_ITv41S_.docx",
+    "pages": [
+     {
+      "src": "assets/pages/post_files/1_5z4uVjiw3X5uovGuuRjNy5N_ITv41S_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1_5z4uVjiw3X5uovGuuRjNy5N_ITv41S_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1_5z4uVjiw3X5uovGuuRjNy5N_ITv41S_p3.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "at": "2026-12-09"
+ },
+ "수학 (Mr Anan)|The Mathematical Detective Challenge": {
+  "en": "The Mathematical Detective Challenge\nEstigfend\nToday, you will continue consolidating your understanding of the mathematical concepts covered in Chapters 1–10.\nYou will be completing a new version of the Mathematical Detective Challenge.\nDownload and open the attached worksheet.\nRead the learning objective, success criteria and instructions carefully.\nComplete the entry task and all three missions in the order provided.\nRecord all your answers and mathematical workings in your exercise book.\nAttempt each question independently before referring to your notes or textbook.\nYou may compare answers with a partner during Mission 3 after attempting the questions yourself.\nIf you finish early, complete the extension challenge.\nComplete the exit ticket before the end of the lesson.\nThe purpose of this lesson is to consolidate your mathematical knowledge and identify any areas that require further revision.",
+  "ko": "수학 탐정 챌린지(The Mathematical Detective Challenge)\nEstigfend\n오늘은 1~10단원(Chapters 1–10)에서 배운 수학 개념에 대한 이해를 계속 다지게(consolidating) 됩니다.\n수학 탐정 챌린지(Mathematical Detective Challenge)의 새 버전을 풀게 됩니다.\n첨부된 활동지(worksheet)를 내려받아 여세요.\n학습 목표(learning objective), 성공 기준(success criteria), 안내 사항(instructions)을 꼼꼼히 읽으세요.\n도입 과제(entry task)와 세 가지 미션(missions)을 주어진 순서대로 모두 완료하세요.\n모든 답과 수학 풀이 과정(mathematical workings)을 연습장(exercise book)에 적으세요.\n노트나 교과서를 보기 전에 각 문제를 스스로 먼저 풀어 보세요.\n미션 3(Mission 3)에서는 문제를 스스로 풀어 본 뒤 짝(partner)과 답을 비교해도 됩니다.\n일찍 끝나면 심화 과제(extension challenge)를 풀으세요.\n수업이 끝나기 전에 마무리 확인지(exit ticket)를 완료하세요.\n이 수업의 목적은 수학 지식을 다지고 더 복습(revision)이 필요한 부분을 찾는 것입니다.",
+  "files": [],
+  "at": "2026-12-09"
  }
 };
