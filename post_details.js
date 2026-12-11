@@ -6,12 +6,6 @@ window.POST_DETAILS = {
   "files": [],
   "at": "2026-10-06"
  },
- "음악 (Mr Everett)|Common Assessment Term 1": {
-  "en": "Common Assessment Term 1",
-  "ko": "1학기 공통 평가(Common Assessment)",
-  "files": [],
-  "at": "2026-11-19"
- },
  "드라마|Hi All, a reminder that the deadline to express interest in the FOBISIA Junior Drama Festival happening in March 2027 is": {
   "en": "Hi All,\n\na reminder that the deadline to express interest in the FOBISIA Junior Drama Festival happening in March 2027 is this coming Monday.\n\nPlease speak to your parents this weekend if you're interested and get them to sign the Google Form in the letter below/ email I sent to them.\n\nThe trip will only run if we have enough people who are interested. So if you are interested and you think your friends might be, talk to them, too!",
   "ko": "안녕하세요 여러분,\n\n2027년 3월에 열리는 FOBISIA 주니어 연극 페스티벌(FOBISIA Junior Drama Festival) 참가 희망 의사를 밝히는 마감일이 이번 주 월요일이라는 것을 다시 알려드립니다.\n\n관심이 있다면 이번 주말에 부모님과 이야기하고, 아래 안내문/제가 부모님께 보낸 이메일에 있는 구글 폼(Google Form)에 부모님이 서명하도록 해 주세요.\n\n이 여행은 관심 있는 사람이 충분히 모여야만 진행됩니다. 그러니 관심이 있고 친구들도 관심이 있을 것 같다면, 친구들에게도 이야기해 주세요!",
@@ -2968,73 +2962,6 @@ window.POST_DETAILS = {
   "files": [],
   "at": "2026-12-10"
  },
- "수학 (Mr Anan)|End-of-Term Maths and Strategy Games Day": {
-  "en": "End-of-Term Maths and Strategy Games Day 🎮\nFor our final Mathematics lesson of the term, you will have the opportunity to explore a selection of mathematical puzzles, logic challenges and strategy games.\n\nTo develop logical reasoning, strategic thinking and mathematical problem-solving skills through interactive games.\n\nI can apply logical reasoning to solve unfamiliar problems.\nI can develop and adapt strategies to improve my performance.\nI can compete respectfully with my classmates.\n♟️ Chess – https://lichess.org/\n🏆 Multiplayer Strategy Games – https://papergames.io/en/\n🧠 Transum Maths Games – https://www.transum.org/Software/Game/\n🎯 NRICH Mathematical Challenges – https://nrich.maths.org/secondary-interactive-resources\n🔢 2048 – https://play2048.co/\n🧩 Sudoku – https://sudoku.com/\n💣 Minesweeper – https://minesweeper.online/\n📐 Maths Is Fun – https://www.mathsisfun.org/games/index-puzzle\n🎲 Mathigon – https://mathigon.org/activities\n💡 Logic Puzzles – https://puzzles.twistymaze.com/\nYou may work individually or challenge your classmates.\nOnly access the approved games and websites.\nAttempt at least three different types of games during the lesson.\nOnly challenge classmates, not strangers online.\nDemonstrate good sportsmanship at all times.\nEnjoy your final Mathematics lesson of the term. Well done for all your hard work this term, and have a wonderful holiday!",
-  "ko": "학기말 수학·전략 게임의 날 🎮\n이번 학기 마지막 수학 수업에서는 여러 가지 수학 퍼즐(mathematical puzzles), 논리 문제(logic challenges), 전략 게임(strategy games)을 해 볼 기회가 있습니다.\n\n직접 해 보는 게임(interactive games)을 통해 논리적 추론(logical reasoning), 전략적 사고(strategic thinking), 수학 문제 해결(mathematical problem-solving) 능력을 기릅니다.\n\n나는 논리적 추론(logical reasoning)을 써서 처음 보는 문제(unfamiliar problems)를 풀 수 있다.\n나는 내 실력을 높이기 위해 전략(strategies)을 세우고 고쳐 나갈 수 있다.\n나는 반 친구들과 예의 바르게 겨룰 수 있다.\n♟️ 체스(Chess) – https://lichess.org/\n🏆 여러 명이 하는 전략 게임(Multiplayer Strategy Games) – https://papergames.io/en/\n🧠 Transum 수학 게임(Transum Maths Games) – https://www.transum.org/Software/Game/\n🎯 NRICH 수학 도전 문제(NRICH Mathematical Challenges) – https://nrich.maths.org/secondary-interactive-resources\n🔢 2048 – https://play2048.co/\n🧩 스도쿠(Sudoku) – https://sudoku.com/\n💣 지뢰찾기(Minesweeper) – https://minesweeper.online/\n📐 Maths Is Fun – https://www.mathsisfun.org/games/index-puzzle\n🎲 Mathigon – https://mathigon.org/activities\n💡 논리 퍼즐(Logic Puzzles) – https://puzzles.twistymaze.com/\n혼자 해도 되고 반 친구에게 도전해도 됩니다.\n허락된 게임과 웹사이트에만 들어가세요.\n수업 시간 동안 서로 다른 종류의 게임을 적어도 세 가지 해 보세요.\n반 친구에게만 도전하고, 온라인의 모르는 사람에게는 도전하지 마세요.\n언제나 바른 스포츠맨십(sportsmanship)을 보여 주세요.\n이번 학기 마지막 수학 수업을 즐기세요. 이번 학기 동안 열심히 노력한 것 정말 잘했습니다. 즐거운 방학 보내세요!",
-  "files": [
-   {
-    "name": "https://lichess.org/",
-    "kind": "web",
-    "url": "https://lichess.org/",
-    "local": null
-   },
-   {
-    "name": "https://papergames.io/en/",
-    "kind": "web",
-    "url": "https://papergames.io/en/",
-    "local": null
-   },
-   {
-    "name": "https://www.transum.org/Software/Game/",
-    "kind": "web",
-    "url": "https://www.transum.org/Software/Game/",
-    "local": null
-   },
-   {
-    "name": "https://nrich.maths.org/secondary-interactive-resources",
-    "kind": "web",
-    "url": "https://nrich.maths.org/secondary-interactive-resources",
-    "local": null
-   },
-   {
-    "name": "https://play2048.co/",
-    "kind": "web",
-    "url": "https://play2048.co/",
-    "local": null
-   },
-   {
-    "name": "https://sudoku.com/",
-    "kind": "web",
-    "url": "https://sudoku.com/",
-    "local": null
-   },
-   {
-    "name": "https://minesweeper.online/",
-    "kind": "web",
-    "url": "https://minesweeper.online/",
-    "local": null
-   },
-   {
-    "name": "https://www.mathsisfun.org/games/index-puzzle",
-    "kind": "web",
-    "url": "https://www.mathsisfun.org/games/index-puzzle",
-    "local": null
-   },
-   {
-    "name": "https://mathigon.org/activities",
-    "kind": "web",
-    "url": "https://mathigon.org/activities",
-    "local": null
-   },
-   {
-    "name": "https://puzzles.twistymaze.com/",
-    "kind": "web",
-    "url": "https://puzzles.twistymaze.com/",
-    "local": null
-   }
-  ],
-  "at": "2026-12-10"
- },
  "중국어 (Ying Ying老师)|Hi Year 9, You will have a cover teacher in tomorrow, Mandarin lesson, because I am running mock speaking exams for the ": {
   "en": "Hi Year 9, \n\nYou will have a cover teacher in tomorrow, Mandarin lesson, because I am running mock speaking exams for the IGCSE students. \n\nToday you will write a short guide to our school, 欢迎来SJI！. You can find all the instructions in the slides attached to this post. \n\n1. Write: answer the 3 questions on your sheet in full sentences, in your own way.\n- 我们的学校有什么设施？在哪儿？\n- 你今年学习什么科目？你最喜欢哪门课？为什么？\n- 你觉得学汉语怎么样？为什么？ \n2. Support: you may use the support slides, your notes and your folder. \n3. Draw: in the box at the bottom, draw a simple map or 2-3 buildings in our school, and label them in Chinese. Keep it simple. \n4. Hand in: tick the checklist, write your name and give your sheet to the cover teacher.\n5. Finished early? Check your work again first. If you have really finished, revise the Term 1 vocabulary on Quizlet.\n\nTry to use the sentence structures we have learned, for example 虽然……但是……, 只要……就…… and 既……又…….\n\nPlease work quietly and try your best. I look forward to reading your guides! \n\nYing Ying老师",
   "ko": "9학년 여러분, 안녕하세요.\n\n내일 중국어(Mandarin) 수업에는 대신 들어오는 선생님(cover teacher)이 계십니다. 제가 IGCSE 학생들의 모의 말하기 시험(mock speaking exams)을 진행하기 때문입니다.\n\n오늘 여러분은 우리 학교에 대한 짧은 안내문(guide) 「SJI에 오신 것을 환영합니다(欢迎来SJI！)」를 씁니다. 모든 안내는 이 게시물에 첨부된 슬라이드에 있습니다.\n\n1. 쓰기(Write): 활동지에 있는 질문 3개에 완전한 문장(full sentences)으로, 자기 방식대로 답하세요.\n- 우리 학교에는 어떤 시설(设施)이 있나요? 어디에 있나요? (我们的学校有什么设施？在哪儿？)\n- 올해 어떤 과목(科目)을 배우나요? 가장 좋아하는 과목은 무엇인가요? 왜요? (你今年学习什么科目？你最喜欢哪门课？为什么？)\n- 중국어(汉语)를 배우는 것이 어떻다고 생각하나요? 왜요? (你觉得学汉语怎么样？为什么？)\n2. 도움 자료(Support): 도움 슬라이드(support slides), 자기 필기(notes), 자기 폴더(folder)를 써도 됩니다.\n3. 그리기(Draw): 아래쪽 칸에 우리 학교의 간단한 지도나 건물 2~3개를 그리고, 중국어로 이름표(label)를 붙이세요. 간단하게 그리세요.\n4. 제출(Hand in): 체크리스트(checklist)에 표시하고, 이름을 쓰고, 활동지를 대신 들어오신 선생님(cover teacher)께 내세요.\n5. 일찍 끝났나요? 먼저 자기 글을 다시 확인하세요. 정말 다 끝났으면 Quizlet에서 1학기(Term 1) 단어(vocabulary)를 복습하세요.\n\n우리가 배운 문장 구조(sentence structures)를 써 보세요. 예를 들어 비록 ~이지만 ~하다(虽然……但是……), ~하기만 하면 ~하다(只要……就……), ~하기도 하고 ~하기도 하다(既……又……).\n\n조용히 활동하고 최선을 다하세요. 여러분의 안내문을 읽기를 기대합니다!\n\nYing Ying 선생님(老师)",
@@ -3109,5 +3036,72 @@ window.POST_DETAILS = {
    }
   ],
   "at": "2026-12-10"
+ },
+ "수학 (Mr Anan)|End-of-Term Maths and Strategy Games Day 🎮": {
+  "en": "End-of-Term Maths and Strategy Games Day 🎮\nFor our final Mathematics lesson of the term, you will have the opportunity to explore a selection of mathematical puzzles, logic challenges and strategy games.\n\nTo develop logical reasoning, strategic thinking and mathematical problem-solving skills through interactive games.\n\nI can apply logical reasoning to solve unfamiliar problems.\nI can develop and adapt strategies to improve my performance.\nI can compete respectfully with my classmates.\n♟️ Chess – https://lichess.org/\n🏆 Multiplayer Strategy Games – https://papergames.io/en/\n🧠 Transum Maths Games – https://www.transum.org/Software/Game/\n🎯 NRICH Mathematical Challenges – https://nrich.maths.org/secondary-interactive-resources\n🔢 2048 – https://play2048.co/\n🧩 Sudoku – https://sudoku.com/\n💣 Minesweeper – https://minesweeper.online/\n📐 Maths Is Fun – https://www.mathsisfun.org/games/index-puzzle\n🎲 Mathigon – https://mathigon.org/activities\n💡 Logic Puzzles – https://puzzles.twistymaze.com/\nYou may work individually or challenge your classmates.\nOnly access the approved games and websites.\nAttempt at least three different types of games during the lesson.\nOnly challenge classmates, not strangers online.\nDemonstrate good sportsmanship at all times.\nEnjoy your final Mathematics lesson of the term. Well done for all your hard work this term, and have a wonderful holiday!",
+  "ko": "학기 말 수학 및 전략 게임의 날 🎮\n이번 학기 마지막 수학 수업에서는 여러 가지 수학 퍼즐(mathematical puzzles), 논리 문제(logic challenges), 전략 게임(strategy games)을 탐구할 기회를 갖게 됩니다.\n\n상호작용 게임을 통해 논리적 추론(logical reasoning), 전략적 사고(strategic thinking), 수학적 문제 해결(mathematical problem-solving) 능력을 기릅니다.\n\n나는 논리적 추론(logical reasoning)을 적용해 처음 보는 문제를 풀 수 있다.\n나는 내 실력을 높이기 위해 전략(strategies)을 세우고 고쳐 나갈 수 있다.\n나는 반 친구들과 예의 바르게 겨룰 수 있다.\n♟️ 체스(Chess) – https://lichess.org/\n🏆 여럿이 하는 전략 게임(Multiplayer Strategy Games) – https://papergames.io/en/\n🧠 Transum 수학 게임(Transum Maths Games) – https://www.transum.org/Software/Game/\n🎯 NRICH 수학 도전 문제(NRICH Mathematical Challenges) – https://nrich.maths.org/secondary-interactive-resources\n🔢 2048 – https://play2048.co/\n🧩 스도쿠(Sudoku) – https://sudoku.com/\n💣 지뢰 찾기(Minesweeper) – https://minesweeper.online/\n📐 Maths Is Fun – https://www.mathsisfun.org/games/index-puzzle\n🎲 Mathigon – https://mathigon.org/activities\n💡 논리 퍼즐(Logic Puzzles) – https://puzzles.twistymaze.com/\n혼자 해도 되고 반 친구들에게 도전해도 됩니다.\n허락된 게임과 웹사이트에만 접속하세요.\n수업 중에 적어도 세 가지 다른 종류의 게임을 해 보세요.\n온라인의 모르는 사람이 아니라 반 친구들에게만 도전하세요.\n언제나 바른 스포츠맨십(sportsmanship)을 보여 주세요.\n이번 학기 마지막 수학 수업을 즐기세요. 이번 학기 동안 열심히 해서 정말 잘했어요. 즐거운 방학 보내세요!",
+  "files": [
+   {
+    "name": "https://lichess.org/",
+    "kind": "web",
+    "url": "https://lichess.org/",
+    "local": null
+   },
+   {
+    "name": "https://papergames.io/en/",
+    "kind": "web",
+    "url": "https://papergames.io/en/",
+    "local": null
+   },
+   {
+    "name": "https://www.transum.org/Software/Game/",
+    "kind": "web",
+    "url": "https://www.transum.org/Software/Game/",
+    "local": null
+   },
+   {
+    "name": "https://nrich.maths.org/secondary-interactive-resources",
+    "kind": "web",
+    "url": "https://nrich.maths.org/secondary-interactive-resources",
+    "local": null
+   },
+   {
+    "name": "https://play2048.co/",
+    "kind": "web",
+    "url": "https://play2048.co/",
+    "local": null
+   },
+   {
+    "name": "https://sudoku.com/",
+    "kind": "web",
+    "url": "https://sudoku.com/",
+    "local": null
+   },
+   {
+    "name": "https://minesweeper.online/",
+    "kind": "web",
+    "url": "https://minesweeper.online/",
+    "local": null
+   },
+   {
+    "name": "https://www.mathsisfun.org/games/index-puzzle",
+    "kind": "web",
+    "url": "https://www.mathsisfun.org/games/index-puzzle",
+    "local": null
+   },
+   {
+    "name": "https://mathigon.org/activities",
+    "kind": "web",
+    "url": "https://mathigon.org/activities",
+    "local": null
+   },
+   {
+    "name": "https://puzzles.twistymaze.com/",
+    "kind": "web",
+    "url": "https://puzzles.twistymaze.com/",
+    "local": null
+   }
+  ],
+  "at": "2026-12-11"
  }
 };
