@@ -1,11 +1,10 @@
 <!DOCTYPE html>
-<html lang="ko">
-<head>
+<html lang="ko"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#d6f5ec">
 <title>Reactivity 반응성</title>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;family=Noto+Sans+KR:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <style>
 :root {
   --bg: #e3f2ee;
@@ -335,6 +334,78 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
 .spellbox { margin-top: 4px; }
 </style>
 <link rel="stylesheet" href="square.css">
+<style>/* 2026-10-27 클래스룸자료 탭(물질 페이지와 같은 카드 모양) */
+/* 수업자료 카드 (핵심노트 + 클래스룸자료 합침) */
+.mat-card {background: var(--card); border: 1px solid var(--border); border-radius: 14px; margin-bottom: 12px; overflow: hidden;}
+.mat-card.sum {border: 2px solid var(--accent);}
+.mat-head {padding: 13px 15px; display: flex; align-items: center; gap: 11px; border-bottom: 1px solid var(--border);}
+.mat-t {flex: 1; min-width: 0;}
+.mat-title {font-size: 15px; font-weight: 900; color: var(--strong); line-height: 1.35;}
+.mat-sub {font-size: 12px; font-weight: 700; color: var(--text); margin-top: 3px;}
+.mat-meta {margin-left: auto; flex: 0 0 auto; font-size: 12px; font-weight: 800; color: var(--text);
+  background: rgba(36,59,107,0.06); border-radius: 999px; padding: 5px 11px; white-space: nowrap;}
+.mat-open {margin-left: 8px; flex: 0 0 auto; font-size: 13px; font-weight: 800; color: #fff; background: var(--accent);
+  padding: 7px 12px; border-radius: 10px; text-decoration: none; white-space: nowrap;}
+.file-ico.sum {background: var(--purple); font-size: 12px;}
+.mat-open.yt {background: #ff2c2c;}
+.file-ico.yt {background: #ff2c2c; font-size: 16px;}
+.mat-body {padding: 13px 15px 15px;}
+.mat-one {font-size: 14.5px; font-weight: 800; color: var(--accent); line-height: 1.55; margin-bottom: 9px;}
+.mat-why {font-size: 14.5px; color: var(--text); line-height: 1.8;}
+.mat-why p {margin-bottom: 9px;}
+.mat-why p:last-child {margin-bottom: 0;}
+.mat-why b {color: var(--strong); font-weight: 800;}
+.mat-exam {margin-top: 12px; background: rgba(109,93,252,0.08); border-left: 4px solid var(--purple);
+  border-radius: 0 10px 10px 0; padding: 10px 13px;}
+.mat-exam h4 {font-size: 12.5px; font-weight: 900; color: var(--purple); margin-bottom: 6px;}
+.mat-exam ul {margin: 0 0 0 17px;}
+.mat-exam li {font-size: 13.5px; color: var(--text); line-height: 1.6; margin: 4px 0;}
+.mat-exam h4 .mat-note {display:block;font-size:11px;font-weight:700;color:var(--text);margin-top:3px;letter-spacing:0;}
+details.mat-src {margin-top: 12px; border-top: 1px dashed var(--border); padding-top: 10px;}
+details.mat-src summary {font-size: 13px; font-weight: 800; color: var(--strong); cursor: pointer; list-style: none;}
+details.mat-src summary::-webkit-details-marker {display: none;}
+details.mat-src summary::before {content: "▸ "; color: var(--accent);}
+details.mat-src[open] summary::before {content: "▾ ";}
+details.mat-src .notes-list {padding: 10px 0 0;}
+/* 영상 줄 */
+.vids-h {font-size: 13px; font-weight: 900; color: var(--strong); margin-bottom: 10px;}
+/* 자료 쪽마다 보기 */
+.pages {margin-top: 14px; border-top: 1px dashed var(--border); padding-top: 12px;}
+.pages-h {font-size: 13px; font-weight: 900; color: var(--strong); margin-bottom: 12px;}
+.pg {display: grid; grid-template-columns: 1fr; gap: 11px; margin-bottom: 20px;}
+.pg img {width: 100%; border: 1px solid var(--border); border-radius: 10px; background: #fff;
+  box-shadow: 0 2px 10px rgba(36,59,107,0.10);}
+.pg-txt h5 {font-size: 13.5px; font-weight: 900; color: var(--accent); margin-bottom: 7px;}
+.pg-tr {background: rgba(20,184,166,0.07); border-radius: 10px; padding: 10px 12px; font-size: 13.5px;
+  line-height: 1.75; color: var(--text); margin-bottom: 9px;}
+.pg-tr b {color: var(--strong); font-weight: 800;}
+.pg-txt p.pg-ans {background:rgba(20,184,166,0.12);border-radius:9px;padding:8px 11px;font-weight:800;color:var(--strong);}
+.pg-txt p {font-size: 14px; line-height: 1.75; color: var(--text); margin-bottom: 8px;}
+/* 자료 탭 */
+.files-wrap {max-width: 980px; margin: 0 auto; padding: 4px 16px 40px;}
+.file-ico {flex: 0 0 auto; width: 44px; height: 44px; border-radius: 11px; display: grid; place-items: center;
+  font-size: 13px; font-weight: 900; color: #fff; background: var(--accent); letter-spacing: .5px;}
+.file-ico.ppt {background: var(--purple);}
+.file-ico.link {background: var(--strong);}
+.files-head {font-size: 14px; font-weight: 800; color: var(--strong); margin: 18px 0 10px;}
+/* 자료 카드 안 핵심 단어 */
+.wordbox {margin-top: 12px; border-top: 1px dashed var(--border); padding-top: 10px;}
+.wrow {display: flex; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid rgba(36,59,107,.07); flex-wrap: wrap;}
+.wrow b {font-size: 14.5px; color: var(--strong);}
+.wrow .wko {font-size: 13.5px; font-weight: 800; color: var(--accent);}
+.wrow .wdef {flex: 1 1 100%; font-size: 12.5px; color: var(--text); line-height: 1.5;}
+/* ★2026-09-16 대표님 지시 — 자료를 진도표 순서대로 단원 칸에 나눈다. */
+.unit-sec {margin: 0 0 22px;}
+.unit-h {display: flex; align-items: center; gap: 8px; padding: 9px 13px; margin: 0 0 11px; flex-wrap: wrap;
+          background: #fff; border-radius: 12px; border: 1px solid rgba(36,59,107,.12);
+          border-left: 5px solid var(--accent, #0d9488);}
+.unit-h .unit-ko {font-size: 15px; font-weight: 900; color: #111;}
+.unit-h .unit-en {font-size: 12.5px; font-weight: 700; color: #444;}
+.unit-h .unit-tag {font-size: 11px; font-weight: 900; color: #fff; padding: 2px 7px; border-radius: 999px; background: #0d7a6f;}
+.unit-h .unit-tag.chem {background: #6d5dfc;}
+.unit-empty {padding: 11px 14px; font-size: 13px; font-weight: 700; color: #243b6b;
+              background: #fff; border: 1px dashed rgba(36,59,107,.25); border-radius: 11px;}
+</style>
 </head>
 <body>
 
@@ -359,6 +430,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
 <div class="tabs-wrap">
   <div class="tabs">
     <button class="tab-btn active" data-tab="vocab">📖 단어장</button>
+    <button class="tab-btn" data-tab="files">📄 클래스룸자료</button>
     <button class="tab-btn" data-tab="notes">📝 핵심노트</button>
     <button class="tab-btn" data-tab="quiz">✅ 퀴즈</button><button class="tab-btn" data-tab="spelling">✏️ 단어시험</button>
     </div>
@@ -369,11 +441,11 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
   <div class="vtool"><input class="search-input" id="vocab-search" type="search" placeholder="🔍 검색 (영어 또는 한국어)" autocomplete="off"><button class="blind-btn" id="mem-hide-btn" onclick="toggleHideMem()">외운 단어 숨기기</button><span class="mem-info">총 <b id="total-count">0</b>단어 · 외운 단어 <b id="mem-count">0</b>개</span><button class="blind-btn allplay-mini" id="allplay-btn" data-total="30" onclick="toggleAllPlay()" title="30개 단어 한 번에 듣기 — 화면을 꺼도 계속 재생">▶ 전체 듣기</button><audio id="allplay-audio" preload="none" src="audio/y9_reactivity_all.mp3"></audio><button class="blind-btn chunkplay" data-part="1" data-label="▶ 1~20" title="1~20번 단어만 듣기" onclick="playAllFrom(1)">▶ 1~20</button><button class="blind-btn chunkplay" data-part="2" data-label="▶ 21~30" title="21~30번 단어만 듣기" onclick="playAllFrom(2)">▶ 21~30</button><button class="blind-btn" data-b="en" onclick="toggleBlind('en')">🇬🇧 영어가림</button><button class="blind-btn" data-b="ko" onclick="toggleBlind('ko')">🇰🇷 한글가림</button><button class="mem-toggle-btn" onclick="resetMem()">↺ 외움 초기화</button></div>
   <div class="filter-wrap">
     <div class="filter-tabs">
-      <button class="filter-btn active" data-cat="all" onclick='filterCards("all")'>전체 All</button>
-      <button class="filter-btn" data-cat="organ" onclick='filterCards("organ")'>🔥 반응성 Reactivity</button>
-      <button class="filter-btn" data-cat="process" onclick='filterCards("process")'>🔄 치환 Displacement</button>
-      <button class="filter-btn" data-cat="blood" onclick='filterCards("blood")'>🧂 염 Salts</button>
-      <button class="filter-btn" data-cat="gas" onclick='filterCards("gas")'>⚖️ 원자 재배열 Rearranging</button>
+      <button class="filter-btn active" data-cat="all" onclick="filterCards(&quot;all&quot;)">전체 All</button>
+      <button class="filter-btn" data-cat="organ" onclick="filterCards(&quot;organ&quot;)">🔥 반응성 Reactivity</button>
+      <button class="filter-btn" data-cat="process" onclick="filterCards(&quot;process&quot;)">🔄 치환 Displacement</button>
+      <button class="filter-btn" data-cat="blood" onclick="filterCards(&quot;blood&quot;)">🧂 염 Salts</button>
+      <button class="filter-btn" data-cat="gas" onclick="filterCards(&quot;gas&quot;)">⚖️ 원자 재배열 Rearranging</button>
     </div>
   </div>
 <div class="section-header" data-cat="organ"><h2>🔥 반응성 Reactivity</h2><div class="section-line"></div></div>
@@ -386,7 +458,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">금속을 반응성 순으로 늘어놓은 목록.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Reactivity series")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Reactivity series&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -398,7 +470,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">화학 반응을 쉽게 일으키는.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Reactive")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Reactive&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -410,7 +482,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">잘 반응하지 않는.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Unreactive")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Unreactive&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -422,7 +494,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">금속과 산소의 화합물.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Metal oxide")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Metal oxide&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -434,7 +506,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">물질이 산소를 얻는 반응.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Oxidation")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Oxidation&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -446,7 +518,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">금속이 주변과 반응해 서서히 손상되는 것(예: 녹).</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Corrosion")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Corrosion&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -458,7 +530,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">금속을 캘 만큼 함유한 암석.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Ore")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Ore&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -470,7 +542,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">철이 산소·물과 반응해 녹스는 것.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Rusting")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Rusting&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -485,7 +557,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">반응성 큰 원소가 작은 원소의 자리를 차지하는 반응.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Displacement reaction")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Displacement reaction&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -497,7 +569,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">반응성 서열에서 위쪽. 아래 금속을 밀어냄.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("More reactive")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;More reactive&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -509,7 +581,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">반응성 서열에서 아래쪽. 밀려날 수 있음.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Less reactive")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Less reactive&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -521,7 +593,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">광석에서 금속을 뽑아내는 것(치환·가열 등).</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Extraction")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Extraction&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -533,7 +605,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">물질이 새로운 물질로 바뀌는 변화.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Reaction")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Reaction&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -548,7 +620,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">산이 금속·염기·탄산염과 반응해 생기는 화합물.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Salt")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Salt&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -560,7 +632,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">pH 7보다 낮고 금속·염기와 반응하는 물질.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Acid")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Acid&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -572,7 +644,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">산을 중화하는 물질.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Base")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Base&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -584,7 +656,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">물에 녹는 염기(pH 7보다 큼).</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Alkali")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Alkali&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -596,7 +668,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">산과 염기가 반응해 염과 물을 만드는 것.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Neutralisation")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Neutralisation&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -608,7 +680,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">산과 반응해 염·물·이산화탄소를 만드는 화합물.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Carbonate")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Carbonate&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -620,7 +692,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">산이 금속과 반응할 때 나는 기체. 불씨에 '퍽' 소리.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Hydrogen")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Hydrogen&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -632,7 +704,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">물 같은 용매에 녹을 수 있는.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Soluble")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Soluble&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -644,7 +716,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">용액을 증발시켜 염의 고체 결정을 얻는 것.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Crystallisation")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Crystallisation&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -656,7 +728,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">0~14로 산성·알칼리성 정도를 나타내는 척도.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("pH scale")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;pH scale&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -668,7 +740,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">색이 변해 산·알칼리를 알려주는 물질.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Indicator")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Indicator&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -683,7 +755,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">반응에서 원자가 생기거나 사라지지 않아 전체 질량이 그대로인 것.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Conservation of mass")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Conservation of mass&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -695,7 +767,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">반응 처음에 있는 물질.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Reactant")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Reactant&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -707,7 +779,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">반응에서 만들어지는 물질.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Product")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Product&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -719,7 +791,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">양쪽에 각 원자 수가 같은 반응식.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Balanced equation")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Balanced equation&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -731,7 +803,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">반응에서 같은 원자들이 새로운 방식으로 다시 결합하는 것.</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Rearranging atoms")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Rearranging atoms&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -743,7 +815,7 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
     <div class="vcard-def-ko">물질 속 원자를 기호로 나타낸 것(예: H₂O).</div>
   </div>
   <div class="vcard-right">
-    <button class="btn-speak" onclick='speak("Chemical formula")'>🔊</button>
+    <button class="btn-speak" onclick="speak(&quot;Chemical formula&quot;)">🔊</button>
     <button class="btn-mem" onclick="toggleMem(this)" title="외웠으면 체크 (전체듣기에서 빠짐)">🧠</button>
   </div>
 </div>
@@ -751,12 +823,15 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
 </div>
 
 <!-- 핵심노트 -->
+<!-- 클래스룸자료 -->
+<div class="tab-pane" id="tab-files"><div class="files-wrap"><section class="unit-sec" id="rx_acid"><h2 class="unit-h"><span class="unit-ko">금속·탄산염·산화물과 산</span><span class="unit-en">Metals, carbonates and oxides with acids · 선생님 9C2.1</span><span class="unit-tag ">화학</span></h2><div class="mat-card" data-src="1m6XgUr1OL_mYirfd0_010qk7Ziw7F_Og"><div class="mat-head"><div class="file-ico mat-open">PPT</div><div class="mat-t"><div class="mat-title">9C2.1 Metals and acids.pptx</div></div></div><div class="mat-body"><div class="mat-one">금속이 산과 만나 일으키는 반응과 수소 기체 확인법을 다룬 자료다</div><div class="mat-why"><p><b>반응이 일어나는지 알아보는 방법</b><br>화학 반응(reaction)이 일어나고 있는지는 눈과 손으로 알아볼 수 있다.<br>첫째, <b>거품이 보글보글 생긴다</b>(fizzing / bubbling / <b>effervescence</b>). 기체가 만들어지고 있다는 뜻이다.<br>둘째, <b>온도가 변한다</b>(temperature change). 시험관이 따뜻해지거나 차가워진다.<br>셋째, <b>색이 변한다</b>(colour change).<br>넷째, <b>고체가 녹아서 사라진다</b>(solid dissolves).</p><p><b>꼭 알아야 할 세 가지 산</b><br>산(<b>acid</b>)은 종류가 많은데, 이 단원에서 중요한 것은 세 가지다.<br><b>HCl</b>은 <b>염산(hydrochloric acid)</b>이다.<br><b>HNO₃</b>는 <b>질산(nitric acid)</b>이다.<br><b>H₂SO₄</b>는 <b>황산(sulfuric acid)</b>이다.<br>산성 물질은 <b>pH가 7보다 작다</b>(pH less than 7).</p><p><b>실험 장치</b><br>시험관(<b>test tube</b>)에 산(<b>acid</b>)을 넣고, 그 안에 금속(<b>metal</b>) 조각을 넣어 반응을 관찰한다. 그림에 이 세 낱말로 이름을 붙일 수 있어야 한다.</p><p><b>수소 기체 모으기와 확인하기</b><br>금속과 산이 반응할 때 나오는 기체를 모으려면, 반응하는 시험관 위에 빈 시험관을 <b>거꾸로(inverted)</b> 들고 있으면 된다.<br>모은 기체가 <b>수소(hydrogen)</b>인지 확인하려면 <b>불붙은 나무막대(lighted splint / burning splint)</b>를 거꾸로 든 시험관 입구에 가져간다.<br>수소라면 <b>'퐁' 하는 날카로운 소리(squeaky pop)</b>가 나며 탄다. 이때 막대의 불꽃은 꺼진다.<br>빈칸 문제의 답은 순서대로 <b>lighted</b>, <b>pop</b>, <b>hydrogen</b>이다. 보기에 있는 oxygen, bang은 함정이다.</p><p><b>실험 목표와 방법</b><br>목표(aim)는 <b>묽은(dilute)</b> 염산과 묽은 황산에 <b>마그네슘(magnesium)</b>, <b>철(iron)</b>, <b>아연(zinc)</b>, <b>구리(copper)</b>를 넣어 반응을 비교하는 것이다. dilute는 물을 타서 '묽게 한'이라는 뜻이다.<br>작은 눈금실린더(measuring cylinder)로 묽은 염산 <b>5 cm³</b>씩을 시험관 네 개에 담는다.<br>첫 번째 시험관에 마그네슘 1 스푼(spatula), 두 번째에 철못(iron nail), 세 번째에 아연, 네 번째에 구리를 넣는다.<br>각각 무엇이 보이는지 적고, 불붙은 나무막대로 기체를 확인한다.<br>같은 실험을 묽은 황산으로 한 번 더 한다.</p><p><b>반응 속도와 반응성</b><br>금속이 산과 얼마나 빠르고 세게 반응하는지(<b>reaction rate</b>)를 보면 금속끼리 <b>반응성(reactivity)</b>을 비교할 수 있다.<br>거품이 많이, 빨리 나올수록 반응성이 큰 금속이다.<br>이렇게 비교한 결과로 금속을 <b>반응성 순서(reactivity series)</b>대로 줄 세울 수 있다.</p><p><b>결론</b><br>금속은 산과 반응해 <b>수소 기체(hydrogen)</b>를 내놓고, 그 결과 <b>금속염 용액(metal salt solution)</b>이 만들어진다.<br>관찰한 결과로 네 금속을 반응성 순서대로 적는다.</p></div><div class="mat-exam"><h4>✍️ 꼭 알아야 하는 것</h4><ul><li>금속 + 산 → <b>금속염(salt)</b> + <b>수소(hydrogen)</b>, 수소는 불붙은 나무막대를 대면 <b>squeaky pop</b> 소리가 난다</li><li>HCl = <b>hydrochloric acid</b>, HNO₃ = <b>nitric acid</b>, H₂SO₄ = <b>sulfuric acid</b>, 산은 pH 7보다 작다</li><li>산과 빨리, 세게 반응하는 금속일수록 <b>반응성(reactivity)</b>이 크다</li></ul></div><div class="wordbox"><h4 class="vids-h">📚 이 자료의 핵심 단어</h4><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/metal.mp3').play()">🔊</button><b>metal</b><span class="wko">금속</span><span class="wdef">광택이 있고 열과 전기가 잘 통하며 산과 반응하는 원소이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/acid.mp3').play()">🔊</button><b>acid</b><span class="wko">산</span><span class="wdef">pH가 7보다 작은 물질이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/hydrogen.mp3').play()">🔊</button><b>hydrogen</b><span class="wko">수소</span><span class="wdef">금속이 산과 반응할 때 생기는 기체로, 불을 대면 '퍽' 소리를 내며 탄다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/reactivity.mp3').play()">🔊</button><b>reactivity</b><span class="wko">반응성</span><span class="wdef">물질이 화학 반응을 얼마나 쉽고 세게 일으키는지를 나타낸다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/reactivity_series.mp3').play()">🔊</button><b>reactivity series</b><span class="wko">반응성 계열</span><span class="wdef">금속을 반응성이 큰 것부터 작은 것 순서로 늘어놓은 목록이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/effervescence.mp3').play()">🔊</button><b>effervescence</b><span class="wko">기포 발생</span><span class="wdef">반응에서 기체가 나오면서 거품이 보글보글 생기는 현상이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/dilute.mp3').play()">🔊</button><b>dilute</b><span class="wko">묽은</span><span class="wdef">많은 물에 적은 양의 물질이 녹아 있어 농도가 낮은 상태이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/hydrochloric_acid.mp3').play()">🔊</button><b>hydrochloric acid</b><span class="wko">염산</span><span class="wdef">화학식이 HCl인 산이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/sulfuric_acid.mp3').play()">🔊</button><b>sulfuric acid</b><span class="wko">황산</span><span class="wdef">화학식이 H2SO4인 산이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/nitric_acid.mp3').play()">🔊</button><b>nitric acid</b><span class="wko">질산</span><span class="wdef">화학식이 HNO3인 산이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/salt.mp3').play()">🔊</button><b>salt</b><span class="wko">염</span><span class="wdef">금속이 산과 반응할 때 수소와 함께 만들어지는 화합물이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/ph.mp3').play()">🔊</button><b>pH</b><span class="wko">pH(수소 이온 농도 지수)</span><span class="wdef">물질이 얼마나 산성인지 또는 염기성인지 나타내는 척도이다.</span></div></div><div class="pages"><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p1.jpg" alt="1쪽" loading="lazy"><div class="pg-txt"><h5>1쪽 · 금속과 산의 반응</h5><div class="pg-tr"><b>금속</b>과 <b>산</b>의 반응<br>머리 풀기 문제<br>1. <b>금속</b>의 예를 하나 들어라.<br>2. <b>비금속</b>의 예를 하나 들어라.<br>3. <b>반응</b>이 일어나고 있는지 어떻게 알 수 있을까?<br>금속이 <b>산</b>과 반응하는 모습을 보고 그 금속의 <b>반응성</b>이 얼마나 큰지 어떻게 알 수 있을까?<br>핵심 낱말: <b>금속(metal)</b>, <b>산(acid)</b>, <b>수소(hydrogen)</b>, <b>반응성(reactivity)</b></div><p>이번 단원은 금속이 산과 반응하는 모습을 보고 그 금속의 반응성이 얼마나 큰지 알아내는 것을 배운다.</p><p>핵심 낱말은 금속(metal), 산(acid), 수소(hydrogen), 반응성(reactivity) 네 개다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p2.jpg" alt="2쪽" loading="lazy"><div class="pg-txt"><h5>2쪽 · 반응이 일어나는지 알아보는 방법</h5><div class="pg-tr">반응이 일어나고 있는지 어떻게 알 수 있을까?<br><b>쉬익 소리</b>/<b>거품</b>/<b>기포 발생</b>(Effervescence)<br><b>온도 변화</b><br><b>색 변화</b><br><b>고체가 녹는다</b></div><p>반응이 일어나고 있다는 표시는 기포 발생, 온도 변화, 색 변화, 고체가 녹는 것 네 가지다.</p><p>Fizzing, Bubbling, Effervescence는 모두 거품(기포)이 생기는 것을 가리키는 말이다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p3.jpg" alt="3쪽" loading="lazy"><div class="pg-txt"><h5>3쪽 · 금속과 산</h5><div class="pg-tr"></div></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p4.jpg" alt="4쪽" loading="lazy"><div class="pg-txt"><h5>4쪽 · 산 — 중요한 세 가지 산</h5><div class="pg-tr"><b>산</b><br>알고 있었나요… 산에는 여러 가지가 있다. 공부할 때 중요한 산 세 가지는 다음과 같다.<br><b>HCl</b><br><b>HNO3</b><br><b>H2SO4</b><br>이 산들의 이름은 무엇일까?<br><b>산성</b> 물질은 <b>pH</b>가 <b>7보다 작다</b>.</div><p>산에는 여러 가지가 있고, 공부할 때 중요한 산은 HCl, HNO3, H2SO4 세 가지이다.</p><p>산성 물질은 pH가 7보다 작다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p5.jpg" alt="5쪽" loading="lazy"><div class="pg-txt"><h5>5쪽 · 산의 종류와 pH</h5><div class="pg-tr"><b>산(Acids)</b><br>알고 있었나요? 산에는 여러 가지가 있다. 공부할 때 중요한 산 세 가지는 다음과 같다.<br><b>HCl</b> <b>염산</b><br><b>HNO3</b> <b>질산</b><br><b>H2SO4</b> <b>황산</b><br>이 산들의 이름은 무엇인가?<br><b>산성 물질</b>은 <b>pH가 7보다 작다</b>.</div><p>공부할 때 중요한 산은 염산(HCl), 질산(HNO3), 황산(H2SO4) 세 가지이며, 화학식과 이름을 짝지어 외워야 한다.</p><p>산성 물질은 pH가 7보다 작다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p6.jpg" alt="6쪽" loading="lazy"><div class="pg-txt"><h5>6쪽 · 금속과 산의 반응 실험하기</h5><div class="pg-tr"><b>금속과 산의 반응</b> 조사하기<br>Eloise는 <b>시험관</b>에 든 <b>산</b>에 <b>금속</b> 한 조각을 넣는다.<br>그녀는 그림에 나온 실험 기구를 사용한다.<br>아래 낱말을 사용하여 그림에 이름을 붙여라.<br><b>시험관(test tube)</b> · <b>금속(metal)</b> · <b>산(acid)</b></div><p>이 실험에서는 시험관에 산을 담고 금속 조각을 넣어 금속과 산이 반응하는 것을 살펴본다.</p><p>그림의 각 부분에 test tube(시험관), metal(금속), acid(산) 세 낱말 중 알맞은 것을 골라 이름을 붙이는 문제다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p7.jpg" alt="7쪽" loading="lazy"><div class="pg-txt"><h5>7쪽 · 금속과 산의 반응 실험하기</h5><div class="pg-tr"><b>금속과 산의 반응</b> 조사하기<br>Eloise는 <b>시험관</b>에 든 <b>산</b>에 <b>금속</b> 한 조각을 넣는다.<br>그녀는 그림에 나온 <b>실험 장치</b>를 사용한다.<br>아래 낱말을 사용해 그림에 이름을 붙여라.<br><b>시험관(test tube)</b> · <b>금속(metal)</b> · <b>산(acid)</b></div><p>이 실험 장치에서는 시험관 안에 산을 넣고, 그 산에 금속 한 조각을 넣는다.</p><p>그림에 test tube(시험관), metal(금속), acid(산) 세 낱말로 이름을 붙인다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p8.jpg" alt="8쪽" loading="lazy"><div class="pg-txt"><h5>8쪽 · 기체 모으기와 수소 확인 실험</h5><div class="pg-tr"><b>금속의 반응</b><br>기체 모으기와 <b>수소</b> 확인하기<br>반응이 일어나는 시험관 위에 시험관을 <b>거꾸로</b> 대고 있으면 기체 시료를 모을 수 있다.<br>모은 기체가 수소인지 확인하려면 거꾸로 든 시험관 입구에 <b>불붙은 나무 막대</b>를 갖다 댄다.<br>기체가 수소이면 <b>'펑'</b> 하는 크고 날카로운 소리를 내며 탄다.<br>'펑' 소리를 들으려면 영상을 본다.</div><p>금속과 산이 반응할 때 나오는 기체는 반응 시험관 위에 다른 시험관을 거꾸로 대고 있으면 모을 수 있다.</p><p>모은 기체에 불붙은 나무 막대를 갖다 댔을 때 '펑' 하는 크고 날카로운 소리가 나면 그 기체는 수소다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p9.jpg" alt="9쪽" loading="lazy"><div class="pg-txt"><h5>9쪽 · 수소 기체 확인하기 빈칸 채우기</h5><div class="pg-tr"><b>금속과 산의 반응</b> 알아보기<br>소피는 기체를 확인하고 있다. 소피는 기체를 조금 모은다.<br>소피는 그 기체 속에 _______ <b>나무 막대(splint)</b>를 넣는다.<br>불꽃이 꺼진다. 찍 하는 _______ 소리가 난다.<br>이것은 그 기체가 _______ 라는 것을 보여 준다.<br>보기: <b>hydrogen</b>(수소), <b>lighted</b>(불붙인), <b>pop</b>(펑), <b>oxygen</b>(산소), <b>bang</b>(쾅)</div><p>빈칸의 답은 차례대로 <b>lighted</b>(불붙인), <b>pop</b>(펑), <b>hydrogen</b>(수소)이다. 보기 중 oxygen과 bang은 쓰지 않는다.</p><p>불붙인 나무 막대를 기체에 넣었을 때 찍 하고 <b>펑(squeaky pop)</b> 소리가 나면 그 기체는 <b>수소</b>이다. 금속이 산과 반응할 때 나오는 기체가 수소이다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p10.jpg" alt="10쪽" loading="lazy"><div class="pg-txt"><h5>10쪽 · 금속과 산의 반응 실험하기</h5><div class="pg-tr"><b>금속과 산의 반응</b> 실험하기<br>소피는 기체를 시험하고 있다.<br>소피는 그 기체를 조금 모은다.<br>소피는 <b>불붙은 나무 막대(lighted splint)</b>를 기체 속에 넣는다.<br>불꽃이 꺼진다.<br><b>'퐁'(squeaky pop)</b> 하는 소리가 난다.<br>이것은 그 기체가 <b>수소(hydrogen)</b>라는 것을 보여 준다.<br>낱말: hydrogen(수소), lighted(불붙은), pop(퐁 소리), oxygen(산소), bang(쾅 소리)</div><p>모은 기체에 불붙은 나무 막대를 넣었을 때 불꽃이 꺼지면서 '퐁' 소리가 나면, 그 기체는 수소다.</p><p>쪽 아래의 낱말 hydrogen, lighted, pop, oxygen, bang 중에서 이 실험을 설명하는 말은 hydrogen(수소), lighted(불붙은), pop(퐁 소리)이다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p11.jpg" alt="11쪽" loading="lazy"><div class="pg-txt"><h5>11쪽 · 금속과 산의 반응 조사하기</h5><div class="pg-tr"><b>금속과 산의 반응</b> 조사하기<br>목표: 묽은 <b>염산</b>과 <b>황산</b>이 금속 <b>마그네슘</b>, <b>철</b>, <b>아연</b>, <b>구리</b>와 일으키는 반응을 조사한다.<br>아연<br>이 반응의 <b>반응 속도</b>를 이용해 여러 금속의 <b>상대적 반응성</b>을 알아낼 수 있다.<br>어떤 금속이 다른 금속보다 더 세게 반응하는 까닭을 말해 볼 수 있는가?<br>그것은 그 금속이 <b>반응성 계열</b>에서 어디에 있는지에 대해 무엇을 알려 주는가?</div><p>이 실험은 묽은 염산·황산에 마그네슘, 철, 아연, 구리를 넣어 반응을 비교하는 실험이다.</p><p>금속이 산과 반응하는 속도를 보면 금속끼리의 상대적 반응성을 알 수 있고, 더 세게 반응하는 금속일수록 반응성 계열에서 위쪽에 있다고 판단하는 근거가 된다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p12.jpg" alt="12쪽" loading="lazy"><div class="pg-txt"><h5>12쪽 · 낱말: Dilute(묽게 한)</h5><div class="pg-tr"><b>Dilute</b> — <b>묽게 한</b>(중국어 稀)</div><p><b>Dilute</b>는 '묽게 한'이라는 뜻의 낱말이다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p13.jpg" alt="13쪽" loading="lazy"><div class="pg-txt"><h5>13쪽 · 금속과 산의 반응 실험하기</h5><div class="pg-tr"><b>금속</b>이 <b>산</b>과 반응하는 것을 조사하기<br><b>목표</b>: 묽은 <b>염산</b>과 묽은 <b>황산</b>이 금속 <b>마그네슘</b>, <b>철</b>, <b>아연</b>, <b>구리</b>와 일으키는 반응을 조사한다.</div><p>이 실험의 목표는 묽은 염산, 묽은 황산과 네 가지 금속(마그네슘, 철, 아연, 구리) 사이의 반응을 조사하는 것이다.</p><p>이 실험에서는 산 두 가지(묽은 염산과 묽은 황산)와 금속 네 가지를 쓴다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p14.jpg" alt="14쪽" loading="lazy"><div class="pg-txt"><h5>14쪽 · 금속과 산의 반응 실험하기</h5><div class="pg-tr"><b>금속</b>이 <b>산</b>과 반응하는 것을 조사하기<br><b>목표</b>: 묽은 <b>염산</b>과 묽은 <b>황산</b>이 <b>마그네슘</b>, <b>철</b>, <b>아연</b>, <b>구리</b>와 어떻게 반응하는지 조사한다.<br><b>방법</b><br>1. 작은 <b>눈금실린더</b>를 써서 시험관 네 개에 묽은 <b>염산</b>을 5 cm³씩 넣는다.<br>2. 첫 번째 시험관에 <b>마그네슘</b>을 1스패출러 넣고, 보이는 것을 관찰해 적는다.<br>3. <b>불붙은 나무쪼개기</b>로 나오는 <b>기체</b>가 있는지 시험한다.<br>4. 두 번째 시험관에는 <b>철</b>(쇠못) 1스패출러, 세 번째에는 <b>아연</b> 1스패출러, 네 번째에는 <b>구리</b> 1스패출러를 넣는다.<br>5. 어떤 일이 일어나는지 관찰하고, 기체가 나오는지 시험하고, 관찰한 것을 적는다.<br>6. 묽은 <b>황산</b>으로 같은 실험을 되풀이한다.</div><p>이 실험은 마그네슘·철·아연·구리 네 금속을 묽은 염산과 묽은 황산에 각각 넣어 반응이 어떻게 다른지 비교하는 실험이다.</p><p>시험관마다 산의 양(5 cm³)과 금속의 양(1스패출러)을 똑같이 맞춰야 금속끼리 공정하게 비교할 수 있다.</p><p>나오는 기체는 불붙은 나무쪼개기를 가까이 대어 확인한다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p15.jpg" alt="15쪽" loading="lazy"><div class="pg-txt"><h5>15쪽 · 금속과 산의 반응 조사하기</h5><div class="pg-tr"><b>금속</b>이 <b>산</b>과 반응하는 것을 조사하기<br><b>관찰</b><br><b>결론</b><br>금속들은 <b>반응성 순서</b>로 줄을 세울 수 있다 _________________<br>네 가지 금속은 ______________ 반응한다<br>_________와 <b>금속염 용액</b>이 만들어진다<br>금속 / <b>묽은 염산</b>과 반응 / <b>묽은 황산</b>과 반응<br><b>마그네슘</b><br><b>철</b><br><b>아연</b><br><b>구리</b></div><p>마그네슘·철·아연·구리 네 가지 금속을 묽은 염산과 묽은 황산에 각각 넣고 반응을 관찰해 표에 적는 쪽이다.</p><p>결론 빈칸에는 금속을 반응성 순서로 세우는 것과 금속이 산과 반응하면 금속염 용액과 함께 무엇이 생기는지를 채워야 한다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p16.jpg" alt="16쪽" loading="lazy"><div class="pg-txt"><h5>16쪽 · 금속과 산의 반응 실험</h5><div class="pg-tr"><b>금속과 산의 반응</b> 조사하기<br><b>목표:</b> 묽은 <b>염산</b>과 묽은 <b>황산</b>이 금속 <b>마그네슘</b>, <b>철</b>, <b>아연</b>, <b>구리</b>와 어떻게 반응하는지 조사한다.<br><b>방법</b><br>1. 작은 <b>눈금실린더</b>로 시험관 네 개에 묽은 염산을 5 cm³씩 넣는다.<br>2. 첫 번째 시험관에 약 1 cm 길이의 <b>마그네슘 리본</b>을 넣고, 보이는 것을 관찰해 적는다.<br>3. 불붙은 <b>나무 막대(splint)</b>로 나오는 기체가 있는지 시험한다.<br>4. 두 번째 시험관에는 <b>철못</b> 몇 조각, 세 번째에는 <b>아연 조각</b>, 네 번째에는 2 cm 길이의 <b>구리 포일</b>을 넣는다.<br>5. 어떤 일이 일어나는지 관찰하고, 나오는 기체를 시험한 뒤 관찰한 것을 적는다.<br>6. 묽은 황산으로 같은 실험을 되풀이한다.</div><p>이 실험은 마그네슘, 철, 아연, 구리 네 가지 금속을 묽은 염산과 묽은 황산에 각각 넣어 반응을 비교하는 실험이다.</p><p>시험관마다 산을 5 cm³씩 똑같이 넣고, 반응에서 나오는 기체는 불붙은 나무 막대로 시험한다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p17.jpg" alt="17쪽" loading="lazy"><div class="pg-txt"><h5>17쪽 · 금속과 산의 반응 실험</h5><div class="pg-tr"><b>금속</b>이 <b>산</b>과 반응하는 것을 조사하기<br><b>관찰</b><br><b>결론</b><br>금속들은 <b>반응성 순서</b>대로 순위를 매길 수 있다 _________________<br>네 가지 금속은 ______________ 반응한다<br>_________ 그리고 <b>금속염</b> 용액이 만들어진다<br>금속 / <b>묽은 염산</b>과 반응 / <b>묽은 황산</b>과 반응<br><b>마그네슘</b><br><b>철</b><br><b>아연</b><br><b>구리</b></div><p>마그네슘, 철, 아연, 구리 네 가지 금속을 묽은 염산과 묽은 황산에 각각 넣고 어떻게 반응하는지 관찰해 표에 적는다.</p><p>관찰한 결과를 보고 금속들을 반응성 순서대로 늘어놓고, 금속과 산이 반응하면 금속염 용액이 만들어진다는 결론의 빈칸을 채운다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p18.jpg" alt="18쪽" loading="lazy"><div class="pg-txt"><h5>18쪽 · 금속과 산의 반응 실험 결과</h5><div class="pg-tr"><b>금속</b>과 <b>산</b>의 반응을 조사한다.<br><b>관찰 결과</b><br><b>마그네슘</b>은 묽은 <b>염산</b>에서 빠르게 녹고 뜨거워진다. 나오는 기체에 불붙은 나무 막대를 대면 '퐁' 소리가 난다. 반응 뒤에는 무색 용액이 남는다.<br><b>마그네슘</b>은 묽은 <b>황산</b>에서 거품이 빠르게 나오고, 나무 막대를 대면 '퐁' 소리가 나며, 금속이 녹는다.<br><b>철</b>은 묽은 염산에서 거품이 아주 천천히 나온다.<br><b>철</b>은 묽은 황산에서 느리게 반응하고, 작은 거품이 보인다.<br><b>아연</b>은 묽은 염산에서 거품이 나오고, 금속이 천천히 녹는다.<br><b>아연</b>은 묽은 황산에서 녹아 무색 용액이 되고, 기체가 천천히 나온다.<br><b>구리</b>는 두 산 모두에서 반응하지 않는다.<br><b>결론</b><br>네 금속은 <b>반응성 순서</b> Mg &gt; Zn &gt; Fe &gt; Cu로 순위를 매길 수 있다.<br>네 금속은 두 산에서 똑같이 반응한다.<br><b>수소</b>와 <b>금속염</b> 용액이 생긴다.</div><p>반응성 순서는 마그네슘(Mg) &gt; 아연(Zn) &gt; 철(Fe) &gt; 구리(Cu)이다. 거품이 빠르게 나올수록 반응성이 큰 금속이다.</p><p>금속이 산과 반응하면 수소와 금속염 용액이 생긴다. 수소는 불붙은 나무 막대를 대면 '퐁' 소리가 나는 것으로 확인한다.</p><p>구리는 묽은 염산과 묽은 황산 어느 쪽과도 반응하지 않는다. 네 금속 모두 두 산에서 같은 방식으로 반응한다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p19.jpg" alt="19쪽" loading="lazy"><div class="pg-txt"><h5>19쪽 · 개념 확인: 금속과 산의 반응 실험</h5><div class="pg-tr"><b>개념 확인</b><br>이나야는 서로 다른 <b>금속</b> 세 가지의 시료를 가지고 있다.<br>이나야는 금속들이 <b>염산</b>과 얼마나 <b>격렬하게</b> 반응하는지 비교하려고 한다.<br>a) 이나야가 산을 담을 수 있는 <b>실험 기구</b> 하나의 이름을 쓰시오. (1점)<br>b) 반응을 <b>공정하게</b> 비교하기 위해 이나야가 꼭 해야 하는 것 두 가지를 쓰시오. (2점)<br>c) 이나야가 지켜야 하는 <b>안전 수칙</b> 두 가지를 쓰시오. (2점)</div><p>이 쪽은 금속 세 가지가 염산과 얼마나 격렬하게 반응하는지 비교하는 실험을 두고 묻는 개념 확인 문제다.</p><p>문제는 산을 담을 실험 기구(1점), 반응을 공정하게 비교하려고 꼭 해야 할 것 두 가지(2점), 지켜야 할 안전 수칙 두 가지(2점)를 묻는다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p20.jpg" alt="20쪽" loading="lazy"><div class="pg-txt"><h5>20쪽 · 개념 확인: 산과 금속 반응 실험</h5><div class="pg-tr"><b>개념 확인</b><br>a) 이나야가 산을 담을 수 있는 <b>실험 기구</b>를 하나 쓰시오.<br><b>시험관</b>, <b>끓임관(boiling tube)</b> 또는 <b>비커</b><br>b) 이나야가 반응을 <b>공정하게 비교</b>하려면 해야 할 일을 두 가지 쓰시오.<br>산의 <b>부피</b>를 같게 한다.<br>금속 조각의 <b>크기</b>를 같게 한다 / 금속의 <b>질량</b>을 같게 한다.<br>산의 <b>온도</b>를 같게 한다.<br>c) 이나야가 지켜야 할 <b>안전 수칙</b>을 두 가지 쓰시오.<br><b>보안경</b>을 쓴다.<br>산을 <b>만지지 않는다</b>.</div><p>금속과 산의 반응을 공정하게 비교하려면 산의 부피, 금속 조각의 크기나 질량, 산의 온도를 같게 맞춰야 한다.</p><p>산을 다룰 때는 보안경을 쓰고 산을 손으로 만지지 않는다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p21.jpg" alt="21쪽" loading="lazy"><div class="pg-txt"><h5>21쪽 · 금속과 산의 반응</h5><div class="pg-tr"><b>금속과 산의 반응</b><br><b>금속</b> + <b>산</b> → <b>염</b> + <b>수소</b><br><b>마그네슘</b> + <b>염산</b> → <b>염화 마그네슘</b> + <b>수소</b></div><p>금속이 산과 반응하면 염과 수소가 생긴다. 이 쪽은 이 반응을 '금속 + 산 → 염 + 수소'라는 말 반응식으로 나타낸다.</p><p>마그네슘이 염산과 반응하면 염화 마그네슘과 수소가 생긴다. 생기는 염의 이름은 금속 이름(마그네슘) 뒤에 산에서 온 이름(염산 → 염화)을 붙여 짓는다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p22.jpg" alt="22쪽" loading="lazy"><div class="pg-txt"><h5>22쪽 · 금속과 산의 반응 낱말 반응식</h5><div class="pg-tr"><b>금속과 산의 반응</b><br><b>금속</b> + <b>산</b> → <b>염</b> + <b>수소</b><br><b>마그네슘</b> + <b>황산</b> → <b>황산 마그네슘</b> + <b>수소</b><br><b>마그네슘</b> + <b>염산</b> → <b>염화 마그네슘</b> + <b>수소</b><br>마그네슘과 황산이 반응할 때의 <b>낱말 반응식</b>을 써라.</div><p>금속이 산과 반응하면 염과 수소가 생긴다. 일반식은 '금속 + 산 → 염 + 수소'이다.</p><p>염의 이름은 금속 이름 뒤에 산에서 온 부분을 붙여 짓는다. 황산(sulfuric acid)이면 '~sulfate(황산 ~)', 염산(hydrochloric acid)이면 '~chloride(염화 ~)'가 된다. 그래서 마그네슘과 황산의 낱말 반응식은 'magnesium + sulfuric acid → magnesium sulfate + hydrogen'이다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p23.jpg" alt="23쪽" loading="lazy"><div class="pg-txt"><h5>23쪽 · 금속과 산의 반응: 염 이름 붙이기</h5><div class="pg-tr"><b>금속</b> + <b>염산</b> → <b>금속 염화물</b> + <b>수소</b><br><b>금속</b> + <b>질산</b> → <b>금속 질산염</b> + <b>수소</b><br><b>금속</b> + <b>황산</b> → <b>금속 황산염</b> + <b>수소</b><br>금속과 산의 반응<br><b>염</b><br>왜 <b>-ide</b>일까, <b>-ate</b>일까?<br>염산을 쓰면 염은 <b>염화물(chloride)</b>이 된다.<br>황산을 쓰면 염은 <b>황산염(sulfate)</b>이 된다.<br>질산을 쓰면 염은 <b>질산염(nitrate)</b>이 된다.</div><p>금속이 산과 반응하면 염과 수소가 생긴다.</p><p>염의 이름은 어떤 산을 썼는지에 따라 정해진다. 염산은 염화물(chloride), 황산은 황산염(sulfate), 질산은 질산염(nitrate)을 만든다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p24.jpg" alt="24쪽" loading="lazy"><div class="pg-txt"><h5>24쪽 · 금속과 산의 반응 낱말 반응식 쓰기</h5><div class="pg-tr"><b>금속과 산의 반응</b><br>이 금속과 산이 서로 반응할 때 무슨 일이 일어나는지 보여 주는 <b>낱말 반응식</b>을 써라.<br><b>염산</b> + <b>철</b><br>염산 + <b>아연</b><br>염산 + <b>납</b><br><b>질산</b> + <b>마그네슘</b><br><b>황산</b> + 철<br>염산 + <b>칼슘</b><br>황산 + <b>구리</b><br>질산 + <b>나트륨</b><br>염산 + <b>칼륨</b><br>황산 + <b>알루미늄</b><br>예시: 염산 + 철 →</div><p>이 쪽은 산과 금속 짝 10개를 보고 각각 낱말 반응식을 쓰는 연습 문제다.</p><p>낱말 반응식은 반응하는 산과 금속을 화살표(→) 왼쪽에 쓰고, 반응해서 생기는 물질을 화살표 오른쪽에 쓴다. 예시는 '염산 + 철 →'이다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p25.jpg" alt="25쪽" loading="lazy"><div class="pg-txt"><h5>25쪽 · 금속과 산의 반응 결과 맞히기</h5><div class="pg-tr"><b>염산</b> + <b>철</b> → <b>염화 철</b> + <b>수소</b><br><b>염산</b> + <b>아연</b> → <b>염화 아연</b> + <b>수소</b><br><b>염산</b> + <b>납</b> → <b>염화 납</b> + <b>수소</b><br><b>질산</b> + <b>마그네슘</b> → <b>질산 마그네슘</b> + <b>수소</b><br><b>황산</b> + <b>철</b> → <b>황산 철</b> + <b>수소</b><br><b>염산</b> + <b>칼슘</b> → <b>염화 칼슘</b> + <b>수소</b><br><b>황산</b> + <b>구리</b> → <b>반응하지 않는다!</b><br><b>질산</b> + <b>나트륨</b> → <b>질산 나트륨</b> + <b>수소</b><br><b>염산</b> + <b>칼륨</b> → <b>염화 칼륨</b> + <b>수소</b><br><b>황산</b> + <b>알루미늄</b> → <b>황산 알루미늄</b> + <b>수소</b></div><p>금속이 산과 반응하면 염과 수소가 생긴다. 염의 이름은 금속 이름과 산에서 온 이름을 합쳐 짓는다. 염산(hydrochloric acid)은 chloride(염화), 질산(nitric acid)은 nitrate(질산), 황산(sulfuric acid)은 sulfate(황산)가 된다.</p><p>구리는 황산과 반응하지 않는다. 그래서 이 쪽에서 구리와 황산 칸만 '반응하지 않는다'로 되어 있다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p26.jpg" alt="26쪽" loading="lazy"><div class="pg-txt"><h5>26쪽 · 반응성 계열 외우기</h5><div class="pg-tr"><b>반응성 계열</b><br>어떤 <b>원소</b>가 다른 원소보다 <b>반응성이 더 큰지</b> 알아야 한다.<br>옆 친구와 함께 외우는 데 도움이 되는 <b>암기 문장</b>을 만들어 적는다.<br>(예시는 다음 쪽에 있다)</div><p>반응성 계열은 원소를 반응성이 큰 것부터 차례로 늘어놓은 것이므로, 어떤 원소가 더 반응성이 큰지 순서를 외워야 한다.</p><p>순서를 쉽게 외우려고 짝과 함께 암기 문장을 만드는 활동이고, 예시는 다음 쪽에 나온다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p27.jpg" alt="27쪽" loading="lazy"><div class="pg-txt"><h5>27쪽 · 반응성 계열과 외우는 문장</h5><div class="pg-tr"><b>반응성 계열</b>(Reactivity series)<br><b>반응성이 커지는 쪽</b>(Increasing reactivity)<br>칼륨(Potassium), 나트륨(Sodium), 칼슘(Calcium), 마그네슘(Magnesium), 알루미늄(Aluminium), 아연(Zinc), 철(Iron), 납(Lead), 구리(Copper), 은(Silver), 금(Gold)<br>외우는 문장 1: Please Send Charlies Monkeys And Zebras In Lead Cages Securely Guarded!(찰리의 원숭이와 얼룩말을 납 우리에 넣어 단단히 지켜서 보내 주세요!)<br>외우는 문장 2: Pretty Stewardess Caroline Makes Aeroplanes umm… Zoe Is Less Cool She Grunts(예쁜 승무원 캐롤라인은 비행기를 만든다 음… 조이는 덜 멋지고 끙끙거린다)</div><p><b>반응성 계열</b>은 금속을 반응성이 큰 것부터 작은 것 순서로 늘어놓은 것이다. 칼륨이 가장 위, 금이 가장 아래에 있다.</p><p>두 외우는 문장은 낱말의 첫 글자가 금속 이름의 첫 글자와 같다. 예를 들어 Please는 Potassium, Send는 Sodium, Guarded는 Gold를 뜻한다. 이 문장을 외우면 11가지 금속의 순서를 기억할 수 있다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p28.jpg" alt="28쪽" loading="lazy"><div class="pg-txt"><h5>28쪽 · 마무리 활동: 오늘 배운 것 줄이기</h5><div class="pg-tr"><b>Before you go…</b> (가기 전에…)<br>먼저 <b>두 문장</b>을 쓴다.<br>그다음 <b>다섯 단어</b>로 줄인다.<br>그다음 <b>핵심 낱말 하나</b>(1 keyword)로 줄인다.</div><p>수업을 마치기 전에 오늘 배운 '금속과 산'의 내용을 두 문장으로 쓰고, 다섯 단어로 줄인 다음, 핵심 낱말 하나로 줄여 정리하는 활동이다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p29.jpg" alt="29쪽" loading="lazy"><div class="pg-txt"><h5>29쪽 · Atomic Labs 게임 — 금속과 산의 반응</h5><div class="pg-tr">'Atomic Labs' 화학 게임 화면이다. 나트륨(Na)·마그네슘(Mg)·아연(Zn)·구리(Cu)를 산에 넣어 어떤 금속이 더 세게 반응하는지 보는 게임이다(Click to play the game = 눌러서 게임하기).</div></div></div><div class="pg"><img src="assets/pages/y9_genes/9C2_1_Metals_and_acids_p30.jpg" alt="30쪽" loading="lazy"><div class="pg-txt"><h5>30쪽 · 마지막 쪽</h5><div class="pg-tr"></div></div></div></div></div></div><div class="mat-card" data-src="1fLHa393PZihtW7SH-yWIJag0zi4t8odI"><div class="mat-head"><div class="file-ico mat-open">PDF</div><div class="mat-t"><div class="mat-title">Grade 9 Chemistry Answer Key - Reactions of Metals with Acids.pdf</div></div></div><div class="mat-body"><div class="mat-one">금속과 묽은 산의 반응을 정리한 9학년 화학 문제의 정답과 채점 기준이다.</div><div class="mat-why"><p><b>기본 규칙</b> — 금속(metal)을 묽은 산(dilute acid)에 넣으면 <b>염(salt)</b>과 <b>수소 기체(hydrogen)</b>가 생긴다.<br>낱말식으로 쓰면 <b>metal + acid → salt + hydrogen</b>이다.<br>염의 앞 이름은 금속 이름을 그대로 쓰고, 뒤 이름은 어떤 산을 썼는지에 따라 정해진다.<br><b>염산(hydrochloric acid)</b>은 <b>~chloride</b>, <b>황산(sulfuric acid)</b>은 <b>~sulfate</b>, <b>질산(nitric acid)</b>은 <b>~nitrate</b>가 된다.</p><p><b>낱말 반응식(word equation) 예시</b> — Magnesium + hydrochloric acid → <b>magnesium chloride</b> + hydrogen 이다.<br>Zinc + sulfuric acid → <b>zinc sulfate</b> + hydrogen 이다.<br>Iron + hydrochloric acid → <b>iron(II) chloride</b> + hydrogen 이다. 철의 염은 iron chloride라고 써도 정답으로 인정된다.<br>Calcium + nitric acid → <b>calcium nitrate</b> + hydrogen 이다.<br>Aluminium + sulfuric acid → <b>aluminium sulfate</b> + hydrogen 이다.</p><p><b>화학 기호 반응식 맞추기(balancing chemical symbol equations)</b> — 화살표 양쪽의 원자 수가 같아지도록 앞에 숫자(<b>계수, coefficient</b>)를 붙인다.<br>마그네슘과 염산은 <b>Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)</b>이다. 염화마그네슘에 Cl이 2개이므로 HCl 앞에 2를 붙인다.<br>아연과 황산은 <b>Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g)</b>이다.<br>철과 황산은 <b>Fe(s) + H₂SO₄(aq) → FeSO₄(aq) + H₂(g)</b>이다.<br>알루미늄과 염산은 <b>2Al(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂(g)</b>이다. 계수 2, 6, 2, 3을 모두 맞혀야 만점(2점)이고, 일부만 맞으면 1점이다.</p><p><b>상태 기호(state symbols)</b> — 반응식에서 괄호 안 글자는 물질의 상태를 나타낸다.<br><b>(s)</b>는 고체(solid), <b>(aq)</b>는 물에 녹은 수용액(aqueous), <b>(g)</b>는 기체(gas), <b>(l)</b>은 액체(liquid)다.<br>금속은 (s), 산과 염은 (aq), 수소는 (g)로 쓴다. 채점 기준에서 (aq)와 H₂(g)에 각각 점수가 있다.</p><p><b>반응성 차이와 관찰(observations)</b> — 금속마다 산과 반응하는 세기가 다르다.<br><b>마그네슘(magnesium)</b>은 기포가 아주 빠르고 세게 나오고(<b>effervescence</b>), 금속이 빨리 녹으며 시험관이 따뜻해진다.<br><b>철(iron)</b>은 기포가 천천히 꾸준히 나오고, 금속이 천천히 녹으며 용액이 <b>연한 초록색(pale green)</b>으로 변한다.<br><b>구리(copper)</b>는 기포가 생기지 않고 금속도 그대로라서 눈에 보이는 반응이 없다(<b>no visible reaction</b>).</p><p><b>구리가 반응하지 않는 까닭</b> — 구리는 <b>반응성 순서(reactivity series)</b>에서 <b>수소(hydrogen)보다 아래</b>에 있다.<br>즉 구리는 수소보다 반응성이 작아서, 묽은 산 속의 수소 이온을 밀어낼(<b>displace</b>) 수 없다.<br>채점 기준은 '수소보다 아래에 있다' 1점, '수소를 밀어낼 수 없다' 1점이다.</p><p><b>칼륨·나트륨을 산에 넣으면 안 되는 까닭</b> — <b>칼륨(potassium)</b>과 <b>나트륨(sodium)</b>은 반응성이 매우 큰 금속이다.<br>산에 넣으면 열이 크게 나는 격렬한 반응(<b>violently exothermic</b>)이 일어나 폭발할 수 있다.<br>이때 생긴 수소 기체에 불이 붙고, 부식성 산(<b>corrosive acid</b>)이 튀어 위험하다.</p><p><b>수소 기체 확인법(test for hydrogen)</b> — 불붙은 나무 막대(<b>lit splint</b>)를 기체가 든 시험관 입구에 가져간다.<br>수소가 있으면 <b>'뽁' 하는 소리(squeaky pop)</b>가 난다.<br>이 소리는 수소가 산소와 만나 타면서 물이 되기 때문에 난다. 반응식은 <b>2H₂(g) + O₂(g) → 2H₂O(l)</b>이고, H₂O(g)로 써도 인정된다.</p></div><div class="mat-exam"><h4>✍️ 꼭 알아야 하는 것</h4><ul><li>금속 + 산 → 염 + 수소. 염산은 chloride, 황산은 sulfate, 질산은 nitrate가 된다.</li><li>2Al + 6HCl → 2AlCl₃ + 3H₂처럼 계수와 상태 기호(s)(aq)(g)까지 맞춰 반응식을 쓴다.</li><li>수소 확인은 불붙은 막대(lit splint)를 가져갔을 때 나는 squeaky pop이다. 구리는 수소보다 반응성이 작아 산과 반응하지 않는다.</li></ul></div><div class="wordbox"><h4 class="vids-h">📚 이 자료의 핵심 단어</h4><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/dilute_acid.mp3').play()">🔊</button><b>dilute acid</b><span class="wko">묽은 산</span><span class="wdef">물을 많이 섞어 농도를 낮춘 산이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/salt.mp3').play()">🔊</button><b>salt</b><span class="wko">염</span><span class="wdef">산의 수소 자리에 금속이 들어가서 생긴 화합물이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/word_equation.mp3').play()">🔊</button><b>word equation</b><span class="wko">낱말 반응식</span><span class="wdef">반응물과 생성물을 화학식 대신 이름으로 적은 반응식이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/balanced_chemical_equation.mp3').play()">🔊</button><b>balanced chemical equation</b><span class="wko">균형 맞춘 화학 반응식</span><span class="wdef">화살표 양쪽에 있는 원자의 종류와 개수가 같도록 맞춘 화학 반응식이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/coefficient.mp3').play()">🔊</button><b>coefficient</b><span class="wko">계수</span><span class="wdef">반응식의 균형을 맞추려고 화학식 앞에 쓰는 숫자이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/state_symbol.mp3').play()">🔊</button><b>state symbol</b><span class="wko">상태 기호</span><span class="wdef">물질이 고체(s), 액체(l), 기체(g), 수용액(aq) 중 어떤 상태인지 괄호 안에 적어 나타내는 기호이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/reactivity_series.mp3').play()">🔊</button><b>reactivity series</b><span class="wko">반응성 순서</span><span class="wdef">금속을 반응을 잘하는 순서대로 늘어놓은 목록이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/effervescence.mp3').play()">🔊</button><b>effervescence</b><span class="wko">기포 발생</span><span class="wdef">액체 속에서 기체가 생겨 거품이 부글부글 올라오는 현상이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/displace.mp3').play()">🔊</button><b>displace</b><span class="wko">치환하다</span><span class="wdef">반응성이 더 큰 원소가 반응성이 작은 원소를 화합물에서 밀어내고 그 자리를 차지하는 것이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/exothermic.mp3').play()">🔊</button><b>exothermic</b><span class="wko">발열 반응의</span><span class="wdef">반응하면서 주위로 열을 내보내는 반응을 가리키는 말이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/corrosive.mp3').play()">🔊</button><b>corrosive</b><span class="wko">부식성의</span><span class="wdef">닿으면 피부나 다른 물질을 상하게 하거나 녹이는 성질이다.</span></div><div class="wrow"><button class="btn-speak" onclick="new Audio('audio/sci/squeaky_pop.mp3').play()">🔊</button><b>squeaky pop</b><span class="wko">'퐁' 소리 (수소 확인 반응)</span><span class="wdef">불붙은 나무 막대를 수소 가까이 댔을 때 '퐁' 하고 나는 소리로, 수소가 있다는 증거이다.</span></div></div><div class="pages"><div class="pg"><img src="assets/pages/y9_genes/Grade_9_Chemistry_Answer_Key_Reactions_o_p1.jpg" alt="1쪽" loading="lazy"><div class="pg-txt"><h5>1쪽 · 금속과 산의 반응 정답지 1쪽</h5><div class="pg-tr"><b>선생님용 정답지와 채점 기준</b> • 9학년 화학<br><b>금속과 산의 반응</b> — 정답지<br>총점: 30점 (A부: 10점 | B부: 8점 | C부: 8점 | D부: 4점)<br><br><b>A부: 염 찾기와 낱말 반응식</b> [10점 — 칸마다 1점]<br>표의 칸은 <b>금속</b>, <b>묽은 산</b>, <b>생기는 염의 이름</b>, <b>완성된 낱말 반응식</b>이다.<br><b>마그네슘</b> + <b>염산</b>: 염은 <b>염화 마그네슘</b>이다. 마그네슘 + 염산 → 염화 마그네슘 + <b>수소</b><br><b>아연</b> + <b>황산</b>: 염은 <b>황산 아연</b>이다. 아연 + 황산 → 황산 아연 + 수소<br><b>철</b> + 염산: 염은 <b>염화 철(II)</b>(또는 염화 철)이다. 철 + 염산 → 염화 철(II) + 수소<br><b>칼슘</b> + <b>질산</b>: 염은 <b>질산 칼슘</b>이다. 칼슘 + 질산 → 질산 칼슘 + 수소<br><b>알루미늄</b> + 황산: 염은 <b>황산 알루미늄</b>이다. 알루미늄 + 황산 → 황산 알루미늄 + 수소<br><br><b>B부: 화학 기호 반응식 맞추기</b> [8점 — 문제마다 2점]<br>1. 마그네슘과 묽은 염산의 반응: (<b>계수</b> 2에 1점, MgCl2(aq)에 1점)<br>Mg(s) + 2 HCl(aq) → MgCl2(aq) + H2(g)<br>2. 아연과 묽은 황산의 반응: (<b>상태 기호</b> (aq)에 1점, H2(g)에 1점)<br>Zn(s) + H2SO4(aq) → ZnSO4(aq) + H2(g)<br>3. 철과 묽은 황산의 반응: (FeSO4(aq)에 1점, H2(g)에 1점)<br>Fe(s) + H2SO4(aq) → FeSO4(aq) + H2(g)<br>4. 알루미늄과 묽은 염산의 반응: (계수 네 개 2, 6, 2, 3이 모두 맞으면 2점, 일부만 맞으면 1점)<br>2 Al(s) + 6 HCl(aq) → 2 AlCl3(aq) + 3 H2(g)<br><br><b>C부: 반응성 순서와 관찰</b> [8점]<br>1. 시험관마다 관찰한 것: (3점 — 금속 하나의 관찰마다 1점)<br>• <b>마그네슘</b>: 기체 거품이 <b>세차고 빠르게</b> 생긴다(<b>기포 발생</b>). 금속이 빨리 녹고 시험관이 따뜻해진다.<br>• <b>철</b>: 기체 거품이 <b>느리고 꾸준하게</b> 생긴다. 금속이 천천히 녹고 용액이 <b>연한 초록색</b>으로 바뀐다.<br>• <b>구리</b>: 눈에 보이는 반응이 <b>없다</b>(거품이 생기지 않고 금속도 그대로다).<br><br>9학년 화학 • 정답지 — 금속과 산의 반응<br>2쪽 중 1쪽</div><p>금속이 묽은 산과 반응하면 언제나 염과 수소가 생긴다. 염의 이름은 금속 이름 + 산에서 온 이름으로 정해진다(염산은 염화 ○○, 황산은 황산 ○○, 질산은 질산 ○○).</p><p>기호 반응식은 양쪽 원자 수를 계수로 맞춘다. 마그네슘+염산은 HCl 앞에 2, 알루미늄+염산은 2, 6, 2, 3을 붙인다. 상태 기호 (s)·(aq)·(g)도 채점된다.</p><p>반응성은 마그네슘 &gt; 철 &gt; 구리 순서다. 마그네슘은 거품이 세차고 시험관이 따뜻해지며, 철은 거품이 느리고 용액이 연한 초록색이 되고, 구리는 반응하지 않는다.</p></div></div><div class="pg"><img src="assets/pages/y9_genes/Grade_9_Chemistry_Answer_Key_Reactions_o_p2.jpg" alt="2쪽" loading="lazy"><div class="pg-txt"><h5>2쪽 · 구리·나트륨과 산, 수소 확인 실험 답안</h5><div class="pg-tr">[4점]<br>2. <b>구리</b>가 묽은 <b>황산</b>과 반응하지 않는 까닭 (2점 — 수소보다 아래에 있다는 것 1점, 수소를 밀어내지 못한다는 것 1점)<br>구리는 <b>수소</b>보다 반응성이 작다(<b>반응성 계열</b>에서 수소보다 아래에 있다). 그래서 묽은 산에서 <b>수소 이온</b>을 밀어낼 수 없다.<br>3. 학교 실험실에서 <b>칼륨</b>이나 <b>나트륨</b>을 묽은 산에 절대 넣으면 안 되는 까닭 (1점 — 참고: 이 문제는 C1~C3을 합쳐 6점이다. 반응성 계열을 언급하면 보너스·풀이 점수 2점)<br>칼륨과 나트륨은 반응성이 매우 큰 금속이다.<br>이것들을 산에 넣으면 <b>격렬한 발열(폭발성) 반응</b>이 일어나, 생긴 수소 기체에 불이 붙고 부식성 산이 튄다.<br>D부분: 생긴 기체 확인하기<br>1. <b>수소 기체</b>를 확인하는 실험 방법과 양성 결과 (2점 — 불붙은 나무 막대 1점, '퍽' 소리 1점)<br>기체가 든 시험관 입구에 <b>불붙은 나무 막대</b>를 댄다.<br>수소일 때 나타나는 양성 결과는 특유의 <b>'퍽'(squeaky pop) 소리</b>이다.<br>2. 이 기체 확인 반응의 <b>균형 맞춘 화학 반응식</b> (2점 — 화학식이 맞으면 1점, 계수를 맞추면 1점)<br>2H₂(g) + O₂(g) → 2H₂O(l) (H₂O(g)로 써도 정답으로 인정한다)<br>9학년 화학 • 정답지 — 금속과 산의 반응<br>2쪽 중 2쪽</div><p>구리는 반응성 계열에서 수소보다 아래에 있어서 묽은 산의 수소 이온을 밀어내지 못한다. 그래서 묽은 황산과 반응하지 않는다.</p><p>칼륨과 나트륨은 반응성이 매우 커서 산에 넣으면 폭발하듯 반응한다. 생긴 수소에 불이 붙고 부식성 산이 튀므로 학교 실험실에서는 절대 쓰지 않는다.</p><p>수소는 불붙은 나무 막대를 시험관 입구에 대어 확인한다. '퍽' 소리가 나면 수소이고, 이때의 반응식은 2H₂ + O₂ → 2H₂O이다.</p></div></div></div></div></div><div class="mat-card" data-src="uQJW6dDOUIc"><div class="mat-head"><div class="file-ico mat-open yt">▶</div><div class="mat-t"><div class="mat-title">KS3 Chemistry - The Reactivity Series &amp; Metal Reactions (5 minutes)</div></div><a class="mat-open yt" href="https://www.youtube.com/watch?v=uQJW6dDOUIc" target="_blank" rel="noopener">▶ 유튜브에서 보기</a></div><div class="mat-body"><div class="mat-one">금속의 반응성 순서(반응성 계열)와 금속의 반응을 짧게 정리한 자료다.</div><div class="mat-why"><p><b>반응성 계열(reactivity series)</b><br>금속은 종류마다 다른 물질과 반응하는 정도가 다르다.<br>반응을 잘하는 금속부터 잘 안 하는 금속까지 차례로 늘어놓은 목록을 <b>반응성 계열(reactivity series)</b>이라고 한다.<br>목록 위쪽에 있을수록 <b>반응성이 크다(more reactive)</b>.</p><p><b>금속과 산의 반응(metal + acid)</b><br>반응성이 있는 금속을 <b>산(acid)</b>에 넣으면 <b>염(salt)</b>과 <b>수소 기체(hydrogen gas)</b>가 생긴다.<br>단어식으로 쓰면 <b>metal + acid → salt + hydrogen</b>이다.<br>반응성이 큰 금속일수록 거품(수소)이 더 빠르고 세게 나온다.<br>반응성이 아주 작은 금속은 산에 넣어도 거의 반응하지 않는다.</p><p><b>반응의 세기로 순서 정하기</b><br>여러 금속을 같은 산에 넣고 거품이 나오는 빠르기를 비교하면 어느 금속의 반응성이 더 큰지 알 수 있다.<br>이렇게 관찰한 결과를 모아 반응성 계열의 순서를 정한다.</p></div><div class="mat-exam"><h4>✍️ 꼭 알아야 하는 것</h4><ul><li>반응성 계열(reactivity series)에서 위쪽 금속일수록 반응성이 크다는 것</li><li>금속 + 산 → 염 + 수소(metal + acid → salt + hydrogen)</li></ul></div></div></div></section><section class="unit-sec" id="rx_series"><h2 class="unit-h"><span class="unit-ko">반응성 서열</span><span class="unit-en">The reactivity series</span><span class="unit-tag ">화학</span></h2><div class="unit-empty">이 단원 자료는 선생님이 아직 안 올렸다.</div></section><section class="unit-sec" id="rx_disp"><h2 class="unit-h"><span class="unit-ko">치환 반응</span><span class="unit-en">Displacement reactions</span><span class="unit-tag ">화학</span></h2><div class="unit-empty">이 단원 자료는 선생님이 아직 안 올렸다.</div></section><section class="unit-sec" id="rx_etc"><h2 class="unit-h"><span class="unit-ko">그 밖의 자료</span><span class="unit-en">교재 · 시험 안내</span><span class="unit-tag ">공통</span></h2><div class="unit-empty">이 단원 자료는 선생님이 아직 안 올렸다.</div></section></div></div>
+
 <div class="tab-pane" id="tab-notes">
 <div class="chapter-block">
   <div class="chapter-head">
     <span class="ch-icon">🔥</span>
     <div class="ch-text">
-      <h2>5.1-5.2 Reactivity & displacement</h2>
+      <h2>5.1-5.2 Reactivity &amp; displacement</h2>
       <span class="ch-sub">반응성 서열과 치환</span>
     </div>
     
@@ -764,9 +839,9 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
   <div class="notes-list"><div class="note-card">
   <div class="note-head">
     <h3>The reactivity series (반응성 서열)</h3>
-    <a class="btn-yt" href="https://www.youtube.com/watch?v=MDQr5QFVGkk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.8 15.5V8.5l6.2 3.5-6.2 3.5z"/></svg>FreeScienceLessons</a>
+    <a class="btn-yt" href="https://www.youtube.com/watch?v=MDQr5QFVGkk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.8 15.5V8.5l6.2 3.5-6.2 3.5z"></path></svg>FreeScienceLessons</a>
   </div>
-  <div class="note-body"><p class='en'>Metals can be put in order of how reactive they are — the <b>reactivity series</b>.</p><p class='ko'>금속을 반응성 순서로 늘어놓은 것이 <b>반응성 서열</b>입니다.</p><p class='en'>A <b>more reactive</b> metal will <b>displace</b> a less reactive metal from its compound.</p><p class='ko'><b>더 반응성 큰</b> 금속이 화합물 속 덜 반응성인 금속을 <b>밀어냅니다(치환)</b>.</p></div>
+  <div class="note-body"><p class="en">Metals can be put in order of how reactive they are — the <b>reactivity series</b>.</p><p class="ko">금속을 반응성 순서로 늘어놓은 것이 <b>반응성 서열</b>입니다.</p><p class="en">A <b>more reactive</b> metal will <b>displace</b> a less reactive metal from its compound.</p><p class="ko"><b>더 반응성 큰</b> 금속이 화합물 속 덜 반응성인 금속을 <b>밀어냅니다(치환)</b>.</p></div>
   <img class="note-img" src="assets/diagrams/y9/y9_reactivity__reactivity-series.png" alt="" loading="lazy">
 </div></div>
 </div>
@@ -782,9 +857,9 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
   <div class="notes-list"><div class="note-card">
   <div class="note-head">
     <h3>Displacement (치환)</h3>
-    <a class="btn-yt" href="https://www.youtube.com/watch?v=2i5Lm7BMtpo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.8 15.5V8.5l6.2 3.5-6.2 3.5z"/></svg>Cognito</a>
+    <a class="btn-yt" href="https://www.youtube.com/watch?v=2i5Lm7BMtpo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.8 15.5V8.5l6.2 3.5-6.2 3.5z"></path></svg>Cognito</a>
   </div>
-  <div class="note-body"><p class='en'>In a <b>displacement reaction</b>, a more reactive element takes the place of a less reactive one.</p><p class='ko'><b>치환 반응</b>에서는 반응성이 큰 원소가 작은 원소의 자리를 차지합니다.</p><p class='en'>For example: iron + copper sulfate → iron sulfate + copper.</p><p class='ko'>예: 철 + 황산구리 → 황산철 + 구리.</p></div>
+  <div class="note-body"><p class="en">In a <b>displacement reaction</b>, a more reactive element takes the place of a less reactive one.</p><p class="ko"><b>치환 반응</b>에서는 반응성이 큰 원소가 작은 원소의 자리를 차지합니다.</p><p class="en">For example: iron + copper sulfate → iron sulfate + copper.</p><p class="ko">예: 철 + 황산구리 → 황산철 + 구리.</p></div>
   <img class="note-img" src="assets/diagrams/y9/y9_reactivity__displacement.png" alt="" loading="lazy">
 </div></div>
 </div>
@@ -800,9 +875,9 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
   <div class="notes-list"><div class="note-card">
   <div class="note-head">
     <h3>Making salts (염 만들기)</h3>
-    <a class="btn-yt" href="https://www.youtube.com/watch?v=9GH95172Js8" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.8 15.5V8.5l6.2 3.5-6.2 3.5z"/></svg>FreeScienceLessons</a>
+    <a class="btn-yt" href="https://www.youtube.com/watch?v=9GH95172Js8" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.8 15.5V8.5l6.2 3.5-6.2 3.5z"></path></svg>FreeScienceLessons</a>
   </div>
-  <div class="note-body"><p class='en'>A <b>salt</b> forms when an <b>acid</b> reacts with a <b>metal</b>, a <b>base/alkali</b>, or a <b>carbonate</b>.</p><p class='ko'><b>염</b>은 <b>산</b>이 <b>금속</b>, <b>염기/알칼리</b>, 또는 <b>탄산염</b>과 반응할 때 만들어집니다.</p><p class='en'>Acid + metal → salt + hydrogen. Acid + base → salt + water. <b>Neutralisation</b> makes a salt and water.</p><p class='ko'>산+금속→염+수소. 산+염기→염+물. <b>중화</b>는 염과 물을 만듭니다.</p></div>
+  <div class="note-body"><p class="en">A <b>salt</b> forms when an <b>acid</b> reacts with a <b>metal</b>, a <b>base/alkali</b>, or a <b>carbonate</b>.</p><p class="ko"><b>염</b>은 <b>산</b>이 <b>금속</b>, <b>염기/알칼리</b>, 또는 <b>탄산염</b>과 반응할 때 만들어집니다.</p><p class="en">Acid + metal → salt + hydrogen. Acid + base → salt + water. <b>Neutralisation</b> makes a salt and water.</p><p class="ko">산+금속→염+수소. 산+염기→염+물. <b>중화</b>는 염과 물을 만듭니다.</p></div>
   <img class="note-img" src="assets/diagrams/y9/y9_reactivity__making-salts.jpg" alt="" loading="lazy">
 </div></div>
 </div>
@@ -818,9 +893,9 @@ footer { text-align: center; padding: 24px 20px 32px; font-size: 11px; color: #2
   <div class="notes-list"><div class="note-card">
   <div class="note-head">
     <h3>Conservation of mass (질량 보존)</h3>
-    <a class="btn-yt" href="https://www.youtube.com/watch?v=K4pw_-U6Xpc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.8 15.5V8.5l6.2 3.5-6.2 3.5z"/></svg>FreeScienceLessons</a>
+    <a class="btn-yt" href="https://www.youtube.com/watch?v=K4pw_-U6Xpc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.8 15.5V8.5l6.2 3.5-6.2 3.5z"></path></svg>FreeScienceLessons</a>
   </div>
-  <div class="note-body"><p class='en'>In a reaction, atoms are only <b>rearranged</b> — none are made or lost. So the total <b>mass is conserved</b>.</p><p class='ko'>반응에서는 원자가 <b>재배열</b>될 뿐 새로 생기거나 사라지지 않습니다. 따라서 전체 <b>질량은 보존</b>됩니다.</p><p class='en'>A <b>balanced equation</b> has the same number of each atom on both sides.</p><p class='ko'><b>균형 잡힌 반응식</b>은 양쪽에 각 원자 수가 같습니다.</p></div>
+  <div class="note-body"><p class="en">In a reaction, atoms are only <b>rearranged</b> — none are made or lost. So the total <b>mass is conserved</b>.</p><p class="ko">반응에서는 원자가 <b>재배열</b>될 뿐 새로 생기거나 사라지지 않습니다. 따라서 전체 <b>질량은 보존</b>됩니다.</p><p class="en">A <b>balanced equation</b> has the same number of each atom on both sides.</p><p class="ko"><b>균형 잡힌 반응식</b>은 양쪽에 각 원자 수가 같습니다.</p></div>
   <img class="note-img" src="assets/diagrams/y9/y9_reactivity__conservation-of-mass.png" alt="" loading="lazy">
 </div></div>
 </div>
@@ -1428,5 +1503,11 @@ if ('serviceWorker' in navigator) {
 
 <script src="listen.js"></script>
 <script src="studylog.js"></script>
-</body>
-</html>
+
+</div>
+
+
+
+
+
+</body></html>
