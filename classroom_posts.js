@@ -4,7 +4,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-10",
   "type": "과제",
   "title": "Xmas quiz",
-  "ko": "Wayground(Quizizz)로 크리스마스 퀴즈 풀기",
+  "ko": "Wayground 크리스마스 퀴즈 풀기",
   "due": "2026-12-17",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -13,7 +13,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-10",
   "type": "과제",
   "title": "xmas wordsearch",
-  "ko": "크리스마스 낱말 찾기 과제",
+  "ko": "크리스마스 단어찾기 과제",
   "due": "2026-12-16",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -31,7 +31,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-09",
   "type": "과제",
   "title": "Metals and Acid worksheet",
-  "ko": "금속과 산 학습지 풀기",
+  "ko": "금속과 산 워크시트 풀기",
   "due": "2026-12-15",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -112,7 +112,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-07",
   "type": "과제",
   "title": "Plant minerals",
-  "ko": "Wayground(Quizizz)로 식물 무기질 퀴즈 풀기",
+  "ko": "Wayground 식물 무기질 퀴즈 풀기",
   "due": "2026-12-14",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy/a/OTAyNDU2MzY0MzIx/details"
  },
@@ -130,7 +130,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-07",
   "type": "과제",
   "title": "Minerals and Plant growth - worksheet",
-  "ko": "무기질과 식물 생장 학습지 풀기",
+  "ko": "무기질과 식물 성장 워크시트 풀기",
   "due": "2026-12-13",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy/a/OTAyNDQ0OTE2NTcx/details"
  },
@@ -139,7 +139,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-07",
   "type": "자료",
   "title": "Minerals and Plant Growth",
-  "ko": "무기질과 식물 생장 수업 자료",
+  "ko": "무기질과 식물 성장 수업 자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -157,7 +157,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-03",
   "type": "공지",
   "title": "拍照@Lily@furina@jingyi",
-  "ko": "학생 Yanxi Li가 올린 수업 사진",
+  "ko": "학생 Yanxi Li가 수업 사진 공유",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -211,7 +211,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-02",
   "type": "과제",
   "title": "Transport systems in plants - worksheet",
-  "ko": "식물의 수송 체계 학습지 풀기",
+  "ko": "식물의 수송 체계 워크시트 풀기",
   "due": "2026-12-08",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -265,7 +265,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-30",
   "type": "과제",
   "title": "Photosynthesis Review",
-  "ko": "Wayground(Quizizz)로 광합성 복습 퀴즈",
+  "ko": "Wayground 광합성 복습 퀴즈 풀기",
   "due": "2026-12-06",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -274,7 +274,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-30",
   "type": "과제",
   "title": "Limiting factors - Graph time - remember to upload your graph",
-  "ko": "광합성 제한 요인 그래프 그려 올리기",
+  "ko": "제한 요인 그래프 그려 업로드",
   "due": "2026-12-06",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -283,7 +283,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-30",
   "type": "과제",
   "title": "Photosynthesis recap - Poster time",
-  "ko": "광합성 복습 포스터 만들기",
+  "ko": "광합성 정리 포스터 만들기",
   "due": "2026-12-06",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -346,7 +346,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "과제",
   "title": "Leaf Structure and Function Photosynthesis",
-  "ko": "Wayground(Quizizz)로 잎 구조와 기능 퀴즈",
+  "ko": "Wayground 잎 구조와 기능 퀴즈 풀기",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -355,7 +355,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "과제",
   "title": "Adaptation of leaf - worksheet fill in gaps",
-  "ko": "잎의 적응 학습지 빈칸 채우기",
+  "ko": "잎의 적응 워크시트 빈칸 채우기",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -418,7 +418,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-25",
   "type": "과제",
   "title": "testing for starch worksheet",
-  "ko": "녹말 검출 실험 학습지 풀기",
+  "ko": "녹말 검출 워크시트 풀기",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -427,7 +427,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-25",
   "type": "자료",
   "title": "Photosynthesis - Testing for Starch",
-  "ko": "광합성 녹말 검출 실험 수업 자료",
+  "ko": "광합성 녹말 검출 수업 자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -513,4 +513,4 @@ window.CLASSROOM_POSTS = [
   "url": "https://classroom.google.com/c/ODcyMDg0NDQyODUz"
  }
 ];
-window.CLASSROOM_POSTS_AT = "2026-12-12 18:08";
+window.CLASSROOM_POSTS_AT = "2026-12-13 04:29";
