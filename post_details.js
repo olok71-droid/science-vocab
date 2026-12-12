@@ -6,12 +6,6 @@ window.POST_DETAILS = {
   "files": [],
   "at": "2026-10-06"
  },
- "드라마|Hi All, a reminder that the deadline to express interest in the FOBISIA Junior Drama Festival happening in March 2027 is": {
-  "en": "Hi All,\n\na reminder that the deadline to express interest in the FOBISIA Junior Drama Festival happening in March 2027 is this coming Monday.\n\nPlease speak to your parents this weekend if you're interested and get them to sign the Google Form in the letter below/ email I sent to them.\n\nThe trip will only run if we have enough people who are interested. So if you are interested and you think your friends might be, talk to them, too!",
-  "ko": "안녕하세요 여러분,\n\n2027년 3월에 열리는 FOBISIA 주니어 연극 페스티벌(FOBISIA Junior Drama Festival) 참가 희망 의사를 밝히는 마감일이 이번 주 월요일이라는 것을 다시 알려드립니다.\n\n관심이 있다면 이번 주말에 부모님과 이야기하고, 아래 안내문/제가 부모님께 보낸 이메일에 있는 구글 폼(Google Form)에 부모님이 서명하도록 해 주세요.\n\n이 여행은 관심 있는 사람이 충분히 모여야만 진행됩니다. 그러니 관심이 있고 친구들도 관심이 있을 것 같다면, 친구들에게도 이야기해 주세요!",
-  "files": [],
-  "at": "2026-11-20"
- },
  "컴퓨터 과학 (Ms Meha)|Google Spreadsheet Exercise 1": {
   "en": "Google Spreadsheet Exercise 1\nDear All,\n\nI am on Medical Leave .Watch the spreadsheet Video and complete the spreadsheet Exercise\n\nhttps://www.youtube.com/watch?v=Jl0Qk63z2ZY",
   "ko": "구글 스프레드시트(Google Spreadsheet) 연습 문제(Exercise) 1\n여러분께,\n\n저는 병가(Medical Leave) 중입니다. 스프레드시트(spreadsheet) 영상을 보고 스프레드시트 연습 문제(Exercise)를 완료하세요.\n\nhttps://www.youtube.com/watch?v=Jl0Qk63z2ZY",
@@ -744,6 +738,75 @@ window.POST_DETAILS = {
   "ko": "이번 주부터 앞으로 6주 동안 초등부(ES) 체육(PE) 활동으로 인해 점심시간에 다목적 강당(MPH)을 학생들이 사용할 수 없음을 알려 드립니다.",
   "files": [],
   "at": "2026-11-26"
+ },
+ "수학 (Mr Anan)|Maths Escape Room": {
+  "en": "LO: Recall and apply key objectives and skills learnt in Term 1 to successfully escape the room\n\nMaths Escape Room\n\nPlease click on the link below to join. Choose proceed without signing in. You do not need to key in the code if you've clicked the link below but just in case the code is VEN3UH.\n\nTo successfully escape all the rooms, you will need to be able to use index laws and to write small and large numbers using standard form. You will also need to solve equations, substitute into expressions and expand brackets successfully.\n\nYou are encouraged to use previous class notes and classwork to go through the tasks and to use your books for working out.\n\nIf you are done with the escape room, please practice the attached JMC competition question. Answers are also attached for you to check your progress.",
+  "ko": "학습 목표(LO): 1학기(Term 1)에 배운 핵심 목표와 기술을 떠올리고 적용해서 방을 탈출한다\n\n수학 방탈출(Maths Escape Room)\n\n아래 링크를 눌러 참여하세요. 로그인 없이 진행(proceed without signing in)을 고르세요. 아래 링크를 눌렀다면 코드를 입력하지 않아도 되지만, 혹시 몰라 알려 주면 코드는 VEN3UH입니다.\n\n모든 방을 탈출하려면 지수 법칙(index laws)을 쓸 수 있어야 하고, 아주 작은 수와 아주 큰 수를 표준형(standard form)으로 쓸 수 있어야 합니다. 또 방정식 풀기(solve equations), 식에 값 대입하기(substitute into expressions), 괄호 전개하기(expand brackets)도 잘 해내야 합니다.\n\n문제를 풀 때 이전 수업 노트와 수업 과제(classwork)를 활용하고, 풀이 과정(working out)은 공책에 쓰기를 권합니다.\n\n방탈출을 다 끝냈으면 첨부된 JMC 경시대회(competition) 문제를 연습하세요. 자기 진도를 확인할 수 있도록 답안도 첨부되어 있습니다.",
+  "files": [
+   {
+    "name": "Year 9 Term 1 Intervention Escape Room",
+    "kind": "web",
+    "url": "https://student.amplify.com/join/VEN3UH",
+    "local": null
+   },
+   {
+    "name": "jmc-2016-s.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV/view?usp=classroom_web",
+    "local": "post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p4.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "name": "jmc-2016-q.pdf",
+    "kind": "drive",
+    "url": "https://drive.google.com/file/d/1-Cpsiv7HJ0ctVD24m-NJy2_GEADJ4r7e/view?usp=classroom_web",
+    "local": "post_files/1-Cpsiv7HJ0ctVD24m-NJy2_GEADJ4r7e.pdf",
+    "pages": [
+     {
+      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p1.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p2.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p3.jpg",
+      "tr": "",
+      "note": ""
+     },
+     {
+      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p4.jpg",
+      "tr": "",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "at": "2026-11-27"
  },
  "튜터 (Mr Cassels)|The LYM is running a project with Mitchell Care Home for the Elderly.": {
   "en": "The LYM is running a project with Mitchell Care Home for the Elderly. As part of this, we have organised a food drive to get items that the home requested. Our team has placed a cardboard box with a list of items to fill it with inside each of the tutor classrooms.\n\nWe kindly request that tutors help their tutees decide what they will each be contributing to the class donation. We request that the boxes be filled by 4th December 2026 (next Friday). This ensures that we are able to collect the items and have them ready for our visit to the home on Saturday 5th December.",
@@ -1816,75 +1879,6 @@ window.POST_DETAILS = {
      },
      {
       "src": "assets/pages/post_files/1pRFpB_E_7doGSHMVM9S3f45mLwTrKXsk_p2.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
-  "at": "2026-12-08"
- },
- "수학 (Mr Anan)|LO: Recall and apply key objectives and skills learnt in Term 1 to successfully escape the room": {
-  "en": "LO: Recall and apply key objectives and skills learnt in Term 1 to successfully escape the room\n\nMaths Escape Room\n\nPlease click on the link below to join. Choose proceed without signing in. You do not need to key in the code if you've clicked the link below but just in case the code is VEN3UH.\n\nTo successfully escape all the rooms, you will need to be able to use index laws and to write small and large numbers using standard form. You will also need to solve equations, substitute into expressions and expand brackets successfully. \n\nYou are encouraged to use previous class notes and classwork to go through the tasks and to use your books for working out. \n\nIf you are done with the escape room, please practice the attached JMC competition question. Answers are also attached for you to check your progress.",
-  "ko": "학습 목표(LO): 1학기(Term 1)에 배운 핵심 목표와 기술을 떠올리고 적용해서 방을 성공적으로 탈출하기\n\n수학 방탈출(Maths Escape Room)\n\n아래 링크를 눌러 참여하세요. '로그인하지 않고 계속하기(proceed without signing in)'를 고르세요. 아래 링크를 눌렀다면 코드를 입력하지 않아도 되지만, 혹시 몰라 알려 주면 코드는 VEN3UH입니다.\n\n모든 방을 성공적으로 탈출하려면 지수 법칙(index laws)을 쓸 줄 알아야 하고, 아주 작은 수와 아주 큰 수를 과학적 표기법(standard form)으로 쓸 줄 알아야 합니다. 또 방정식을 풀고(solve equations), 식에 값을 대입하고(substitute into expressions), 괄호를 전개하는 것(expand brackets)도 잘 해야 합니다.\n\n지난 수업 노트와 수업 과제(classwork)를 보면서 과제를 풀고, 풀이(working out)는 공책에 하기를 권합니다.\n\n방탈출을 다 끝냈다면 첨부된 JMC 경시대회(JMC competition) 문제를 연습하세요. 진도를 확인할 수 있도록 정답도 첨부되어 있습니다.",
-  "files": [
-   {
-    "name": "Join",
-    "kind": "web",
-    "url": "https://student.amplify.com/join/VEN3UH",
-    "local": null
-   },
-   {
-    "name": "jmc-2016-s.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV/view?usp=classroom_web",
-    "local": "post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p2.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p3.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1TbigcdFm8KAAZpSq22HAdVfM8hEBVeJV_p4.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   },
-   {
-    "name": "jmc-2016-q.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1-Cpsiv7HJ0ctVD24m-NJy2_GEADJ4r7e/view?usp=classroom_web",
-    "local": "post_files/1-Cpsiv7HJ0ctVD24m-NJy2_GEADJ4r7e.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p2.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p3.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1_Cpsiv7HJ0ctVD24m_NJy2_GEADJ4r7e_p4.jpg",
       "tr": "",
       "note": ""
      }

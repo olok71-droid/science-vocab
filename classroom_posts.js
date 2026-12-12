@@ -4,7 +4,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-10",
   "type": "과제",
   "title": "Xmas quiz",
-  "ko": "Wayground(Quizizz) 크리스마스 퀴즈",
+  "ko": "Wayground(Quizizz)로 크리스마스 퀴즈 풀기",
   "due": "2026-12-17",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -22,7 +22,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-10",
   "type": "공지",
   "title": "End-of-Term Maths and Strategy Games Day 🎮",
-  "ko": "학기 마지막 수학시간, 게임 세 종류 이상 하기",
+  "ko": "학기 마지막 수업, 수학 퍼즐·전략게임 활동",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0NDI0OTkxNTg3"
  },
@@ -58,7 +58,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-09",
   "type": "자료",
   "title": "Answers for today's work",
-  "ko": "오늘 대체수업 답안 파일 공유",
+  "ko": "대체수업 과제 답안지 공유",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0NDI0OTkxNTg3"
  },
@@ -112,7 +112,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-07",
   "type": "과제",
   "title": "Plant minerals",
-  "ko": "Wayground(Quizizz) 식물 무기질 퀴즈",
+  "ko": "Wayground(Quizizz)로 식물 무기질 퀴즈 풀기",
   "due": "2026-12-14",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy/a/OTAyNDU2MzY0MzIx/details"
  },
@@ -121,7 +121,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-07",
   "type": "과제",
   "title": "Plant mineral crossword",
-  "ko": "식물 무기질 십자말풀이",
+  "ko": "식물 무기질 십자말풀이 과제",
   "due": "2026-12-13",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy/a/OTAyNDQ1NzE0OTkx/details"
  },
@@ -130,7 +130,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-07",
   "type": "과제",
   "title": "Minerals and Plant growth - worksheet",
-  "ko": "무기질과 식물 성장 학습지 풀기",
+  "ko": "무기질과 식물 생장 학습지 풀기",
   "due": "2026-12-13",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy/a/OTAyNDQ0OTE2NTcx/details"
  },
@@ -139,7 +139,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-07",
   "type": "자료",
   "title": "Minerals and Plant Growth",
-  "ko": "무기질과 식물 성장 수업 자료",
+  "ko": "무기질과 식물 생장 수업 자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -157,7 +157,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-03",
   "type": "공지",
   "title": "拍照@Lily@furina@jingyi",
-  "ko": "학생(Yanxi Li)이 수업 사진 공유",
+  "ko": "학생 Yanxi Li가 올린 수업 사진",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -193,7 +193,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-03",
   "type": "자료",
   "title": "Answers for the Junior Kangaroo competition questions. Please self mark",
-  "ko": "주니어 캥거루 답안, 스스로 채점하기",
+  "ko": "주니어 캥거루 문제 답안, 스스로 채점",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0NDI0OTkxNTg3"
  },
@@ -247,7 +247,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-01",
   "type": "과제",
   "title": "LYM Food and Supplies Collection",
-  "ko": "요양원 기부용 식품·물품 모으기",
+  "ko": "LYM 요양원 기부용 음식·물품 모으기",
   "due": "2026-12-04",
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  },
@@ -256,7 +256,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-01",
   "type": "과제",
   "title": "Bring your Reading Books!",
-  "ko": "준비물: 독서용 책 가져오기",
+  "ko": "독서책 가져오기",
   "due": "2026-12-02",
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  },
@@ -265,7 +265,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-30",
   "type": "과제",
   "title": "Photosynthesis Review",
-  "ko": "Wayground(Quizizz) 광합성 복습 퀴즈",
+  "ko": "Wayground(Quizizz)로 광합성 복습 퀴즈",
   "due": "2026-12-06",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -274,7 +274,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-30",
   "type": "과제",
   "title": "Limiting factors - Graph time - remember to upload your graph",
-  "ko": "제한 요인 그래프 그려 올리기",
+  "ko": "광합성 제한 요인 그래프 그려 올리기",
   "due": "2026-12-06",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -283,7 +283,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-30",
   "type": "과제",
   "title": "Photosynthesis recap - Poster time",
-  "ko": "광합성 정리 포스터 만들기",
+  "ko": "광합성 복습 포스터 만들기",
   "due": "2026-12-06",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -327,8 +327,8 @@ window.CLASSROOM_POSTS = [
   "subject": "수학 (Mr Anan)",
   "date": "2026-11-27",
   "type": "공지",
-  "title": "LO: Recall and apply key objectives and skills learnt in Term 1 to successfully escape the room",
-  "ko": "수학 방탈출 참여, 끝나면 JMC 문제 연습",
+  "title": "Maths Escape Room",
+  "ko": "수학 방탈출 활동, 지난 노트·공책 준비",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0NDI0OTkxNTg3"
  },
@@ -337,7 +337,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-27",
   "type": "공지",
   "title": "The LYM is running a project with Mitchell Care Home for the Elderly.",
-  "ko": "요양원 기부 물품을 반 상자에 채우기",
+  "ko": "요양원 기부 음식 상자를 반별로 채우기",
   "due": "",
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  },
@@ -346,7 +346,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "과제",
   "title": "Leaf Structure and Function Photosynthesis",
-  "ko": "Wayground(Quizizz) 잎 구조와 기능 퀴즈",
+  "ko": "Wayground(Quizizz)로 잎 구조와 기능 퀴즈",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -355,7 +355,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "과제",
   "title": "Adaptation of leaf - worksheet fill in gaps",
-  "ko": "잎의 적응 빈칸 채우기 학습지",
+  "ko": "잎의 적응 학습지 빈칸 채우기",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -364,7 +364,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "자료",
   "title": "1.2 More about Photosynthesis - the leaf structure",
-  "ko": "광합성 심화: 잎 구조 수업 자료",
+  "ko": "광합성과 잎 구조 수업 자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -382,7 +382,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "자료",
   "title": "Answers for the Junior Kangaroo competition questions. Please self mark",
-  "ko": "주니어 캥거루 답안, 스스로 채점하기",
+  "ko": "주니어 캥거루 문제 답안, 스스로 채점",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0NDI0OTkxNTg3"
  },
@@ -409,7 +409,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "공지",
   "title": "Please be informed that, starting this week and for the next six weeks, the MPH will be unavailable for student use duri",
-  "ko": "6주간 점심시간 MPH 사용 불가",
+  "ko": "6주간 점심시간 MPH 학생 사용 불가",
   "due": "",
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  },
@@ -427,7 +427,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-25",
   "type": "자료",
   "title": "Photosynthesis - Testing for Starch",
-  "ko": "광합성 녹말 검출 수업 자료",
+  "ko": "광합성 녹말 검출 실험 수업 자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -436,7 +436,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-25",
   "type": "자료",
   "title": "Answers for the Junior Kangaroo competition questions. Please self mark",
-  "ko": "주니어 캥거루 답안, 스스로 채점하기",
+  "ko": "주니어 캥거루 문제 답안, 스스로 채점",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0NDI0OTkxNTg3"
  },
@@ -445,7 +445,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-25",
   "type": "공지",
   "title": "What are you thinking of choosing for your IGCSE?",
-  "ko": "IGCSE 과목 희망 설문 작성",
+  "ko": "튜터 시간에 IGCSE 선택과목 희망 설문 작성",
   "due": "",
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  },
@@ -481,7 +481,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-24",
   "type": "과제",
   "title": "Bring your Reading Books!",
-  "ko": "준비물: 독서용 책 가져오기",
+  "ko": "독서책 가져오기",
   "due": "2026-11-25",
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  },
@@ -511,15 +511,6 @@ window.CLASSROOM_POSTS = [
   "ko": "성 베닐드에 관한 대체 과제",
   "due": "",
   "url": "https://classroom.google.com/c/ODcyMDg0NDQyODUz"
- },
- {
-  "subject": "드라마",
-  "date": "2026-11-20",
-  "type": "공지",
-  "title": "Hi All, a reminder that the deadline to express interest in the FOBISIA Junior Drama Festival happening in March 2027 is",
-  "ko": "FOBISIA 연극축제 참가 희망 시 부모님 구글폼 서명",
-  "due": "",
-  "url": "https://classroom.google.com/c/ODU2MDcxNDkxMzQ3"
  }
 ];
-window.CLASSROOM_POSTS_AT = "2026-12-11 18:11";
+window.CLASSROOM_POSTS_AT = "2026-12-12 18:08";
