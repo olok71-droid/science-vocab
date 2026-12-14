@@ -298,12 +298,6 @@ window.POST_DETAILS = {
   ],
   "at": "2026-11-23"
  },
- "라살 교육|Cover Task w/c Nov 23 - Saint Benilde": {
-  "en": "Cover Task w/c Nov 23 - Saint Benilde",
-  "ko": "11월 23일 시작 주 대체 과제(Cover Task) - 성 베닐드(Saint Benilde)",
-  "files": [],
-  "at": "2026-11-23"
- },
  "영어 (Mr Glanz)|Suggested reading list": {
   "en": "Suggested reading list\nHi, all. This is a reading list I made some time ago, and thought you might find it helpful.",
   "ko": "추천 도서 목록(suggested reading list)\n안녕하세요, 여러분. 이것은 제가 얼마 전에 만든 도서 목록(reading list)인데, 여러분에게 도움이 될 것 같아서 올립니다.",

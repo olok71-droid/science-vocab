@@ -31,9 +31,9 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-09",
   "type": "과제",
   "title": "Metals and Acid worksheet",
-  "ko": "금속과 산 학습지 풀기",
+  "ko": "금속과 산 활동지 풀어 제출",
   "due": "2026-12-15",
-  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
+  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy/a/ODgzODU1NjE4MDk1/details"
  },
  {
   "subject": "과학 (Mr Phillips)",
@@ -123,16 +123,16 @@ window.CLASSROOM_POSTS = [
   "title": "Plant mineral crossword",
   "ko": "식물 무기질 십자말풀이 과제",
   "due": "2026-12-13",
-  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy/a/OTAyNDQ1NzE0OTkx/details"
+  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
  {
   "subject": "과학 (Mr Phillips)",
   "date": "2026-12-07",
   "type": "과제",
   "title": "Minerals and Plant growth - worksheet",
-  "ko": "무기질과 식물 성장 학습지 풀기",
+  "ko": "무기질과 식물 성장 활동지 풀어 제출",
   "due": "2026-12-13",
-  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy/a/OTAyNDQ0OTE2NTcx/details"
+  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
  {
   "subject": "과학 (Mr Phillips)",
@@ -157,7 +157,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-03",
   "type": "공지",
   "title": "拍照@Lily@furina@jingyi",
-  "ko": "학생 Yanxi Li가 수업 사진 3장 올림",
+  "ko": "학생 Yanxi Li가 수업 사진 세 장을 올림",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -211,7 +211,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-02",
   "type": "과제",
   "title": "Transport systems in plants - worksheet",
-  "ko": "식물 수송계 학습지 풀기",
+  "ko": "식물의 운반 체계 활동지 풀어 제출",
   "due": "2026-12-08",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -274,7 +274,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-30",
   "type": "과제",
   "title": "Limiting factors - Graph time - remember to upload your graph",
-  "ko": "제한 요인 그래프 그려 업로드하기",
+  "ko": "광합성 제한 요인 그래프 그려 올리기",
   "due": "2026-12-06",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -346,7 +346,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "과제",
   "title": "Leaf Structure and Function Photosynthesis",
-  "ko": "Wayground(Quizizz)로 잎 구조와 기능 퀴즈",
+  "ko": "Wayground(Quizizz)로 잎 구조·기능 퀴즈",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -355,7 +355,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "과제",
   "title": "Adaptation of leaf - worksheet fill in gaps",
-  "ko": "잎의 적응 빈칸 채우기 학습지",
+  "ko": "잎의 적응 빈칸 채우기 활동지",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -364,7 +364,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-26",
   "type": "자료",
   "title": "1.2 More about Photosynthesis - the leaf structure",
-  "ko": "광합성 심화 잎 구조 수업 자료",
+  "ko": "광합성과 잎 구조 수업 자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -418,7 +418,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-11-25",
   "type": "과제",
   "title": "testing for starch worksheet",
-  "ko": "녹말 검출 실험 학습지 풀기",
+  "ko": "녹말 검출 실험 활동지 풀기",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  },
@@ -502,15 +502,6 @@ window.CLASSROOM_POSTS = [
   "ko": "크리스마스 파티 음료 준비",
   "due": "2026-12-10",
   "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
- },
- {
-  "subject": "라살 교육",
-  "date": "2026-11-22",
-  "type": "과제",
-  "title": "Cover Task w/c Nov 23 - Saint Benilde",
-  "ko": "성 베닐드에 관한 대체 과제",
-  "due": "",
-  "url": "https://classroom.google.com/c/ODcyMDg0NDQyODUz"
  }
 ];
-window.CLASSROOM_POSTS_AT = "2026-12-13 18:08";
+window.CLASSROOM_POSTS_AT = "2026-12-14 18:08";
