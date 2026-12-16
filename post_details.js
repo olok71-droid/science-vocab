@@ -6,45 +6,6 @@ window.POST_DETAILS = {
   "files": [],
   "at": "2026-10-06"
  },
- "영어 (Mr Glanz)|Suggested reading list": {
-  "en": "Suggested reading list\nHi, all. This is a reading list I made some time ago, and thought you might find it helpful.",
-  "ko": "추천 도서 목록(suggested reading list)\n안녕하세요, 여러분. 이것은 제가 얼마 전에 만든 도서 목록(reading list)인데, 여러분에게 도움이 될 것 같아서 올립니다.",
-  "files": [
-   {
-    "name": "Suggested reading list.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1poCXB5CUCPK2CoEnYXpUJy6WQ06nHivO/view?usp=classroom_web",
-    "local": "post_files/1poCXB5CUCPK2CoEnYXpUJy6WQ06nHivO.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/post_files/1poCXB5CUCPK2CoEnYXpUJy6WQ06nHivO_p1.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
-  "at": "2026-11-24"
- },
- "영어 (Mr Glanz)|Exemplar speech": {
-  "en": "Exemplar speech",
-  "ko": "모범 연설문(exemplar speech)",
-  "files": [],
-  "at": "2026-11-24"
- },
- "중국어 (Ying Ying老师)|Unit 1 Lesson 5 学汉语 Quizlet": {
-  "en": "Unit 1 Lesson 5 学汉语 Quizlet",
-  "ko": "1단원(Unit 1) 5과(Lesson 5) 学汉语(중국어 배우기) Quizlet",
-  "files": [
-   {
-    "name": "Y9 U1 Lesson 5 学汉语 Flashcards | Quizlet",
-    "kind": "web",
-    "url": "https://quizlet.com/my/1239127391/y9-u1-lesson-5-%E5%AD%A6%E6%B1%89%E8%AF%AD-flash-cards/?i=5znqnt&x=1qqW",
-    "local": null
-   }
-  ],
-  "at": "2026-11-24"
- },
  "과학 (Mr Phillips)|testing for starch worksheet": {
   "en": "testing for starch worksheet",
   "ko": "녹말 검출(testing for starch) 학습지(worksheet)",
