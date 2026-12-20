@@ -94,7 +94,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-08",
   "type": "공지",
   "title": "Jingle Bells extension work",
-  "ko": "징글벨 심화 악보(클라리넷 PDF·악보 사이트)",
+  "ko": "징글벨 심화 연습 악보 PDF와 사이트 공유",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0NDIwMjU1MzU1"
  },
@@ -229,7 +229,7 @@ window.CLASSROOM_POSTS = [
   "date": "2026-12-01",
   "type": "자료",
   "title": "Jingle Bells",
-  "ko": "징글벨 수업 자료",
+  "ko": "징글벨 자료 게시",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0NDIwMjU1MzU1"
  },
@@ -324,4 +324,4 @@ window.CLASSROOM_POSTS = [
   "url": "https://classroom.google.com/c/ODcyMDg0NDQyODUz"
  }
 ];
-window.CLASSROOM_POSTS_AT = "2026-12-20 04:29";
+window.CLASSROOM_POSTS_AT = "2026-12-20 18:08";
