@@ -1,11 +1,5 @@
 /* 클래스룸 글 원문·번역·첨부 — ~/classroom-sync/post_details.py 가 만든다. 손으로 고치지 마라. */
 window.POST_DETAILS = {
- "튜터 (Mr Cassels)|Bring your Reading Books!": {
-  "en": "Bring your Reading Books!\nEVERYONE remembered their reading books last week. Well done guys :)\n\nRemember, you should have a reading book with you at all times. On a Wednesday particularly, tutor time will often be put aside for silent reading. Make sure you have a book that is in English. Translated books are also okay for you to bring.",
-  "ko": "읽기 책(reading book)을 가져오세요!\n지난주에는 모두가 읽기 책을 잊지 않고 가져왔어요. 잘했어요, 여러분 :)\n\n기억하세요, 읽기 책은 항상 가지고 다녀야 합니다. 특히 수요일에는 튜터 시간(tutor time)을 조용히 책 읽기(silent reading)에 쓰는 경우가 많습니다. 영어로 된 책을 꼭 준비하세요. 번역본(translated books)을 가져와도 괜찮습니다.",
-  "files": [],
-  "at": "2026-10-06"
- },
  "수학 (Mr Anan)|Answers for the Junior Kangaroo competition questions. Please self mark": {
   "en": "Answers for the Junior Kangaroo competition questions. Please self mark",
   "ko": "주니어 캥거루 대회(Junior Kangaroo competition) 문제의 답입니다. 스스로 채점(self mark)하세요",
@@ -41,116 +35,6 @@ window.POST_DETAILS = {
   "ko": "주니어 캥거루 대회 문제(Junior Kangaroo Competition Question)\n학생 여러분,\n\n학습 목표(LO): 주니어 캥거루 대회 문제(Junior Kangaroo Competition Questions)의 최소 절반은 풀 수 있어야 합니다. 이 대회는 JMC(여러분이 지난번에 푼 대회 문제)보다 조금 더 어렵습니다\n\n오늘 수업 시간에 주니어 캥거루 대회 문제(Junior Kangaroo Competition Questions)를 연습할 것입니다.\n\n짝과 함께 풀어도 됩니다. 같은 책상 짝과 의논해도 됩니다. 스스로 채점(self mark)할 수 있도록 답을 곧 공유하겠습니다.\n\n수학 연습장(Maths exercise book)에 풀어 오세요",
   "files": [],
   "at": "2026-11-25"
- },
- "음악 (Mr Everett)|Jingle Bells": {
-  "en": "Jingle Bells",
-  "ko": "징글벨(Jingle Bells)",
-  "files": [
-   {
-    "name": "jingle-bells-flute.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1qsjY82OzFQuaM2tiHzkqX_CmIdumRjgJ/view?usp=classroom_web",
-    "local": "pdfs/music/jingle-bells-flute.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/music/jingle_bells_flute_p1.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   },
-   {
-    "name": "jingle-bells-viola.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/11tmEhB-B_dVJ8oaNw0k0LUq2kxOIUH_L/view?usp=classroom_web",
-    "local": "pdfs/music/jingle-bells-viola.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/music/jingle_bells_viola_p1.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   },
-   {
-    "name": "jingle-bells-cello.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/17Gg7gHZ1bELW5ptCD05UPjAOn5C1P6hn/view?usp=classroom_web",
-    "local": "pdfs/music/jingle-bells-cello.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/music/jingle_bells_cello_p1.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   },
-   {
-    "name": "jingle-bells-clarinet.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1CO9pU9BimYVk6l5zvJfLYEnrraRRfV4X/view?usp=classroom_web",
-    "local": "pdfs/music/jingle-bells-clarinet.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/music/jingle_bells_clarinet_p1.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   },
-   {
-    "name": "jingle-bells-trumpet.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1GJ84AcmiSRd_Uh0t-pT5VUS7ZvGhTrdL/view?usp=classroom_web",
-    "local": "pdfs/music/jingle-bells-trumpet.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/music/jingle_bells_trumpet_p1.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   },
-   {
-    "name": "jingle-bells-violin.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1MZ_8QkwvMd91-EagEInvoqBJyGtbY9-u/view?usp=classroom_web",
-    "local": "pdfs/music/jingle-bells-violin.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/music/jingle_bells_violin_p1.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   },
-   {
-    "name": "jingle-bells-alto-saxophone.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1q-7Ur0qWbBhQtZvTZgihEoNHvP8V086n/view?usp=classroom_web",
-    "local": "pdfs/music/jingle-bells-alto-saxophone.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/music/jingle_bells_alto_saxophone_p1.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
-  "at": "2026-12-01"
- },
- "음악 (Mr Everett)|Common Assessment 1 Reflection": {
-  "en": "Common Assessment 1 Reflection",
-  "ko": "공통 평가 1 성찰(Common Assessment 1 Reflection)",
-  "files": [],
-  "at": "2026-12-01"
- },
- "튜터 (Mr Cassels)|LYM Food and Supplies Collection": {
-  "en": "LYM Food and Supplies Collection\nHello everyone,\n\nIt would be great if we could fill a box for the donation which was mentioned in our assembly today. I know we don't have much time left, but please have a look at home or see if you can grab any bits from the supermarket before Friday.\n\nSuggested donations include:\nRice\nPasta\nBehoon\nSohoon\nMee suah\nCooking oil\nOats\nSugar\nCoffee\nMilo\nTea Bags\nToilet paper\nTooth paste\nBody wash\nShampoo\nLotion\nIf you know that you can bring something, then please add a comment to this assignment so that everyone else knows, and can try to bring something else.\n\nLet''s try and fill the box!",
-  "ko": "LYM 음식 및 생필품 모으기(LYM Food and Supplies Collection)\n안녕하세요 여러분,\n\n오늘 조회(assembly)에서 말씀드린 기부(donation)를 위해 상자 하나를 채울 수 있으면 좋겠습니다. 시간이 얼마 남지 않은 것은 알지만, 금요일 전까지 집에서 한번 찾아보거나 슈퍼마켓에서 조금이라도 살 수 있는지 봐 주세요.\n\n추천 기부 물품:\n쌀(Rice)\n파스타(Pasta)\n쌀국수(Behoon)\n당면(Sohoon)\n미수아 국수(Mee suah)\n식용유(Cooking oil)\n귀리(Oats)\n설탕(Sugar)\n커피(Coffee)\n마일로(Milo)\n티백(Tea Bags)\n화장지(Toilet paper)\n치약(Tooth paste)\n바디워시(Body wash)\n샴푸(Shampoo)\n로션(Lotion)\n무언가를 가져올 수 있다면, 이 과제(assignment)에 댓글을 달아 다른 사람들이 알고 다른 물품을 가져올 수 있도록 해 주세요.\n\n함께 상자를 채워 봅시다!",
-  "files": [],
-  "at": "2026-12-01"
  },
  "과학 (Mr Phillips)|Transport systems in plants - worksheet": {
   "en": "Transport systems in plants - worksheet",

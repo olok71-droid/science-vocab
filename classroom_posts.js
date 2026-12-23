@@ -223,42 +223,6 @@ window.CLASSROOM_POSTS = [
   "ko": "식물의 물 흡수 수업 자료",
   "due": "",
   "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
- },
- {
-  "subject": "음악 (Mr Everett)",
-  "date": "2026-12-01",
-  "type": "자료",
-  "title": "Jingle Bells",
-  "ko": "징글벨 자료 게시",
-  "due": "",
-  "url": "https://classroom.google.com/c/ODc0NDIwMjU1MzU1"
- },
- {
-  "subject": "음악 (Mr Everett)",
-  "date": "2026-12-01",
-  "type": "과제",
-  "title": "Common Assessment 1 Reflection",
-  "ko": "1차 공통평가 돌아보기 과제",
-  "due": "",
-  "url": "https://classroom.google.com/c/ODc0NDIwMjU1MzU1"
- },
- {
-  "subject": "튜터 (Mr Cassels)",
-  "date": "2026-12-01",
-  "type": "과제",
-  "title": "LYM Food and Supplies Collection",
-  "ko": "LYM 요양원 기부용 음식·물품 모으기",
-  "due": "2026-12-04",
-  "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
- },
- {
-  "subject": "튜터 (Mr Cassels)",
-  "date": "2026-12-01",
-  "type": "과제",
-  "title": "Bring your Reading Books!",
-  "ko": "독서책 가져오기",
-  "due": "2026-12-02",
-  "url": "https://classroom.google.com/c/ODcyMDkwNzQ1ODA5"
  }
 ];
-window.CLASSROOM_POSTS_AT = "2026-12-22 18:07";
+window.CLASSROOM_POSTS_AT = "2026-12-23 18:08";
