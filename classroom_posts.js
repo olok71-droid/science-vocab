@@ -205,24 +205,6 @@ window.CLASSROOM_POSTS = [
   "ko": "주니어 캥거루 대회 문제 풀기 과제",
   "due": "2026-12-04",
   "url": "https://classroom.google.com/c/ODc0NDI0OTkxNTg3"
- },
- {
-  "subject": "과학 (Mr Phillips)",
-  "date": "2026-12-02",
-  "type": "과제",
-  "title": "Transport systems in plants - worksheet",
-  "ko": "식물의 수송 체계 학습지 풀기",
-  "due": "2026-12-08",
-  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
- },
- {
-  "subject": "과학 (Mr Phillips)",
-  "date": "2026-12-02",
-  "type": "자료",
-  "title": "Water uptake",
-  "ko": "식물의 물 흡수 수업 자료",
-  "due": "",
-  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
  }
 ];
-window.CLASSROOM_POSTS_AT = "2026-12-23 18:08";
+window.CLASSROOM_POSTS_AT = "2026-12-24 18:08";
