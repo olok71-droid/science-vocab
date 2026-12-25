@@ -151,60 +151,6 @@ window.CLASSROOM_POSTS = [
   "ko": "스프레드시트 수식 발표 과제",
   "due": "2026-12-07",
   "url": "https://classroom.google.com/c/ODY5MTMyODc2ODQ4"
- },
- {
-  "subject": "과학 (Mr Phillips)",
-  "date": "2026-12-03",
-  "type": "공지",
-  "title": "拍照@Lily@furina@jingyi",
-  "ko": "학생이 친구들을 태그해 사진 올린 글",
-  "due": "",
-  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
- },
- {
-  "subject": "영어 (Mr Glanz)",
-  "date": "2026-12-03",
-  "type": "과제",
-  "title": "Sources for speech task",
-  "ko": "연설 과제용 참고자료",
-  "due": "",
-  "url": "https://classroom.google.com/c/ODc1MjM4NDI2MTMy"
- },
- {
-  "subject": "영어 (Mr Glanz)",
-  "date": "2026-12-03",
-  "type": "과제",
-  "title": "Second exemplar speech",
-  "ko": "두 번째 모범 연설문",
-  "due": "",
-  "url": "https://classroom.google.com/c/ODc1MjM4NDI2MTMy"
- },
- {
-  "subject": "영어 (Mr Glanz)",
-  "date": "2026-12-03",
-  "type": "자료",
-  "title": "Slide deck for the Make your Voice Heard unit",
-  "ko": "Make your Voice Heard 단원 슬라이드",
-  "due": "",
-  "url": "https://classroom.google.com/c/ODc1MjM4NDI2MTMy"
- },
- {
-  "subject": "수학 (Mr Anan)",
-  "date": "2026-12-03",
-  "type": "자료",
-  "title": "Answers for the Junior Kangaroo competition questions. Please self mark",
-  "ko": "주니어 캥거루 문제 답안, 스스로 채점",
-  "due": "",
-  "url": "https://classroom.google.com/c/ODc0NDI0OTkxNTg3"
- },
- {
-  "subject": "수학 (Mr Anan)",
-  "date": "2026-12-03",
-  "type": "과제",
-  "title": "Junior Kangaroo Competition Question",
-  "ko": "주니어 캥거루 대회 문제 풀기 과제",
-  "due": "2026-12-04",
-  "url": "https://classroom.google.com/c/ODc0NDI0OTkxNTg3"
  }
 ];
-window.CLASSROOM_POSTS_AT = "2026-12-24 18:08";
+window.CLASSROOM_POSTS_AT = "2026-12-25 18:08";
