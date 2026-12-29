@@ -106,51 +106,6 @@ window.CLASSROOM_POSTS = [
   "ko": "대체교사 수업, 학교 안내문 쓰기(노트·폴더 준비)",
   "due": "",
   "url": "https://classroom.google.com/c/ODU1ODg0ODQ3MTgy"
- },
- {
-  "subject": "과학 (Mr Phillips)",
-  "date": "2026-12-07",
-  "type": "과제",
-  "title": "Plant minerals",
-  "ko": "Wayground(퀴즈즈)로 식물 무기질 퀴즈 풀기",
-  "due": "2026-12-14",
-  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
- },
- {
-  "subject": "과학 (Mr Phillips)",
-  "date": "2026-12-07",
-  "type": "과제",
-  "title": "Plant mineral crossword",
-  "ko": "식물 무기질 십자말풀이 과제",
-  "due": "2026-12-13",
-  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
- },
- {
-  "subject": "과학 (Mr Phillips)",
-  "date": "2026-12-07",
-  "type": "과제",
-  "title": "Minerals and Plant growth - worksheet",
-  "ko": "무기질과 식물 성장 학습지 풀기",
-  "due": "2026-12-13",
-  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
- },
- {
-  "subject": "과학 (Mr Phillips)",
-  "date": "2026-12-07",
-  "type": "자료",
-  "title": "Minerals and Plant Growth",
-  "ko": "무기질과 식물 성장 수업 자료",
-  "due": "",
-  "url": "https://classroom.google.com/c/ODc0Mzk2NjE4MTMy"
- },
- {
-  "subject": "컴퓨터 과학 (Ms Meha)",
-  "date": "2026-12-07",
-  "type": "과제",
-  "title": "Spreadsheet Formula Presentation",
-  "ko": "스프레드시트 수식 발표 과제",
-  "due": "2026-12-07",
-  "url": "https://classroom.google.com/c/ODY5MTMyODc2ODQ4"
  }
 ];
-window.CLASSROOM_POSTS_AT = "2026-12-28 18:08";
+window.CLASSROOM_POSTS_AT = "2026-12-29 18:08";
