@@ -72,40 +72,13 @@ window.CLASSROOM_POSTS = [
   "url": "https://classroom.google.com/c/ODc0NDI0OTkxNTg3"
  },
  {
-  "subject": "수학 (Mr Anan)",
-  "date": "2026-12-08",
-  "type": "과제",
-  "title": "Year 9 Mathematics – Cover Work",
-  "ko": "9학년 수학 대체 수업 과제",
-  "due": "2026-12-09",
-  "url": "https://classroom.google.com/c/ODc0NDI0OTkxNTg3"
- },
- {
   "subject": "미술",
   "date": "2026-12-08",
   "type": "과제",
   "title": "Artist Interpretation A5",
-  "ko": "A5 크기 작가 해석 작품 제출",
+  "ko": "작가 해석 A5 과제 제출",
   "due": "2027-01-05",
-  "url": "https://classroom.google.com/c/ODY5MTMzNTAzMTU1"
- },
- {
-  "subject": "음악 (Mr Everett)",
-  "date": "2026-12-08",
-  "type": "공지",
-  "title": "Jingle Bells extension work",
-  "ko": "징글벨 심화 연습용 악보 PDF와 사이트 공유",
-  "due": "",
-  "url": "https://classroom.google.com/c/ODc0NDIwMjU1MzU1"
- },
- {
-  "subject": "중국어 (Ying Ying老师)",
-  "date": "2026-12-08",
-  "type": "공지",
-  "title": "Hi Year 9, You will have a cover teacher in tomorrow, Mandarin lesson, because I am running mock speaking exams for the ",
-  "ko": "대체교사 수업, 학교 안내문 쓰기(노트·폴더 준비)",
-  "due": "",
-  "url": "https://classroom.google.com/c/ODU1ODg0ODQ3MTgy"
+  "url": "https://classroom.google.com/c/ODY5MTMzNTAzMTU1/a/ODgzODM2Mzk2MTg5/details"
  }
 ];
-window.CLASSROOM_POSTS_AT = "2026-12-29 18:08";
+window.CLASSROOM_POSTS_AT = "2026-12-30 18:08";

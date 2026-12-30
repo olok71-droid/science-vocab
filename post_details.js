@@ -1,70 +1,9 @@
 /* 클래스룸 글 원문·번역·첨부 — ~/classroom-sync/post_details.py 가 만든다. 손으로 고치지 마라. */
 window.POST_DETAILS = {
- "수학 (Mr Anan)|Year 9 Mathematics – Cover Work": {
-  "en": "Year 9 Mathematics – Cover Work\n\nGood morning students.\n\nAs I am away today, you will be completing the Mathematical Detective Challenge, which revisits the mathematical concepts we have covered in Chapters 1–10.\n\nPlease follow these instructions:\nComplete the entry task independently.\nComplete Mission 1 by identifying, correcting and explaining each mathematical mistake.\nComplete Mission 2 independently, showing all your mathematical workings.\nFor Mission 3, you may work with a partner after attempting the questions independently.\nRecord all your answers and workings in your Mathematics exercise book.\nComplete the extension challenge if you finish early.\nComplete the exit ticket before the end of the lesson.\nYou may refer to your Mathematics notes and textbook if you need support. However, please attempt each question independently before referring to your notes.\nRemember that this activity is an opportunity to identify gaps in your understanding before we begin learning new topics.\n\nAnswers are also attached here but only check and mark once completed a mission.",
-  "ko": "9학년 수학 – 대체 수업 과제(Cover Work)\n\n학생 여러분, 좋은 아침입니다.\n\n제가 오늘 자리에 없어서, 여러분은 1~10단원(Chapters 1–10)에서 배운 수학 개념을 다시 다루는 수학 탐정 챌린지(Mathematical Detective Challenge)를 하게 됩니다.\n\n다음 지시를 따라 주세요:\n시작 과제(entry task)를 혼자서 하세요.\n미션 1(Mission 1)은 각 수학적 실수(mathematical mistake)를 찾아내고, 고치고, 설명해서 완성하세요.\n미션 2(Mission 2)는 혼자서 하고, 풀이 과정(workings)을 모두 보여 주세요.\n미션 3(Mission 3)은 먼저 혼자 문제를 풀어 본 뒤 짝(partner)과 함께 해도 됩니다.\n모든 답과 풀이 과정을 수학 연습 공책(Mathematics exercise book)에 적으세요.\n일찍 끝나면 심화 챌린지(extension challenge)를 하세요.\n수업이 끝나기 전에 수업 마무리 확인 문제(exit ticket)를 하세요.\n도움이 필요하면 수학 노트와 교과서(textbook)를 참고해도 됩니다. 하지만 노트를 보기 전에 각 문제를 먼저 혼자 풀어 보세요.\n이 활동은 새 단원을 배우기 전에 여러분이 이해하지 못한 부분(gaps in your understanding)을 찾아내는 기회라는 것을 기억하세요.\n\n정답도 여기에 첨부되어 있지만, 미션 하나를 다 끝낸 뒤에만 확인하고 채점하세요.",
-  "files": [
-   {
-    "name": "Year_9_Cover_Answers.docx",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1pRFpB_E-7doGSHMVM9S3f45mLwTrKXsk/view?usp=classroom_web",
-    "local": "post_files/1pRFpB_E-7doGSHMVM9S3f45mLwTrKXsk.docx",
-    "pages": [
-     {
-      "src": "assets/pages/post_files/1pRFpB_E_7doGSHMVM9S3f45mLwTrKXsk_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/post_files/1pRFpB_E_7doGSHMVM9S3f45mLwTrKXsk_p2.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
-  "at": "2026-12-08"
- },
  "미술|Artist Interpretation A5": {
   "en": "Artist Interpretation A5\nAt the due date, the following must be completed: \n\n-2 artist samples\n-2 primary research artworks\n-3/4 photos\n-1 artist development",
   "ko": "작가 해석(Artist Interpretation) A5\n마감일까지 다음을 완성해야 합니다: \n\n-작가 샘플(artist samples) 2개\n-1차 조사 작품(primary research artworks) 2개\n-사진(photos) 3/4장\n-작가 발전(artist development) 1개",
   "files": [],
-  "at": "2026-12-08"
- },
- "음악 (Mr Everett)|Jingle Bells extension work": {
-  "en": "Jingle Bells extension work",
-  "ko": "징글벨(Jingle Bells) 심화 과제(extension work)",
-  "files": [
-   {
-    "name": "Free Christmas Song Sheet Music PDFs for All Instruments",
-    "kind": "web",
-    "url": "https://www.christmasmusicsongs.com/",
-    "local": null
-   },
-   {
-    "name": "jingle-bells-variations-clarinet-kyle-coughlin.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1KrtnRdGZYyTxhP6QP_dlaEqV78uc8ewr/view?usp=classroom_web",
-    "local": "pdfs/music/jingle-bells-variations-clarinet-kyle-coughlin.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/music/jingle_bells_variations_clarinet_kyle_coughl_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/music/jingle_bells_variations_clarinet_kyle_coughl_p2.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/music/jingle_bells_variations_clarinet_kyle_coughl_p3.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
   "at": "2026-12-08"
  },
  "과학 (Mr Phillips)|Metals and Acid worksheet": {
@@ -1092,81 +1031,6 @@ window.POST_DETAILS = {
   "en": "xmas wordsearch",
   "ko": "크리스마스 단어 찾기(xmas wordsearch)",
   "files": [],
-  "at": "2026-12-10"
- },
- "중국어 (Ying Ying老师)|Hi Year 9, You will have a cover teacher in tomorrow, Mandarin lesson, because I am running mock speaking exams for the ": {
-  "en": "Hi Year 9, \n\nYou will have a cover teacher in tomorrow, Mandarin lesson, because I am running mock speaking exams for the IGCSE students. \n\nToday you will write a short guide to our school, 欢迎来SJI！. You can find all the instructions in the slides attached to this post. \n\n1. Write: answer the 3 questions on your sheet in full sentences, in your own way.\n- 我们的学校有什么设施？在哪儿？\n- 你今年学习什么科目？你最喜欢哪门课？为什么？\n- 你觉得学汉语怎么样？为什么？ \n2. Support: you may use the support slides, your notes and your folder. \n3. Draw: in the box at the bottom, draw a simple map or 2-3 buildings in our school, and label them in Chinese. Keep it simple. \n4. Hand in: tick the checklist, write your name and give your sheet to the cover teacher.\n5. Finished early? Check your work again first. If you have really finished, revise the Term 1 vocabulary on Quizlet.\n\nTry to use the sentence structures we have learned, for example 虽然……但是……, 只要……就…… and 既……又…….\n\nPlease work quietly and try your best. I look forward to reading your guides! \n\nYing Ying老师",
-  "ko": "9학년 여러분, 안녕하세요.\n\n내일 중국어(Mandarin) 수업에는 대신 들어오는 선생님(cover teacher)이 계십니다. 제가 IGCSE 학생들의 모의 말하기 시험(mock speaking exams)을 진행하기 때문입니다.\n\n오늘 여러분은 우리 학교에 대한 짧은 안내문(guide) 「SJI에 오신 것을 환영합니다(欢迎来SJI！)」를 씁니다. 모든 안내는 이 게시물에 첨부된 슬라이드에 있습니다.\n\n1. 쓰기(Write): 활동지에 있는 질문 3개에 완전한 문장(full sentences)으로, 자기 방식대로 답하세요.\n- 우리 학교에는 어떤 시설(设施)이 있나요? 어디에 있나요? (我们的学校有什么设施？在哪儿？)\n- 올해 어떤 과목(科目)을 배우나요? 가장 좋아하는 과목은 무엇인가요? 왜요? (你今年学习什么科目？你最喜欢哪门课？为什么？)\n- 중국어(汉语)를 배우는 것이 어떻다고 생각하나요? 왜요? (你觉得学汉语怎么样？为什么？)\n2. 도움 자료(Support): 도움 슬라이드(support slides), 자기 필기(notes), 자기 폴더(folder)를 써도 됩니다.\n3. 그리기(Draw): 아래쪽 칸에 우리 학교의 간단한 지도나 건물 2~3개를 그리고, 중국어로 이름표(label)를 붙이세요. 간단하게 그리세요.\n4. 제출(Hand in): 체크리스트(checklist)에 표시하고, 이름을 쓰고, 활동지를 대신 들어오신 선생님(cover teacher)께 내세요.\n5. 일찍 끝났나요? 먼저 자기 글을 다시 확인하세요. 정말 다 끝났으면 Quizlet에서 1학기(Term 1) 단어(vocabulary)를 복습하세요.\n\n우리가 배운 문장 구조(sentence structures)를 써 보세요. 예를 들어 비록 ~이지만 ~하다(虽然……但是……), ~하기만 하면 ~하다(只要……就……), ~하기도 하고 ~하기도 하다(既……又……).\n\n조용히 활동하고 최선을 다하세요. 여러분의 안내문을 읽기를 기대합니다!\n\nYing Ying 선생님(老师)",
-  "files": [
-   {
-    "name": "Y9_U1_Wk17_cover_欢迎来SJI_write-up.pdf",
-    "kind": "drive",
-    "url": "https://drive.google.com/file/d/1r1p9tdoeWQPT4-MKtEt94k2c7dRrUxrO/view?usp=classroom_web",
-    "local": "pdfs/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write-up.pdf",
-    "pages": [
-     {
-      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p1.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p2.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p3.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p4.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p5.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p6.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p7.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p8.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p9.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p10.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p11.jpg",
-      "tr": "",
-      "note": ""
-     },
-     {
-      "src": "assets/pages/chinese_y9/Y9_U1_Wk17_cover_欢迎来SJI_write_up_p12.jpg",
-      "tr": "",
-      "note": ""
-     }
-    ]
-   }
-  ],
   "at": "2026-12-10"
  },
  "수학 (Mr Anan)|End-of-Term Maths and Strategy Games Day 🎮": {
